@@ -364,6 +364,11 @@
       "permanent": true
     },
     {
+      "source": "/swinglab",
+      "destination": "/golf#swing-lab",
+      "permanent": true
+    },
+    {
       "source": "/tier1golfacademy",
       "destination": "/golf",
       "permanent": true

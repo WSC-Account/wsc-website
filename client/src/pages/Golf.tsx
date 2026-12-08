@@ -28,6 +28,7 @@ const GOLF_COACH_JOHN_IMG = "/images/wsc/golf-coach-john-wang.webp";
 const GOLF_COACH_DANIEL_IMG = "/images/wsc/golf-coach-daniel-jarvie.webp";
 const GOLF_COACH_STELLA_IMG = "/images/wsc/golf-coach-stella-kim.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Portal/Index/6689";
+const PUBLIC_SIMULATOR_BOOKING_URL = "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial";
 const TIER1_GOLF_EMAIL = "Tier1golf@woodinvillesportsclub.com";
 
 const GOLF_TRAINING_GROUNDS = [
@@ -211,7 +212,6 @@ export default function Golf() {
             </p>
             <ul className="space-y-2 mb-8">
               {[
-                "Members can reserve simulators in CourtReserve",
                 "Used for indoor private lessons and Tier 1 Golf Academy classes",
                 "Compete in stroke, scramble, stableford, match play, best ball, or alt shot",
                 "Tables, seating and TVs",
@@ -223,12 +223,12 @@ export default function Golf() {
               ))}
             </ul>
             <a
-              href={COURT_RESERVE_URL}
+              href={PUBLIC_SIMULATOR_BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block text-[12px] tracking-[0.14em] uppercase no-underline text-parchment border border-volt-bright px-7 py-3 hover:bg-volt hover:border-volt transition-colors duration-200"
             >
-              Book a Simulator
+              Book a Simulator as a Guest
             </a>
           </div>
           <div>
@@ -252,7 +252,10 @@ export default function Golf() {
             <div className="bg-dark-bg p-6 border-l-2 border-volt-bright">
               <p className="text-volt-bright text-[13px] tracking-[0.18em] uppercase mb-2">Simulator Access</p>
               <p className="text-parchment/80 text-[14px] leading-[1.72]">
-                Members can reserve Swing Lab bays through CourtReserve for indoor practice, league play, private lessons, and academy training.
+                Choose your number of players and how long you want to play to see available simulator times. No membership is required. Members can{" "}
+                <a href={COURT_RESERVE_URL} target="_blank" rel="noopener noreferrer" className="text-parchment underline underline-offset-4">
+                  sign in to CourtReserve for member rates
+                </a>.
               </p>
             </div>
           </div>
