@@ -225,6 +225,16 @@ test("Golf submenu opens Tier 1 in a new tab and keeps WSC navigation usable", a
   await nav.getByRole("link", { name: "Golf Simulators", exact: true }).click();
   await expect(page).toHaveURL(/\/golf#swing-lab$/);
   await expect(page.locator("#swing-lab")).toBeInViewport();
+  const swingLab = page.locator("#swing-lab");
+  await expect(swingLab.getByRole("link", { name: "Book a Simulator as a Guest" })).toHaveAttribute(
+    "href", "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial"
+  );
+  await expect(swingLab.getByRole("link", { name: "sign in to CourtReserve for member rates" })).toHaveAttribute(
+    "href", "https://app.courtreserve.com/Online/Portal/Index/6689"
+  );
+  await page.goto("/swinglab");
+  await expect(page).toHaveURL(/\/golf#swing-lab$/);
+  await expect(swingLab).toBeInViewport();
 });
 
 test("a stale lazy route recovers by reloading the current URL", async ({
