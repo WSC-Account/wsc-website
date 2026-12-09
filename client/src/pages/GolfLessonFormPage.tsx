@@ -17,7 +17,7 @@ const JUNIOR_GOLF_PATHWAY = [
   },
   {
     title: "Golf Club",
-    ages: "Ages 7–9 & 10–12",
+    ages: "Ages 7–9 & 10–14",
     description:
       "Entry-level and intermediate juniors develop grip, stance, putting, chipping, and full-swing fundamentals through the Operation 36 skill ladder. Separate age bands, team play, and periodic evaluations keep players engaged and guide progression.",
   },

@@ -171,34 +171,30 @@ test("personal training matching lives on buried ads landing page", () => {
   assert.equal(routeMetadata.personalTraining.sitemap, false);
 });
 
-test("golf academy section matches the four-program junior pathway", () => {
+test("golf classes precede the range and preserve guest and member booking destinations", () => {
   const golf = read("client/src/pages/Golf.tsx");
-  const sectionStart = golf.indexOf("{/* WSC Golf Academy */}");
-  const sectionEnd = golf.indexOf("{/* Range Pricing */}");
-  const academySection = golf.slice(sectionStart, sectionEnd);
-
-  assert.notEqual(sectionStart, -1);
-  assert.notEqual(sectionEnd, -1);
-  assert.match(golf, /const COURT_RESERVE_URL = "https:\/\/app\.courtreserve\.com\/Online\/Portal\/Index\/6689"/);
-  assert.match(academySection, /href=\{COURT_RESERVE_URL\}/);
-  assert.match(academySection, />Junior<\/span>[\s\S]*?>Golf Pathway<\/span>/);
-  assert.match(academySection, /Class Times &amp; Registration/);
-  assert.match(academySection, /Classes require a WSC membership/);
-  assert.match(golf, /Intro to Golf/);
-  assert.match(golf, /Golf Club \(7–9\)/);
-  assert.match(golf, /Golf Club \(10–12\)/);
-  assert.match(golf, /Tier 1 High Performance/);
-  assert.match(golf, /Recommended: \{program\.recommendation\}/);
-  assert.match(golf, /Tier1golf@woodinvillesportsclub\.com/);
-  assert.match(academySection, /mailto:\$\{TIER1_GOLF_EMAIL\}/);
-  assert.doesNotMatch(academySection, /href="\/membership"/);
+  const guide = read("client/src/components/GolfProgramGuide.tsx");
+  const sectionStart = golf.indexOf("<GolfProgramGuide />");
+  assert.ok(sectionStart > golf.indexOf("<PageHero") && sectionStart < golf.indexOf('id="driving-range"'));
+  assert.match(golf, /href: "#junior-golf"/);
+  assert.match(golf, /https:\/\/app\.courtreserve\.com\/Online\/PublicBookings\/6689\?tab=reserve&step=initial/);
+  assert.match(golf, /https:\/\/app\.courtreserve\.com\/Online\/Portal\/Index\/6689/);
+  assert.match(guide, /id="junior-golf"/);
+  assert.match(guide, /name: "Intro to Golf", ages: "Ages 4 to 6"/);
+  assert.match(guide, /name: "Golf Club", ages: "Ages 7 to 9"/);
+  assert.match(guide, /name: "Golf Club", ages: "Ages 10 to 14"/);
+  assert.match(guide, /name: "High Performance", ages: "Ages 10\+ · Coach approval"/);
+  assert.match(guide, /\$255 for Mondays/);
+  assert.match(guide, /mailto:Tier1golf@woodinvillesportsclub\.com/);
+  assert.match(guide, /Online\/Events\/List\/6689\/H3OJ6JFGLA6689/);
+  assert.match(guide, /href=\{winterFinished \? golfDirectory : winterRegistration\}/);
 });
 
 test("golf coaching page keeps the new junior pathway high level", () => {
   const golfLessons = read("client/src/pages/GolfLessonFormPage.tsx");
 
   assert.match(golfLessons, /Intro to Golf/);
-  assert.match(golfLessons, /title: "Golf Club",\s+ages: "Ages 7–9 & 10–12"/);
+  assert.match(golfLessons, /title: "Golf Club",\s+ages: "Ages 7–9 & 10–14"/);
   assert.match(golfLessons, /Tier 1 High Performance/);
   assert.match(golfLessons, /no experience or equipment required/i);
   assert.match(golfLessons, /Operation 36 skill ladder/);

@@ -14,7 +14,7 @@ import { useScrollReveal, useStaggerReveal } from "@/hooks/useScrollReveal";
 import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 import { GolfLessonInquiryForm } from "@/components/InquiryForms";
-import { ArrowUpRight } from "lucide-react";
+import GolfProgramGuide from "@/components/GolfProgramGuide";
 
 const GOLF_HERO_IMG = "/images/wsc/golf-range-sunset.webp";
 const GOLF_RANGE_FIELD_IMG = "/images/wsc/golf-range-field.webp";
@@ -29,7 +29,6 @@ const GOLF_COACH_DANIEL_IMG = "/images/wsc/golf-coach-daniel-jarvie.webp";
 const GOLF_COACH_STELLA_IMG = "/images/wsc/golf-coach-stella-kim.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Portal/Index/6689";
 const PUBLIC_SIMULATOR_BOOKING_URL = "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial";
-const TIER1_GOLF_EMAIL = "Tier1golf@woodinvillesportsclub.com";
 
 const GOLF_TRAINING_GROUNDS = [
   {
@@ -47,33 +46,6 @@ const GOLF_TRAINING_GROUNDS = [
   {
     name: "Turf Putting Green",
     desc: "A durable all-weather turf green for repeatable reps and focused practice sessions.",
-  },
-];
-
-const JUNIOR_GOLF_PROGRAMS = [
-  {
-    title: "Intro to Golf",
-    ages: "Ages 4–6",
-    desc: "For our youngest golfers looking for an introduction to the sport — no experience or equipment needed. Play-based first swings with a high coach-to-player ratio, plus putting-green and turf games designed to build coordination, safety, and a love for the game. The front door to our pathway.",
-    recommendation: "1 day per week",
-  },
-  {
-    title: "Golf Club (7–9)",
-    ages: "Ages 7–9",
-    desc: "Entry level to intermediate. Structured 90-minute classes build the core fundamentals — grip, stance, putting, chipping, and full swing — using the Operation 36 skill ladder. Periodic evaluations measure skill level so every player knows their next rung. Beginners are very welcome.",
-    recommendation: "minimum 2 days per week",
-  },
-  {
-    title: "Golf Club (10–12)",
-    ages: "Ages 10–12",
-    desc: "The same fundamentals and Operation 36 ladder as our 7–9 group, in its own age band to keep players engaged through team play and social competition. Periodic evaluations track progress — reaching the top levels puts a player on the radar to move up to High Performance.",
-    recommendation: "minimum 2 days per week",
-  },
-  {
-    title: "Tier 1 High Performance",
-    ages: "Ages 10+ · By approval only",
-    desc: "For dedicated athletes competing in local tournaments, playing for high school teams, and aspiring to collegiate golf. An advanced performance track built on data-driven simulator training covering mechanics, course strategy, and mental preparation through the teen years. Entry is by coach approval — players are evaluated through Golf Club or a free assessment.",
-    recommendation: "2–3 group days + 1 private lesson per week",
   },
 ];
 
@@ -112,7 +84,6 @@ export default function Golf() {
   const { ref: rangeRef, isVisible: rangeVisible } = useScrollReveal({ threshold: 0.08 });
   const { ref: swingLabRef, isVisible: swingLabVisible } = useScrollReveal({ threshold: 0.08 });
   const { containerRef: simGalleryRef, visibleItems: simGalleryVisible } = useStaggerReveal(3, { staggerDelay: 140, threshold: 0.1 });
-  const { ref: academyRef, isVisible: academyVisible } = useScrollReveal({ threshold: 0.08 });
   const { ref: pricingRef, isVisible: pricingVisible } = useScrollReveal({ threshold: 0.1 });
   const { ref: whyRef, isVisible: whyVisible } = useScrollReveal({ threshold: 0.1 });
   const { containerRef: coachesRef, visibleItems: coachesVisible } = useStaggerReveal(3, { staggerDelay: 160, threshold: 0.1 });
@@ -137,13 +108,23 @@ export default function Golf() {
           audience: "Junior and adult golfers",
         }),
       ]} />
-      <PageHero
-        eyebrow="WSC Golf Training Grounds"
-        headline="The PNW's Golf Training Grounds."
-        subtitle="Practice all day on expansive golf grounds built for real improvement: putting grounds, chipping area, a driving range with more than 23 covered bays, turf putting green, grass tees, and Swing Lab simulators."
-        image={GOLF_HERO_IMG}
-        imagePosition="center 58%"
-      />
+      <div className="[&_.hero-actions_.home-button]:bg-[#e0c48b] [&_.hero-actions_.home-button:hover]:bg-parchment">
+        <PageHero
+          eyebrow="WSC Golf Training Grounds"
+          headline="The PNW's Golf Training Grounds."
+          subtitle="Find a golf class, practice at the public driving range, book an indoor Swing Lab simulator or work one on one with a coach."
+          actions={[
+            { label: "Class times and prices", href: "#junior-golf" },
+            { label: "Driving range", href: "#driving-range" },
+            { label: "Swing Lab simulators", href: "#swing-lab" },
+            { label: "Private lessons", href: "#private-lessons" },
+          ]}
+          image={GOLF_HERO_IMG}
+          imagePosition="center 58%"
+        />
+      </div>
+
+      <GolfProgramGuide />
 
       {/* Golf Training Grounds */}
       <section id="driving-range" className="bg-parchment px-6 lg:px-14 py-24 lg:py-28 scroll-mt-[var(--site-header-height,130px)]">
@@ -283,90 +264,6 @@ export default function Golf() {
               </div>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* WSC Golf Academy */}
-      <section className="bg-dark-bg px-6 lg:px-14 py-24 lg:py-28 overflow-hidden">
-        <div
-          ref={academyRef}
-          className={`max-w-[1440px] mx-auto transition-all duration-700 ease-out ${academyVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
-        >
-          <div className="grid grid-cols-1 lg:grid-cols-[0.52fr_1fr] gap-12 lg:gap-16 xl:gap-20 items-start">
-            <aside>
-              <p className="text-volt-bright text-[13px] tracking-[0.32em] uppercase mb-7">Golf Offerings</p>
-              <h2 className="text-parchment text-[clamp(46px,4.2vw,64px)] font-semibold uppercase tracking-[-0.055em] leading-[0.9] mb-10">
-                <span className="block">Junior</span>
-                <span className="block whitespace-nowrap">Golf Pathway</span>
-              </h2>
-              <div className="space-y-2 text-parchment/68 text-[15px] sm:text-[16px] leading-[1.75] mb-9">
-                <p>One clear ladder from first swings to the performance track.</p>
-                <p>Current class times and registration are on Court Reserve.</p>
-                <p>Classes require a WSC membership.</p>
-              </div>
-              <a
-                href={COURT_RESERVE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 text-[11px] tracking-[0.24em] uppercase no-underline text-volt-bright border border-volt-bright/70 px-6 py-4 hover:bg-volt-bright hover:text-dark-bg transition-colors duration-200"
-              >
-                Class Times &amp; Registration
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" strokeWidth={1.8} />
-              </a>
-
-              <div className="mt-10 grid grid-cols-2 border border-parchment/15">
-                {[
-                  { val: "04", label: "Junior Programs" },
-                  { val: "4+", label: "Starting Age" },
-                  { val: "10+", label: "Weekly Classes" },
-                  { val: "WSC", label: "Membership" },
-                ].map((item, index) => (
-                  <div
-                    key={item.label}
-                    className={`px-5 py-6 sm:px-6 sm:py-7 ${index % 2 === 0 ? "border-r" : ""} ${index < 2 ? "border-b" : ""} border-parchment/10`}
-                  >
-                    <p className="text-parchment text-[clamp(30px,3vw,42px)] font-semibold tracking-[-0.05em] leading-none mb-3">{item.val}</p>
-                    <p className="text-parchment/70 text-[10px] tracking-[0.22em] uppercase leading-[1.5]">{item.label}</p>
-                  </div>
-                ))}
-              </div>
-            </aside>
-
-            <div>
-              <div className="space-y-3">
-                {JUNIOR_GOLF_PROGRAMS.map((program, index) => (
-                  <article key={program.title} className="relative border border-parchment/15 bg-white/[0.045] px-6 py-7 sm:px-8 sm:py-8 lg:px-10">
-                    <p className="absolute top-6 right-6 sm:top-8 sm:right-8 text-parchment/70 text-[11px] font-medium tracking-[0.28em]">
-                      {String(index + 1).padStart(2, "0")}
-                    </p>
-                    <div className="pr-10 sm:pr-16 flex flex-col gap-2 sm:flex-row sm:items-end sm:gap-5 mb-5">
-                      <h3 className="text-parchment text-[clamp(28px,3vw,44px)] font-semibold uppercase tracking-[-0.045em] leading-[0.98]">
-                        {program.title}
-                      </h3>
-                      <p className="shrink-0 text-parchment/65 text-[clamp(13px,1.35vw,17px)] font-medium uppercase tracking-[-0.015em] leading-[1.2]">
-                        ({program.ages})
-                      </p>
-                    </div>
-                    <p className="text-parchment/68 text-[14px] sm:text-[15px] leading-[1.72] mb-5 max-w-[980px]">{program.desc}</p>
-                    <p className="text-volt-bright text-[17px] sm:text-[18px] font-medium leading-[1.45]">
-                      Recommended: {program.recommendation}
-                    </p>
-                  </article>
-                ))}
-              </div>
-
-              <div className="mt-4 border border-parchment/15 px-6 py-8 sm:px-8 sm:py-9 lg:px-10">
-                <p className="text-volt-bright text-[11px] tracking-[0.25em] uppercase mb-5">Apply by email</p>
-                <p className="text-parchment/72 text-[17px] sm:text-[19px] leading-[1.65]">
-                  To apply for junior pathway placement, email{" "}
-                  <a href={`mailto:${TIER1_GOLF_EMAIL}`} className="text-volt-bright no-underline border-b border-volt-bright/70 pb-[2px]">
-                    {TIER1_GOLF_EMAIL}
-                  </a>
-                  .
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 
