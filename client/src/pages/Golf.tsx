@@ -17,7 +17,7 @@ import { GolfLessonInquiryForm } from "@/components/InquiryForms";
 import GolfProgramGuide from "@/components/GolfProgramGuide";
 
 const GOLF_HERO_IMG = "/images/wsc/golf-range-sunset.webp";
-const GOLF_RANGE_FIELD_IMG = "/images/wsc/golf-range-field.webp";
+const GOLF_GROUNDS_IMG = "/images/wsc/campus-sunset.webp";
 const GOLF_RANGE_BASKETS_IMG = "/images/wsc/golf-range-baskets.webp";
 const SIM_BAY_IMG = "/images/wsc/swing-lab-simulators.webp";
 const SIM_JUNIOR_IMG = "/images/wsc/swing-lab-junior-practice.webp";
@@ -159,11 +159,10 @@ export default function Golf() {
             </div>
           </div>
           <ResponsiveImage
-            src={GOLF_RANGE_FIELD_IMG}
-            alt="Short-game practice green at Woodinville Sports Club"
+            src={GOLF_GROUNDS_IMG}
+            alt="Covered driving bays and a putting green overlooking the practice range at Woodinville Sports Club at sunset"
             loading="lazy"
-            className="w-full aspect-[4/3] object-cover saturate-[0.55] brightness-[0.85]"
-            style={{ objectPosition: "center 66%" }}
+            className="w-full aspect-[3/2] object-cover"
           />
         </div>
 
