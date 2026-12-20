@@ -11,11 +11,13 @@ import {
   useState,
   type MouseEvent,
 } from "react";
-import { ChevronDown, Menu, X, Phone } from "lucide-react";
+import { ChevronDown, Menu, X, Phone, Snowflake } from "lucide-react";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
 const COURT_RESERVE_URL =
   "https://app.courtreserve.com/Online/Portal/Index/6689";
+
+const snowNoticeEnds = Date.parse("2026-12-20T22:00:00-08:00");
 
 const membershipLinks = [
   { href: "/membership#membership-options", label: "Membership Options" },
@@ -70,6 +72,19 @@ const navLinks = [
 export default function Navbar() {
   const [location, setLocation] = useLocation();
   const season = useSessionCalendar();
+  const [showSnowNotice, setShowSnowNotice] = useState(
+    () => Date.now() < snowNoticeEnds
+  );
+
+  useEffect(() => {
+    if (!showSnowNotice) return;
+    const timer = window.setTimeout(
+      () => setShowSnowNotice(false),
+      snowNoticeEnds - Date.now()
+    );
+    return () => window.clearTimeout(timer);
+  }, [showSnowNotice]);
+
   const visibleNavLinks = navLinks.map(link => ({
     ...link,
     children: link.children?.filter(
@@ -200,6 +215,12 @@ export default function Navbar() {
         aria-label="Main navigation"
       >
         <div ref={navRef}>
+          {showSnowNotice && (
+            <p className="flex items-center justify-center gap-2 bg-volt-bright px-3 py-2 text-center text-sm font-semibold text-dark-bg sm:text-base">
+              <Snowflake aria-hidden="true" size={18} className="shrink-0" />
+              It’s snowing! But we’re still open!
+            </p>
+          )}
           <div className="flex items-center justify-between px-6 py-3.5 lg:px-14 lg:py-3 border-b border-white/[0.08]">
             <Link
               href="/"
