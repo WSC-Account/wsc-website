@@ -216,7 +216,7 @@ export default function Navbar() {
       >
         <div ref={navRef}>
           {showGeneratorNotice && (
-            <p role="status" className="flex items-center justify-center gap-2 bg-volt-bright px-3 py-2 text-center text-sm font-semibold text-dark-bg sm:text-base">
+            <p className="flex items-center justify-center gap-2 bg-volt-bright px-3 py-2 text-center text-sm font-semibold text-dark-bg sm:text-base">
               <Zap aria-hidden="true" size={18} className="shrink-0" />
               <span>
                 Woodinville Sports Club is open.{" "}
