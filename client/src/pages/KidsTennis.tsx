@@ -7,7 +7,10 @@ import StructuredData, {
   getServiceSchema,
 } from "@/components/StructuredData";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
-import { COURT_RESERVE_PORTAL_URL, TIER_1_TENNIS_URL } from "@/lib/booking-links";
+import {
+  COURT_RESERVE_PORTAL_URL,
+  TIER_1_TENNIS_URL,
+} from "@/lib/booking-links";
 import { juniorCoreSchedule } from "@/lib/junior-core";
 import { SEO } from "@/lib/seo-data";
 import { calendarDay } from "@/lib/session-calendar";
@@ -175,9 +178,7 @@ export default function KidsTennis() {
                     ))}
                   </ul>
                 ) : (
-                  <p className="text-ink">
-                    {classDays(times)}
-                  </p>
+                  <p className="text-ink">{classDays(times)}</p>
                 )}
               </li>
             ))}
@@ -215,7 +216,9 @@ export default function KidsTennis() {
             </a>
           </div>
           <div>
-            <h2 className={`${subheading} mb-4`}>When they’re ready for more</h2>
+            <h2 className={`${subheading} mb-4`}>
+              When they’re ready for more
+            </h2>
             <p className="text-ink-mid leading-relaxed mb-2">
               The Tier 1 Academy trains here too, for players who want
               tournaments or more hours on court. It starts with a player
