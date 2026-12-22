@@ -105,9 +105,9 @@ export function firstStep(
     case "tennis":
       return child
         ? {
-            title: "Start with Core Jump Start",
+            title: "Start with Tier 1 Core Jump Start",
             intro:
-              "Movement games and first swings for children who have never been on a court. Core classes take juniors from age 3, and you can register without an evaluation.",
+              "Kids’ tennis at Woodinville is taught by Tier 1. Core Jump Start is their class for children who have never been on a court, with movement games and first swings. Core takes juniors from age 3, and you can register without an evaluation.",
             image: {
               src: "/images/wsc/tennis-core-group.webp",
               alt: "Young tennis players on court with their WSC coach",
@@ -131,7 +131,7 @@ export function firstStep(
             action: portal,
             more: { label: "See junior tennis", href: "/tennis#junior-tennis" },
             alternative:
-              "Has your child played before, or are they older? Email Tier1@woodinvillesportsclub.com and a coach will suggest a level.",
+              "Has your child played before, or are they older? Email Tier1@woodinvillesportsclub.com and a Tier 1 coach will suggest a level.",
           }
         : {
             title: "Start with Intro to Tennis",
