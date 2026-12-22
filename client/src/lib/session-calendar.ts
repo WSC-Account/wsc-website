@@ -167,6 +167,17 @@ export const summer2026 = { start: "2026-06-29", end: "2026-08-30" };
 export function summer2026Available(today: string) {
   return today <= summer2026.end;
 }
+// Families can ask for Summer 2027 camp news until that summer begins.
+export function summer2027InterestOpen(today: string) {
+  const summer2027 = sessions.find(
+    s => s.name === "Summer" && s.yearNote === "2027"
+  );
+  return Boolean(
+    summer2027 &&
+      !summer2026Available(today) &&
+      today < calendarDay(summer2027.start)!
+  );
+}
 export function summer2026Headline(today: string) {
   if (today > summer2026.end) return "Summer 2026 Has Ended";
   if (today >= "2026-08-24") return "One Week Left of Summer!";
@@ -224,5 +235,6 @@ export function seasonalState(today: string, calendar: Session[] = sessions) {
       : "/sessions",
     external: Boolean(open),
     showSummer2026: summer2026Available(today),
+    showSummer2027Interest: summer2027InterestOpen(today),
   };
 }

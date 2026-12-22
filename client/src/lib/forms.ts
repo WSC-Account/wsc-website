@@ -103,5 +103,6 @@ function labelForFormType(formType: WebsiteFormType) {
     return "Personal Training Interest Form";
   if (formType === "private_event") return "Private Events Inquiry";
   if (formType === "career_application") return "Careers Application Form";
+  if (formType === "camp_interest") return "Summer Camp Interest";
   return "Newsletter Signup";
 }

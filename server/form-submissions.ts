@@ -26,6 +26,7 @@ import {
   sendNotificationEmail,
   syncNewsletterWithConstantContact,
   resolveNotificationRecipients,
+  usesConstantContact,
 } from "./form-providers.js";
 
 export type { FormDependencies } from "./form-types.js";
@@ -125,14 +126,18 @@ export function createFormSubmissionHandler(
       );
       const subscribed = result.constantContact?.status === "synced";
       const emailed = result.email.status === "sent";
-      const manualNewsletter =
-        normalized.formType === "newsletter_signup" &&
-        result.constantContact?.status === "not_configured" &&
-        emailed;
-      const complete =
-        normalized.formType === "newsletter_signup"
-          ? subscribed || manualNewsletter
-          : emailed;
+      const isCampInterest = normalized.formType === "camp_interest";
+      // The newsletter form promises enrollment. A camp request is complete once
+      // staff have it, even if they must add the family to the list themselves.
+      const manualFollowUp =
+        emailed &&
+        !subscribed &&
+        (isCampInterest ||
+          (normalized.formType === "newsletter_signup" &&
+            result.constantContact?.status === "not_configured"));
+      const complete = usesConstantContact(normalized.formType)
+        ? subscribed || manualFollowUp
+        : emailed;
       const uncertain =
         result.email.status === "unknown" ||
         result.constantContact?.status === "unknown";
@@ -151,7 +156,7 @@ export function createFormSubmissionHandler(
         ok: complete,
         accepted,
         status: complete
-          ? manualNewsletter
+          ? manualFollowUp
             ? "partial"
             : "completed"
           : uncertain
@@ -255,7 +260,7 @@ async function processFormSubmission(
       );
       await store.set(key, progress, IDEMPOTENCY_SECONDS);
     }
-    if (submission.formType !== "newsletter_signup") {
+    if (!usesConstantContact(submission.formType)) {
       progress.constantContact = {
         status: "skipped",
         provider: "constant_contact",

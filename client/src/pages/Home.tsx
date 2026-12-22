@@ -379,6 +379,26 @@ export default function Home() {
               </Link>
             </div>
           )}
+          {season.showSummer2027Interest && (
+            <div className="mt-12 flex flex-col gap-6 border-t border-wsc-border pt-10 lg:flex-row lg:items-center lg:justify-between">
+              <div className="max-w-[600px]">
+                <h3 className="mb-3 text-[26px] font-normal leading-[1.2] tracking-[-0.02em]">
+                  Planning for Summer 2027?
+                </h3>
+                <p className="text-[16px] leading-[1.65] text-ink-mid">
+                  Leave your email and we'll write when camp dates and details
+                  are ready.
+                </p>
+              </div>
+              <Link
+                href="/summer"
+                className="home-button self-start bg-dark-bg text-parchment hover:bg-ink-mid lg:shrink-0"
+              >
+                Get Camp Updates
+                <ChevronRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
+          )}
         </div>
       </section>
 

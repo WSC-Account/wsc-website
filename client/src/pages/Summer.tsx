@@ -12,6 +12,7 @@ import StructuredData, { getSummerCampSchema, getBreadcrumbSchema } from "@/comp
 import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 import PastSummerPage from "@/components/PastSummerPage";
+import SummerInterestPage from "@/components/SummerInterestPage";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 import { summer2026Headline } from "@/lib/session-calendar";
 
@@ -481,6 +482,7 @@ export default function Summer() {
   const calendarRef = useRef<HTMLDivElement>(null);
   const season = useSessionCalendar();
 
+  if (season.showSummer2027Interest) return <SummerInterestPage />;
   if (!season.showSummer2026) return <PastSummerPage />;
 
   const program = PROGRAMS[activeProgram];

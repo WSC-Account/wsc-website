@@ -67,6 +67,13 @@ const newsletter = {
   email: "visitor@example.test",
 };
 
+const campInterest = {
+  formType: "camp_interest",
+  source: "/summer",
+  email: "parent@example.test",
+  metadata: { season: "Summer 2027", campInterests: "Tennis, Golf" },
+};
+
 function durableStore(): FormStore {
   const memory = new MemoryFormStore();
   return {
@@ -333,6 +340,69 @@ test("newsletter without automatic integration reports a manual request", async 
   assert.equal(response.body.status, "partial");
   assert.equal(response.body.emailed, true);
   assert.equal(response.body.constantContactStatus, "not_configured");
+});
+
+test("camp interest joins only the camp list, never the default newsletter lists", async () => {
+  process.env.CONSTANT_CONTACT_ACCESS_TOKEN = "test-access-token";
+  process.env.CONSTANT_CONTACT_LIST_IDS = "general-list";
+  process.env.CONSTANT_CONTACT_INTEREST_LIST_MAP = JSON.stringify({
+    "Summer camp updates": ["camp-list"],
+    "Tennis updates": ["tennis-list"],
+  });
+  const requests: unknown[] = [];
+  const response = await harness({
+    fetch: async (_url, init) => {
+      requests.push(JSON.parse(String(init?.body)));
+      return Response.json({ contact_id: "contact-1", action: "created" });
+    },
+  }).submit(campInterest);
+  assert.equal(response.status, 200);
+  assert.equal(response.body.status, "completed");
+  assert.deepEqual(requests, [
+    { email_address: campInterest.email, list_memberships: ["camp-list"] },
+  ]);
+});
+
+test("camp interest without a camp list reaches staff by email", async () => {
+  process.env.CONSTANT_CONTACT_ACCESS_TOKEN = "test-access-token";
+  process.env.CONSTANT_CONTACT_LIST_IDS = "general-list";
+  let subject = "";
+  let text = "";
+  const response = await harness({
+    sendEmail: async (_token, message) => {
+      subject = String(message.Subject);
+      text = String(message.TextBody);
+      return { MessageID: "camp-email" };
+    },
+  }).submit(campInterest);
+  assert.equal(response.status, 200);
+  assert.equal(response.body.status, "partial");
+  assert.equal(response.body.constantContactStatus, "not_configured");
+  assert.match(subject, /^WSC Summer Camp Interest - /);
+  assert.match(text, /Tennis, Golf/);
+});
+
+test("camp interest is complete for the family when only the list service fails", async () => {
+  process.env.CONSTANT_CONTACT_ACCESS_TOKEN = "test-access-token";
+  process.env.CONSTANT_CONTACT_INTEREST_LIST_MAP = JSON.stringify({
+    "Summer camp updates": ["camp-list"],
+  });
+  const response = await harness({
+    fetch: async () => Response.json({ error: "down" }, { status: 503 }),
+  }).submit(campInterest);
+  assert.equal(response.status, 200);
+  assert.equal(response.body.status, "partial");
+  assert.equal(response.body.emailed, true);
+});
+
+test("camp interest reports failure when neither staff nor the list received it", async () => {
+  const response = await harness({
+    sendEmail: async () => {
+      throw Object.assign(new Error("rejected"), { statusCode: 422 });
+    },
+  }).submit(campInterest);
+  assert.equal(response.status, 502);
+  assert.equal(response.body.ok, false);
 });
 
 test("newsletter retries only the failed integration, not the successful email", async () => {

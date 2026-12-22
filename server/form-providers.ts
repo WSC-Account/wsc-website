@@ -28,13 +28,19 @@ const GOLF_LESSONS_EMAIL_ALIASES = new Set([
   normalizeRecipient("tier1golf@woodinvillesportsclun.com"),
 ]);
 
+const CAMP_INTEREST_LIST = "Summer camp updates";
+
+export function usesConstantContact(formType: WebsiteFormType) {
+  return formType === "newsletter_signup" || formType === "camp_interest";
+}
+
 export async function syncNewsletterWithConstantContact(
   submission: FormSubmission,
   dependencies: FormDependencies
 ): Promise<ConstantContactSyncResult> {
   const provider = "constant_contact" as const;
 
-  if (submission.formType !== "newsletter_signup") {
+  if (!usesConstantContact(submission.formType)) {
     return { status: "skipped", provider };
   }
 
@@ -360,6 +366,11 @@ function cleanPostmarkMessageStream(value: string) {
 }
 
 function resolveConstantContactListIds(submission: FormSubmission) {
+  // These families asked only for camp news, so never add the default lists.
+  if (submission.formType === "camp_interest") {
+    return parseConstantContactInterestMap()[CAMP_INTEREST_LIST] ?? [];
+  }
+
   const listIds = new Set(
     parseListIds(process.env.CONSTANT_CONTACT_LIST_IDS || "")
   );

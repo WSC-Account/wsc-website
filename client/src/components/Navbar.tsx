@@ -90,6 +90,7 @@ export default function Navbar() {
     children: link.children?.filter(
       child =>
         season.showSummer2026 ||
+        (season.showSummer2027Interest && child.href === "/summer") ||
         (child.href !== "/summer" && child.href !== "/tennis/summer-tennis")
     ),
   }));
