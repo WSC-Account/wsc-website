@@ -714,8 +714,7 @@ test("junior tennis pathway sends performance-minded juniors to Tier 1 Tennis", 
 
   assert.match(tennis, /href="\/tennis\/kids"/);
   assert.match(tennis, /Explore Tier 1 Tennis/);
-  assert.match(tennis, /Explore the Academy pathway/);
-  assert.match(tennis, /Explore Tier 1 Academy/);
+  assert.match(tennis, /id="junior-tennis"/);
   assert.match(tennis, /https:\/\/www\.tier1nw\.com\/tennis/);
 });
 

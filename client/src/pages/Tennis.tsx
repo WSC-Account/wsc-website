@@ -185,7 +185,7 @@ export default function Tennis() {
       <section className={`bg-parchment ${SECTION_SPACING}`}>
         <div
           ref={programsRef}
-          className={`max-w-[1440px] mx-auto transition-all duration-700 ease-out ${programsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+          className={`max-w-[1440px] mx-auto transition-opacity duration-700 ease-out ${programsVisible ? "opacity-100" : "opacity-0"}`}
         >
           <p className="text-accent-on-light text-[13px] tracking-[0.22em] uppercase mb-5">Tennis programs</p>
           <h2 className="text-[clamp(26px,2.8vw,40px)] font-light tracking-[-0.02em] leading-[1.15] mb-8 lg:mb-14">
@@ -241,8 +241,8 @@ export default function Tennis() {
             </a>
           </div>
 
-          {/* Tier 1 Core */}
-          <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr_auto] gap-4 lg:gap-12 items-baseline py-8 border-b border-wsc-border">
+          {/* Tier 1 Core. Older links point to #junior-tennis, so this section fades in without moving. */}
+          <div id="junior-tennis" className="scroll-mt-[var(--site-header-height,130px)] grid grid-cols-1 lg:grid-cols-[200px_1fr_auto] gap-4 lg:gap-12 items-baseline py-8 border-b border-wsc-border">
             <p className="text-accent-on-light text-[12px] tracking-[0.2em] uppercase">Juniors</p>
             <div>
               <h3 className="text-[20px] font-light tracking-[-0.01em] mb-1">Tier 1 Core Tennis</h3>
@@ -510,29 +510,6 @@ export default function Tennis() {
               ))}
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Kids' lessons live on /tennis/kids; this section keeps the old #junior-tennis links working. */}
-      <section id="junior-tennis" className={`bg-parchment ${SECTION_SPACING} scroll-mt-[var(--site-header-height,130px)]`}>
-        <div className="max-w-[1440px] mx-auto grid gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,0.8fr)] lg:gap-12">
-          <div>
-            <h2 className="text-3xl lg:text-4xl font-light mb-4">First tennis lessons start here</h2>
-            <p className="text-ink-mid leading-relaxed max-w-3xl mb-6">
-              Tier 1 Core classes are for juniors ages 3 and up, with no experience or evaluation needed.
-              See the levels, class days and what to bring.
-            </p>
-            <Link href="/tennis/kids" className="inline-flex min-h-11 items-center bg-volt-bright px-6 py-3 text-sm text-dark-bg no-underline transition-colors hover:bg-parchment-dark">
-              See kids' tennis lessons
-            </Link>
-          </div>
-          <aside className="self-center border-l-2 border-volt pl-5">
-            <h3 className="text-lg font-medium mb-2">Explore the Academy pathway</h3>
-            <p className="text-ink-mid leading-relaxed">For juniors ready for tournament training. See programs and player evaluations at Tier 1.</p>
-            <a href={TIER1_TENNIS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-ink underline underline-offset-4">
-              Explore Tier 1 Academy <ArrowUpRight size={16} aria-hidden="true" />
-            </a>
-          </aside>
         </div>
       </section>
 
