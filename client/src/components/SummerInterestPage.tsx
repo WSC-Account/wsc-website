@@ -9,7 +9,7 @@ const HERO_IMG = "/images/wsc/tennis-core-group.webp";
 
 export default function SummerInterestPage() {
   return (
-    <div className="min-h-screen">
+    <div>
       <SEOHead {...SEO.summer} image={HERO_IMG} />
       <StructuredData
         schemas={[
