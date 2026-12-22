@@ -60,6 +60,7 @@ const WSC_IMAGE_DIMENSIONS = {
   "/images/wsc/tennis-junior-confidence.webp": { width: 1920, height: 1280 },
   "/images/wsc/tennis-junior-backhand.webp": { width: 1200, height: 1800 },
   "/images/wsc/tennis-junior-ball-basket.webp": { width: 1800, height: 1208 },
+  "/images/wsc/tennis-junior-forehand.webp": { width: 1920, height: 1280 },
   "/images/wsc/tennis-junior-point-play.webp": { width: 1800, height: 1174 },
   "/images/wsc/tennis-junior-serve.webp": { width: 1200, height: 1800 },
   "/images/wsc/tennis-matchplay-bench.webp": { width: 1920, height: 1280 },

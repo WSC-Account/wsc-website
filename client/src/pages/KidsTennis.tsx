@@ -12,7 +12,7 @@ import { juniorCoreSchedule } from "@/lib/junior-core";
 import { SEO } from "@/lib/seo-data";
 import { calendarDay } from "@/lib/session-calendar";
 
-const HERO_IMG = "/images/wsc/tennis-junior-point-play.webp";
+const HERO_IMG = "/images/wsc/tennis-junior-forehand.webp";
 const EVENT_DETAILS =
   "https://app.courtreserve.com/Online/Events/Details/6689/";
 const COACH_EMAIL =
@@ -75,11 +75,11 @@ export default function KidsTennis() {
           </div>
           <ResponsiveImage
             src={HERO_IMG}
-            alt="A junior player hitting a forehand as a coach watches from behind"
+            alt="A young player in a blue shirt hitting a forehand on an indoor court"
             loading="eager"
             fetchPriority="high"
             className="w-full h-[280px] sm:h-[420px] lg:h-full object-cover"
-            style={{ objectPosition: "68% center" }}
+            style={{ objectPosition: "45% center" }}
           />
         </div>
       </section>

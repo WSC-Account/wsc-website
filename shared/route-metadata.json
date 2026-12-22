@@ -24,7 +24,7 @@
     }
   },
   "kidsTennis": {
-    "image": "/images/wsc/tennis-junior-point-play.webp",
+    "image": "/images/wsc/tennis-junior-forehand.webp",
     "staticShell": true,
     "sitemap": {
       "changefreq": "monthly",
