@@ -931,27 +931,18 @@ export function NewsletterSignupForm({ tone = "light", source = "/newsletter-sig
   );
 }
 
-const campPrograms = ["Tennis", "Golf", "Adventure Club"];
-
 export function CampInterestForm({ tone = "light", source = "/summer" }: { tone?: FormTone; source?: string }) {
-  const initialState = {
-    firstName: "",
-    email: "",
-    campInterests: [] as string[],
-  };
-  const { form, update, submit, isSubmitting, status, honeypotProps } = useInquirySubmit(initialState, {
+  const { form, update, submit, isSubmitting, status, honeypotProps } = useInquirySubmit({ email: "" }, {
     formType: "camp_interest",
     formName: "Summer 2027 Camp Interest",
     source,
     successMessage: "Thank you. We'll email you when Summer 2027 camp details are ready.",
     fallbackError: "We could not save your email right now. Please try again or email info@woodinvillesportsclub.com.",
     buildPayload: (state) => ({
-      name: state.firstName,
       email: state.email,
       message: "Please email me when Summer 2027 camp details are ready.",
       metadata: {
         season: "Summer 2027",
-        campInterests: state.campInterests.join(", "),
         consent: "Asked for WSC summer camp emails.",
       },
     }),
@@ -959,26 +950,9 @@ export function CampInterestForm({ tone = "light", source = "/summer" }: { tone?
 
   return (
     <form onSubmit={submit} data-form-name="Summer 2027 Camp Interest" className="space-y-5">
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-        <TextField id="camp-interest-email" label="Email" type="email" value={form.email} onChange={(value) => update("email", value)} tone={tone} required autoComplete="email" />
-        <TextField id="camp-interest-first-name" label="Your first name (optional)" value={form.firstName} onChange={(value) => update("firstName", value)} tone={tone} autoComplete="given-name" />
-      </div>
-      <CheckboxGroupField
-        id="camp-interest-programs"
-        label="What interests your family? (optional)"
-        values={form.campInterests}
-        onChange={(values) => update("campInterests", values)}
-        options={campPrograms.map((program) => ({ label: program, value: program }))}
-        tone={tone}
-      />
+      <TextField id="camp-interest-email" label="Email" type="email" value={form.email} onChange={(value) => update("email", value)} tone={tone} required autoComplete="email" />
       <input {...honeypotProps} />
-      <SubmitArea
-        tone={tone}
-        isSubmitting={isSubmitting}
-        status={status}
-        buttonLabel="Email Me Camp Details"
-        note="This is not a registration and does not hold a spot. We'll use your email for summer camp news only."
-      />
+      <SubmitArea tone={tone} isSubmitting={isSubmitting} status={status} buttonLabel="Email Me Camp Details" />
     </form>
   );
 }

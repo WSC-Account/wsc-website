@@ -151,13 +151,11 @@ test("a parent can ask for Summer 2027 camp news with only an email", async ({
     payload = route.request().postDataJSON();
     await route.fulfill({ json: { ok: true, status: "partial" } });
   });
-  await page.goto("/");
-  await page.getByRole("link", { name: "Get Camp Updates" }).click();
+  await page.goto("/summer");
   await expect(
     page.getByRole("heading", { level: 1, name: "Summer 2027 camps at WSC" })
   ).toBeVisible();
   await page.getByLabel("Email *").fill("parent@example.com");
-  await page.getByLabel("Golf", { exact: true }).check();
   await page.clock.setFixedTime(new Date(now.getTime() + 4_000));
   await page.getByRole("button", { name: "Email Me Camp Details" }).click();
   await expect(page.locator("form [role=status]")).toContainText(
@@ -167,7 +165,7 @@ test("a parent can ask for Summer 2027 camp news with only an email", async ({
     formType: "camp_interest",
     source: "/summer",
     email: "parent@example.com",
-    metadata: { season: "Summer 2027", campInterests: "Golf" },
+    metadata: { season: "Summer 2027" },
   });
 });
 

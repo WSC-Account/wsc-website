@@ -71,7 +71,7 @@ const campInterest = {
   formType: "camp_interest",
   source: "/summer",
   email: "parent@example.test",
-  metadata: { season: "Summer 2027", campInterests: "Tennis, Golf" },
+  metadata: { season: "Summer 2027" },
 };
 
 function durableStore(): FormStore {
@@ -379,7 +379,7 @@ test("camp interest without a camp list reaches staff by email", async () => {
   assert.equal(response.body.status, "partial");
   assert.equal(response.body.constantContactStatus, "not_configured");
   assert.match(subject, /^WSC Summer Camp Interest - /);
-  assert.match(text, /Tennis, Golf/);
+  assert.match(text, /Season: Summer 2027/);
 });
 
 test("camp interest is complete for the family when only the list service fails", async () => {

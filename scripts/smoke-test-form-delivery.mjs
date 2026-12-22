@@ -156,7 +156,6 @@ function buildPayloads() {
       source: "/summer",
       metadata: {
         season: "Summer 2027",
-        campInterests: "Tennis, Golf",
       },
     },
     {
