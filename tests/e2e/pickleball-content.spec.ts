@@ -24,7 +24,7 @@ test("past pickleball dates stay archived and month-only dates expire without in
   const upcoming = tournaments.locator('[aria-label="Upcoming tournament dates"]');
   await expect(upcoming.getByRole("article")).toHaveCount(1);
   await expect(upcoming.getByRole("heading", { name: "Holiday Classic", exact: true })).toBeVisible();
-  await expect(upcoming.getByText("Exact dates to be confirmed")).toBeVisible();
+  await expect(upcoming.getByText("Contact the organizer for dates")).toBeVisible();
   await tournaments.locator("summary").click();
   const past = tournaments.locator("details");
   await expect(past.getByRole("article")).toHaveCount(3);

@@ -236,7 +236,7 @@ export default function Contact() {
           <p className="text-accent-on-light text-[13px] tracking-[0.22em] uppercase mb-5">More Ways to Connect</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-[3px]">
             {[
-              { href: "/sessions", title: "Session Dates", desc: "View 2026 registration windows and program calendars." },
+              { href: "/sessions", title: "Session Dates", desc: "View registration windows and program calendars." },
               { href: "/events", title: "Private Events", desc: "Plan a party, corporate event, wedding, or family celebration." },
               { href: "/careers", title: "Careers", desc: "Explore open departments and work opportunities at WSC." },
             ].map((item) => (

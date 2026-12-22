@@ -193,30 +193,12 @@ const POLICY_DETAILS: Record<string, PolicyDetail> = {
         ],
       },
       {
-        eyebrow: "Timeline",
-        heading: "Implementation timeline for 2025 policy updates.",
-        blocks: [
-          {
-            type: "bullets",
-            items: [
-              "December 1, 2024: member photos can be taken at the front desk.",
-              "January 1, 2025: all new policies and fees take effect. Existing bookings made before January 1, 2025 will be honored.",
-              "Cancellations may not be used as a workaround to avoid court booking rules and restrictions. Members who engage in cancellation patterns to avoid compliance with the intent of the policy risk account suspension.",
-            ],
-          },
-        ],
-      },
-      {
         eyebrow: "Support",
         heading: "Support resources.",
         blocks: [
           {
             type: "paragraph",
-            text: "Front desk staff is trained to assist with all these changes. If you have questions or concerns, email info@woodinvillesportsclub.com.",
-          },
-          {
-            type: "paragraph",
-            text: "WSC appreciates your understanding as these improvements are implemented to create a better experience for all members. These changes reflect WSC's commitment to maintaining a high-quality, accessible, and fair facility for the growing community.",
+            text: "If you have questions or concerns, email info@woodinvillesportsclub.com.",
           },
         ],
       },
@@ -332,7 +314,7 @@ const POLICY_DETAILS: Record<string, PolicyDetail> = {
           },
           {
             type: "paragraph",
-            text: "All CourtReserve accounts must include current photos of all users associated with the account. Photos can be taken at the front desk starting December 1, 2024. This is for enhanced security and personalized service.",
+            text: "All CourtReserve accounts must include current photos of all users associated with the account. Photos can be taken at the front desk. This is for enhanced security and personalized service.",
           },
         ],
       },
@@ -626,7 +608,7 @@ export default function PolicyDetail() {
             Back to Policies
           </Link>
           <p className="text-ink-mid text-[13px] leading-[1.72] mt-8">
-            Expanded policy copy restored from WSC's prior website policy crawl and current site policy references. For final enforcement questions, confirm with WSC staff.
+            For final enforcement questions, confirm with WSC staff.
           </p>
         </div>
       </section>

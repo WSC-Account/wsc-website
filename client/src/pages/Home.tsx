@@ -41,7 +41,7 @@ const SUMMER_KIDS_IMG = "/images/wsc/summer-camp.webp";
 
 const campusFacts = [
   { label: "Tennis courts", detail: "8 indoor + 1 outdoor" },
-  { label: "Driving range", detail: "23+ covered bays with ball tracking" },
+  { label: "Driving range", detail: "23+ covered bays, 19 with Toptracer" },
   { label: "Swing Lab", detail: "4 golf simulators" },
   { label: "Fitness centers", detail: "Main Gym and Athletic Performance Lab" },
   { label: "Campus", detail: "67 acres" },
@@ -52,7 +52,7 @@ const disciplines = [
   {
     tag: "Golf",
     name: "Golf",
-    desc: "A public driving range, grass tees, and a 2.5-acre short-game area. Coaching for juniors and adults.",
+    desc: "A public driving range, seasonal grass tees, and a 2.5-acre short-game area. Coaching for juniors and adults.",
     img: GOLF_IMG,
     imageAlt: "Golf practice facilities at Woodinville Sports Club",
     imagePosition: "center",

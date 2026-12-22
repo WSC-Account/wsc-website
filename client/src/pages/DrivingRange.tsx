@@ -73,24 +73,24 @@ const priceCards = [
 ];
 
 const quickStats = [
-  { value: "75", label: "Total Bays" },
   { value: "23+", label: "Covered Bays" },
-  { value: "40+", label: "Grass Bays" },
+  { value: "19", label: "Toptracer Bays" },
+  { value: "30+", label: "Seasonal Grass Tees" },
   { value: "2.5", label: "Short-Game Acres" },
 ];
 
 const sectionLinks = [
   { href: "#pricing", label: "Pricing" },
   { href: "#toptracer", label: "Toptracer" },
-  { href: "#grass-tees", label: "Grass Bays" },
+  { href: "#grass-tees", label: "Grass Tees" },
   { href: "#short-game", label: "Short Game" },
   { href: "#facility", label: "Facility" },
   { href: "#memberships", label: "Memberships" },
 ];
 
 const grassTeeFeatures = [
-  "Grass bays for natural practice",
-  "Open all year",
+  "30+ grass tees for natural practice",
+  "Open seasonally",
   "Open to the public",
   "Built for full-swing range sessions",
 ];
@@ -139,7 +139,7 @@ export default function DrivingRange() {
             description: SEO.drivingRange.description,
             url: "https://www.woodinvillesportsclub.com/golf/driving-range",
             serviceType:
-              "Public driving range, Toptracer bays, grass bays, and short-game practice",
+              "Public driving range, Toptracer bays, seasonal grass tees, and short-game practice",
             image: HERO_IMG,
             audience:
               "Public golfers, families, junior golfers, and adult players",
@@ -150,7 +150,7 @@ export default function DrivingRange() {
       <PageHero
         eyebrow="WSC Golf Training Grounds"
         headline="Public Driving Range & Golf Training Grounds"
-        subtitle="75 total bays — 23+ covered with free Toptracer, plus outdoor grass tees — and 2.5 acres of short-game practice space, open to the public in Woodinville."
+        subtitle="23+ covered bays, 19 with free Toptracer, plus 30+ seasonal grass tees and 2.5 acres of short-game practice space. Open to the public in Woodinville."
         image={HERO_IMG}
         imagePosition="center 58%"
       />
@@ -314,10 +314,10 @@ export default function DrivingRange() {
         <div className="max-w-[1440px] mx-auto grid grid-cols-1 gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:gap-20 lg:items-center">
           <div>
             <p className="mb-5 text-[13px] uppercase tracking-[0.22em] text-volt">
-              Grass Bays
+              Grass Tees
             </p>
             <h2 className="mb-8 text-[clamp(26px,2.8vw,40px)] font-light leading-[1.15] tracking-[-0.02em]">
-              Grass bays for natural practice.
+              30+ grass tees, open seasonally.
             </h2>
             <div className="grid grid-cols-1 gap-[3px] sm:grid-cols-2">
               {grassTeeFeatures.map(feature => (
@@ -331,7 +331,7 @@ export default function DrivingRange() {
           </div>
           <ResponsiveImage
             src={GRASS_BAYS_IMG}
-            alt="Grass bays for natural practice at Woodinville Sports Club"
+            alt="Grass tees for natural practice at Woodinville Sports Club"
             loading="lazy"
             className="w-full aspect-[16/10] object-cover saturate-[0.68] brightness-[0.9]"
             style={{ objectPosition: "center 52%" }}
@@ -446,7 +446,7 @@ export default function DrivingRange() {
             Visit the Range
           </p>
           <h2 className="mb-8 text-[clamp(26px,3vw,42px)] font-light leading-[1.15] tracking-[-0.02em]">
-            Buckets, short game, Toptracer, and grass bays.
+            Buckets, short game, Toptracer, and seasonal grass tees.
           </h2>
           <div className="mx-auto grid max-w-[560px] grid-cols-1 gap-3 sm:grid-cols-2">
             <a
