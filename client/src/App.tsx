@@ -32,6 +32,7 @@ const Blog = lazy(() => import("./pages/Blog"));
 const BlogCategory = lazy(() => import("./pages/BlogCategory"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const About = lazy(() => import("./pages/About"));
+const NewHere = lazy(() => import("./pages/NewHere"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Accessibility = lazy(() => import("./pages/Accessibility"));
 const Policies = lazy(() => import("./pages/Policies"));
@@ -146,6 +147,7 @@ function Router() {
         <Route path="/blog/categories/:category" component={BlogCategory} />
         <Route path="/post/:slug" component={BlogPost} />
         <Route path="/about" component={About} />
+        <Route path="/new-here" component={NewHere} />
         <Route path="/contact" component={Contact} />
         <Route path="/accessibility" component={Accessibility} />
         <Route path="/privacy">{() => <Redirect to="/policies#privacy" />}</Route>

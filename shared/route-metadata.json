@@ -7,6 +7,19 @@
       "priority": "1.0"
     }
   },
+  "newHere": {
+    "image": "/images/wsc/contact-campus.webp",
+    "staticShell": true,
+    "sitemap": {
+      "changefreq": "weekly",
+      "priority": "0.8"
+    },
+    "utilityHeader": {
+      "eyebrow": "",
+      "headline": "New here? Find your first step.",
+      "subtitle": "Tell us who is playing and which sport. You will see where to start, what it costs and what to bring."
+    }
+  },
   "tennis": {
     "image": "/images/wsc/tennis-courts.webp",
     "staticShell": true,
