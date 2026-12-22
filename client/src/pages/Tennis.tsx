@@ -25,6 +25,9 @@ const TENNIS_HERO_IMG = TENNIS_PLAYER_IMG;
 const TENNIS_COACH_BALL_FEED_IMG = "/images/wsc/tennis-coach-ball-feed.webp";
 const TENNIS_COACH_CONVERSATION_IMG = "/images/wsc/tennis-coach-conversation.webp";
 const TENNIS_COACH_INSTRUCTION_IMG = "/images/wsc/tennis-coach-court-instruction.webp";
+const TENNIS_INDOOR_COURTS_IMG = "/images/wsc/tennis-indoor-courts.webp";
+const TENNIS_JUNIOR_BACKHAND_IMG = "/images/wsc/tennis-junior-backhand.webp";
+const TENNIS_JUNIOR_RALLY_IMG = "/images/wsc/campus-dome.webp";
 const TENNIS_JUNIOR_BALL_BASKET_IMG = "/images/wsc/tennis-junior-ball-basket.webp";
 const TENNIS_JUNIOR_CONFIDENCE_IMG = "/images/wsc/tennis-junior-confidence.webp";
 const TENNIS_JUNIOR_POINT_PLAY_IMG = "/images/wsc/tennis-junior-point-play.webp";
@@ -41,16 +44,16 @@ const SECTION_SPACING_TIGHT = "px-6 py-14 lg:px-14 lg:py-28";
 
 const programVisuals = [
   {
-    src: TENNIS_COACH_BALL_FEED_IMG,
+    src: TENNIS_COURTS_IMG,
     alt: "Tier 1 coach feeding tennis balls during a training session at Woodinville Sports Club",
     label: "Core instruction",
-    objectPosition: "center 43%",
+    objectPosition: "25% 24%",
   },
   {
-    src: TENNIS_JUNIOR_POINT_PLAY_IMG,
-    alt: "Junior tennis player striking a forehand during Tier 1 training at Woodinville Sports Club",
+    src: TENNIS_JUNIOR_BACKHAND_IMG,
+    alt: "Junior tennis player finishing a backhand during Tier 1 training at Woodinville Sports Club",
     label: "Junior pathway",
-    objectPosition: "center 44%",
+    objectPosition: "center 42%",
   },
   {
     src: TENNIS_COACH_CONVERSATION_IMG,
@@ -343,12 +346,12 @@ export default function Tennis() {
           </div>
           <div className="grid grid-cols-1 gap-[3px] sm:grid-cols-[minmax(0,1fr)_minmax(120px,0.34fr)]">
             <ResponsiveImage
-              src={TENNIS_COURTS_IMG}
-              alt="Indoor tennis courts at Woodinville Sports Club"
+              src={TENNIS_INDOOR_COURTS_IMG}
+              alt="Row of indoor tennis courts at Woodinville Sports Club"
               loading="lazy"
               pictureClassName="block h-full"
-              className="min-h-[320px] w-full object-cover saturate-[0.55] brightness-[0.85] sm:min-h-[420px]"
-              style={{ objectPosition: "25% 24%" }}
+              className="min-h-[320px] w-full object-cover h-full sm:min-h-[420px]"
+              style={{ objectPosition: "center bottom" }}
             />
             <div className="grid grid-cols-2 gap-[3px] sm:grid-cols-1">
               <ResponsiveImage
@@ -759,11 +762,12 @@ export default function Tennis() {
 
       {/* Full-width visual break */}
       <FullWidthImage
-        src={TENNIS_COACH_INSTRUCTION_IMG}
-        alt="Tennis coach giving on-court instruction at Woodinville Sports Club"
+        src={TENNIS_JUNIOR_RALLY_IMG}
+        alt="Junior tennis player hitting a two-handed backhand at Woodinville Sports Club"
         caption="Tennis at WSC pairs high-repetition coaching with a clear player pathway."
         subcaption="Tier 1 Tennis Academy"
         height="medium"
+        imagePosition="center 18%"
       />
 
       {/* Tier 1 compact banner */}

@@ -19,6 +19,8 @@ const PICKLE_READY_IMG = "/images/wsc/pickleball-ready-position.webp";
 const PICKLE_TOURNAMENT_WINNERS_IMG = "/images/wsc/pickleball-tournament-winners.webp";
 const PICKLE_TOURNAMENT_PODIUM_IMG = "/images/wsc/pickleball-tournament-podium.webp";
 const PICKLE_TOURNAMENT_FINALISTS_IMG = "/images/wsc/pickleball-tournament-finalists.webp";
+const PICKLE_PADDLE_TAP_IMG = "/images/wsc/pickleball-paddle-tap.webp";
+const PICKLE_DOUBLES_IMG = "/images/wsc/pickleball-doubles-net.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Portal/Index/6689";
 
 const TOURNAMENT_DATES = [
@@ -314,13 +316,23 @@ export default function Pickleball() {
           ref={classesRef}
           className={`max-w-[1440px] mx-auto transition-all duration-700 ease-out ${classesVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
         >
-          <p className="text-accent-on-light text-[13px] tracking-[0.22em] uppercase mb-5">Instructional Classes</p>
-          <h2 className="text-[clamp(26px,2.8vw,38px)] font-light tracking-[-0.02em] leading-[1.15] mb-6">
-            Learn and improve.
-          </h2>
-          <p className="text-ink-mid text-[16px] leading-[1.82] mb-14 max-w-[680px]">
-            WSC offers two levels of instructional classes. A Class Registration Pass is required to sign up. No outside coaching is permitted.
-          </p>
+          <div className="mb-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+            <div>
+              <p className="text-accent-on-light text-[13px] tracking-[0.22em] uppercase mb-5">Instructional Classes</p>
+              <h2 className="text-[clamp(26px,2.8vw,38px)] font-light tracking-[-0.02em] leading-[1.15] mb-6">
+                Learn and improve.
+              </h2>
+              <p className="text-ink-mid text-[16px] leading-[1.82]">
+                WSC offers two levels of instructional classes. A Class Registration Pass is required to sign up. No outside coaching is permitted.
+              </p>
+            </div>
+            <ResponsiveImage
+              src={PICKLE_PADDLE_TAP_IMG}
+              alt="Two pickleball players tapping paddles after a game at Woodinville Sports Club"
+              loading="lazy"
+              className="w-full aspect-[3/2] object-cover"
+            />
+          </div>
 
           <div className="space-y-0">
             <div className="grid grid-cols-1 lg:grid-cols-[200px_1fr_auto] gap-4 lg:gap-12 items-baseline py-8 border-b border-wsc-border">
@@ -468,6 +480,13 @@ export default function Pickleball() {
             </p>
           </div>
           <div className="space-y-[3px]">
+            <ResponsiveImage
+              src={PICKLE_DOUBLES_IMG}
+              alt="Pickleball doubles players trading shots at the net at Woodinville Sports Club"
+              loading="lazy"
+              className="w-full aspect-[16/9] object-cover"
+              style={{ objectPosition: "center 90%" }}
+            />
             <div className="bg-parchment p-8">
               <h3 className="text-[18px] font-light tracking-[-0.01em] mb-3">Saturday DUPR Ladders</h3>
               <div className="space-y-2">

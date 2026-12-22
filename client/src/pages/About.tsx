@@ -4,12 +4,40 @@
  */
 import { Link } from "wouter";
 import PageHero from "@/components/PageHero";
+import PhotoCarousel from "@/components/PhotoCarousel";
 import ResponsiveImage from "@/components/ResponsiveImage";
 import StructuredData, { getBreadcrumbSchema } from "@/components/StructuredData";
 import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 
-const HERO_IMG = "/images/wsc/campus-dome.webp";
+const HERO_IMG = "/images/wsc/contact-campus.webp";
+const CAMPUS_PHOTOS = [
+  {
+    src: "/images/wsc/golf-grounds-evening.webp",
+    alt: "Covered driving range, putting green, and mini-golf course at Woodinville Sports Club in the evening",
+    caption: "Driving range, putting green, and mini-golf",
+  },
+  {
+    src: "/images/wsc/tennis-indoor-courts.webp",
+    alt: "Row of indoor tennis courts under a peaked roof at Woodinville Sports Club",
+    caption: "Indoor tennis courts",
+  },
+  {
+    src: "/images/wsc/pickleball-dome.webp",
+    alt: "Pickleball courts inside the Dome at Woodinville Sports Club",
+    caption: "Pickleball in the Dome",
+  },
+  {
+    src: "/images/wsc/swing-lab-simulators.webp",
+    alt: "Golf simulator bays in the Swing Lab at Woodinville Sports Club",
+    caption: "Swing Lab golf simulators",
+  },
+  {
+    src: "/images/wsc/gym-main-interior.webp",
+    alt: "Strength equipment and tree-lined windows in the main gym at Woodinville Sports Club",
+    caption: "Main gym",
+  },
+] as const;
 const VISION_IMAGES = [
   {
     src: "/images/wsc/tennis-coach-court-instruction.webp",
@@ -55,7 +83,8 @@ export default function About() {
         headline="Elevating Athletic Excellence Since 1976."
         subtitle="Where passion meets performance, and community thrives through sport."
         image={HERO_IMG}
-        imagePosition="center top"
+        imagePosition="center 60%"
+        overlayClassName="bg-gradient-to-t from-dark-bg/85 via-dark-bg/50 to-dark-bg/10"
         avoidHeaderCrop
       />
 
@@ -201,6 +230,10 @@ export default function About() {
           <p className="text-ink-mid text-[16px] leading-[1.82] mb-14 max-w-[680px]">
             Our campus is purpose-built for athlete development. Every court, bay, and training space is designed to support structured programming — from junior development through elite competition. Facility access is managed through CourtReserve to balance academy training with member, guest, and program play.
           </p>
+
+          <div className="mb-14">
+            <PhotoCarousel label="Photos of the campus" photos={CAMPUS_PHOTOS} />
+          </div>
 
           <div className="grid grid-cols-2 lg:grid-cols-5 gap-6">
             {[

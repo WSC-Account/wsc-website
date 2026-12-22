@@ -1,0 +1,794 @@
+{
+  "processing": "EXIF orientation applied, converted to sRGB, optional crop, Pillow LANCZOS resize to 1920px longest side (1500px for cabin-exterior), WebP q82 method 6, AVIF q55 speed 6, metadata stripped. No retouching.",
+  "assets": [
+    {
+      "slug": "tennis-indoor-courts",
+      "source": {
+        "title": "IMG_2161.HEIC",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 1610518,
+        "sha256": "bc8df2f1158dca2b33f93b0cebe4398b5b95213c723c0aa6859dea1da512858e"
+      },
+      "crop": [
+        0,
+        500,
+        4032,
+        3024
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/tennis-indoor-courts.webp",
+          "width": 1920,
+          "height": 1202,
+          "bytes": 225434,
+          "sha256": "e4a849b6cd1f370338133292983d18a3bec0372e094c912bb5880e38175a2ae3"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-full.avif",
+          "width": 1920,
+          "height": 1202,
+          "bytes": 146519,
+          "sha256": "f38242a1386fe683cd8757068b702192344e24aef0175743af44690d3210d06e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-720.webp",
+          "width": 720,
+          "height": 451,
+          "bytes": 46634,
+          "sha256": "6c8dbe04d8d345162c9243c79140c9491a133dfafee3f6a8805c4797abf1a9cd"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-720.avif",
+          "width": 720,
+          "height": 451,
+          "bytes": 28778,
+          "sha256": "e9f1b41c8c4547ab160431dd80b6738481e80e08b4b3f698e69cfe45f4dd8d3c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-900.webp",
+          "width": 900,
+          "height": 563,
+          "bytes": 67978,
+          "sha256": "20d7bb696e925a08f2d080dd6193b3693ded573d9bb6c119abc8b139ad57c637"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-900.avif",
+          "width": 900,
+          "height": 563,
+          "bytes": 42002,
+          "sha256": "0ec5585827399ddca9d9de12776e93a1e86a4ed093688f2d118d01b2bc775604"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 106614,
+          "sha256": "f5c13240d70bfeff5162cf05538a7965e861ff7646211e29748cb8b2d11f3f27"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-indoor-courts-1200.avif",
+          "width": 1200,
+          "height": 751,
+          "bytes": 68309,
+          "sha256": "7bfe07f22a7272a5af6f24d333cb8cf5ead03b869928e7e4bd3b45dccd7c7f13"
+        }
+      ]
+    },
+    {
+      "slug": "tennis-adult-backhand",
+      "source": {
+        "title": "IMG_8971.JPG",
+        "width": 1728,
+        "height": 2592,
+        "bytes": 1869969,
+        "sha256": "65928b62efe89baa4dff623ae85da66675a74cfad2f9eb021c523a429a6217e5"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/tennis-adult-backhand.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 107590,
+          "sha256": "572d2f39f29c81223edfe4ed1152e5d89dacb726a84463804f44d504f9f00598"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-full.avif",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 76759,
+          "sha256": "e686452af7d034dd3906014bbc7035e3018e7d1d90a0ab35ea499bd50fccd08c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-720.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 25678,
+          "sha256": "db5da54deda1bdb469731e170962b26960b73bde48dbd47dfccdf9fea513bac7"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-720.avif",
+          "width": 480,
+          "height": 720,
+          "bytes": 16400,
+          "sha256": "8f778416673c5cdf19574cc8b654e2a5aafb4288adb863cfcd1de24c87f1f39f"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-900.webp",
+          "width": 600,
+          "height": 900,
+          "bytes": 35760,
+          "sha256": "7495bd582c63db1dc35328c57f460e5ec74e36a1e238b8ce78fdde2212f6cf9f"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-900.avif",
+          "width": 600,
+          "height": 900,
+          "bytes": 22313,
+          "sha256": "2c2ff74f881ff480e03ade9c70f8c03325e01d1ab36070b97b6907737f3a527e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-1200.webp",
+          "width": 800,
+          "height": 1200,
+          "bytes": 52852,
+          "sha256": "8c370e2a018519f657b0d308f0d69bbeade1afeec17dd1180b922ccfe7bbb781"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/tennis-adult-backhand-1200.avif",
+          "width": 800,
+          "height": 1200,
+          "bytes": 34484,
+          "sha256": "92d8a52f45f3d6896c737ae4dffb2ea01411f07618200f52743389e81c06a2f9"
+        }
+      ]
+    },
+    {
+      "slug": "pickleball-paddle-tap",
+      "source": {
+        "title": "two women paddle tap sportsmanship after game.jpg",
+        "width": 2592,
+        "height": 1728,
+        "bytes": 2324925,
+        "sha256": "afb24098efeecbe880ac4696dc4f49d465482152b9dcfbe0939a708f54af1f13"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/pickleball-paddle-tap.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 195220,
+          "sha256": "7538491537c52fce7c8d1fae645fa7dc093fd768a0e216297d76b997e9a579e6"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-full.avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 136273,
+          "sha256": "19a50416f15e555d9fd06f919cbaf50dccc09489c53cbfd0f8616843db14f77a"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 41670,
+          "sha256": "fc84bcc474de49a7ce7329b32d257e66bd74e64e706b0a89afdcd22c06ba7435"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 24097,
+          "sha256": "085753114125edc2fc3034ccf3cb64de873d964a2f456e3f546c4e201ef3696e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 59762,
+          "sha256": "31feb1be8f8627d73b98e500fc2dc1bbbe80900d24ffd378abf70b08a488cd11"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 36006,
+          "sha256": "90b3000802939495861acfc67ecf45e52337ab974d1fc5fc8fe3124d4726f462"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 92168,
+          "sha256": "e4420810c0b95633de3e01ca4dc851ac95aa05ef5ee65748fd1a266541b59920"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-paddle-tap-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 61256,
+          "sha256": "f0a4e97dd80aeb34c2e0581e112b3fd30545f77c48b266c4e55e56cdba2d0f7a"
+        }
+      ]
+    },
+    {
+      "slug": "pickleball-doubles-net",
+      "source": {
+        "title": "three men playing WSC court wide action shot.jpg",
+        "width": 2592,
+        "height": 1728,
+        "bytes": 2190596,
+        "sha256": "40f0941c3ba54d12021ff2d5c834a058c33a8ae71eafbd36fbd98dcbfc887b85"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/pickleball-doubles-net.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 164470,
+          "sha256": "04793a70c208065c3a2518ac1f2bdd4d5b83e368b95a7a8e9f71e2dfdea20bce"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-full.avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 110795,
+          "sha256": "66d40f034cdd261c40a2f942ad2161cae7c7d4d63ac4d835a6f1f42fc182dd40"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 37536,
+          "sha256": "2dd775371624e7cb50dbb69e4af63f86e32db41566f400beaeae7ee87950f6c2"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 21239,
+          "sha256": "0fc78d1d93ac92a178465242455ba494598980bec8ca2942fbfbcbf3c493667d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 53276,
+          "sha256": "783fb0e5b50d79430e658ddc04244a9881bf029447b1c6a592818e1fc1bccb86"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 30322,
+          "sha256": "f1d9cd719582581b9269158037570e91d56cd5734a52e6f5e06b37ee75514309"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 80270,
+          "sha256": "c7e47a9501dd5b21350723b0340b1aee7c6529959d34db066853244abd39624d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pickleball-doubles-net-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 48014,
+          "sha256": "4a495aeed23ec3028a56663eeba094609394092bfe304d5309783f3d8f2d1034"
+        }
+      ]
+    },
+    {
+      "slug": "gym-sauna",
+      "source": {
+        "title": "4B1CA7B4-8C1B-4E6F-A1B6-AA757B47B72F_1_102_o.jpeg",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 826523,
+        "sha256": "8ce62ea5c4d52e3c8dd2ff180fba7c107f3138d2c3c48419196ff16f9a175cfa"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/gym-sauna.webp",
+          "width": 1440,
+          "height": 1920,
+          "bytes": 175548,
+          "sha256": "797accc2c5aa17b5e4cc4c3ddc49fb4a3b967adb36f8eb920961f60284293a3b"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-full.avif",
+          "width": 1440,
+          "height": 1920,
+          "bytes": 118026,
+          "sha256": "330d2df787c8379f1a93ab8b066df1ae43ba6af7d68d9ee71bbbfb8df10ec6b8"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-720.webp",
+          "width": 540,
+          "height": 720,
+          "bytes": 52062,
+          "sha256": "98d0e7a7b96b894a20ee93813d1e4d09d10c8c0b70ca0724a394899f95297715"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-720.avif",
+          "width": 540,
+          "height": 720,
+          "bytes": 28032,
+          "sha256": "3c0db5098c9e06f88fcb543b1c96b8cb73d8db53cebd3481346d26af15549d98"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-900.webp",
+          "width": 675,
+          "height": 900,
+          "bytes": 72734,
+          "sha256": "2a71e86c43f9d6091df0636e09e3b71204e0c125d56e598458cac769d4efcaff"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-900.avif",
+          "width": 675,
+          "height": 900,
+          "bytes": 41696,
+          "sha256": "ad1c03cdc2479b6fead6fd51b136fce02c7dca16479631f5f5338794f0a446ab"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-1200.webp",
+          "width": 900,
+          "height": 1200,
+          "bytes": 105272,
+          "sha256": "d242c1594ae26bc5ac37078cfab73fee0f4a79c8e018b02e6f74ae6af214efb3"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/gym-sauna-1200.avif",
+          "width": 900,
+          "height": 1200,
+          "bytes": 64095,
+          "sha256": "6170e5c798623908cffb8015f32767b8d6041b62a8bbbef471fb83dfe85d3c55"
+        }
+      ]
+    },
+    {
+      "slug": "pro-shop-rackets",
+      "source": {
+        "title": "WSC89.jpg",
+        "width": 1920,
+        "height": 1297,
+        "bytes": 570563,
+        "sha256": "6750c6e35c708b2dd19518f1f44622c8e2741face68181234712dff5af1840ad"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/pro-shop-rackets.webp",
+          "width": 1920,
+          "height": 1297,
+          "bytes": 392974,
+          "sha256": "5d6bbcb25c081f74b3a8102b1e3d385b2d6667446f6de55d718cd12786975589"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-full.avif",
+          "width": 1920,
+          "height": 1297,
+          "bytes": 220859,
+          "sha256": "02a9be3f22d968edd0643361e68a8f4db89c13abc4cfe957d3e53ba44c9b3c74"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-720.webp",
+          "width": 720,
+          "height": 486,
+          "bytes": 63888,
+          "sha256": "5ddc952c4af1c6f41166417884264b84dd76b0d1c9a122040b96dda9da4d54e0"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-720.avif",
+          "width": 720,
+          "height": 486,
+          "bytes": 35693,
+          "sha256": "cf8b5e5b36658dd7a242551fc6ae0307ebfc5923e67965f463242cecdee5baa4"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-900.webp",
+          "width": 900,
+          "height": 608,
+          "bytes": 92318,
+          "sha256": "527a4f01a37edc9c809c8c49ab76e7f75a613e05c1643fcf3848b4cb19e6368b"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-900.avif",
+          "width": 900,
+          "height": 608,
+          "bytes": 49855,
+          "sha256": "72629674696cb670ce16228370bb9cd2ae056383d393e515846e9012a3afda68"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-1200.webp",
+          "width": 1200,
+          "height": 811,
+          "bytes": 151364,
+          "sha256": "8efd3999504c7ea3a359f5bb824a1ea9873d45cc2e0d7bc56c45c5c6f44aa6c0"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/pro-shop-rackets-1200.avif",
+          "width": 1200,
+          "height": 811,
+          "bytes": 80982,
+          "sha256": "87e28001d39b94071544bf6965a1f6a9c2ea212d1d6928afbcfbcb6a5efe1c1a"
+        }
+      ]
+    },
+    {
+      "slug": "golf-grounds-evening",
+      "source": {
+        "title": "20240918_woodinville-1467.jpg",
+        "width": 5446,
+        "height": 3631,
+        "bytes": 10317338,
+        "sha256": "c83317579b071a5802958b28833b2b6e5c264d91c7a35490653de1830bc637f4"
+      },
+      "crop": [
+        1500,
+        500,
+        5446,
+        2720
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/golf-grounds-evening.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 268092,
+          "sha256": "60d0d61431e6f97355cdce35cf5f7de2eb1eedfe32d7ddd1ae7195a99a920dbc"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-full.avif",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 150346,
+          "sha256": "a7a210c0339d2315aaeb7e4ecf2a3fffa78db4e2575bb5c0b9087bd5f7da6456"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-720.webp",
+          "width": 720,
+          "height": 405,
+          "bytes": 55038,
+          "sha256": "5555966267404ef32fb9dadc6a1aa619fe6c861440aa30bb117179ac3a1e7f68"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-720.avif",
+          "width": 720,
+          "height": 405,
+          "bytes": 31647,
+          "sha256": "af8e65f5f6cc5137ba6114f2aea3f0fd475f91d93094756be6cad1734a5e65ac"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-900.webp",
+          "width": 900,
+          "height": 506,
+          "bytes": 79522,
+          "sha256": "284a7d3ae66b79f8d6364bb3ae371a9413758c086f53a77334003f348466d906"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-900.avif",
+          "width": 900,
+          "height": 506,
+          "bytes": 45748,
+          "sha256": "e4ad358170601a5cebbaead98aa690d2784dfbd83e47f7f6468cdde1b5a389bc"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "bytes": 126960,
+          "sha256": "4c4364adeaa1080ea777b9462e5b92f7ded16912cc65acde4eb26b41eeee3409"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-grounds-evening-1200.avif",
+          "width": 1200,
+          "height": 675,
+          "bytes": 72504,
+          "sha256": "141fc12546c4491249b8222cadce5b8ff5f281e6f63aee46d8c5822c690d6a68"
+        }
+      ]
+    },
+    {
+      "slug": "cabin-exterior",
+      "source": {
+        "title": "IMG_2373.jpg",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 6538878,
+        "sha256": "eeb03f2c2b7ac05917d11d592f5af80691a97e05f6813e36c91d2a3e0416d09f"
+      },
+      "crop": [
+        0,
+        200,
+        4032,
+        2888
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/cabin-exterior.webp",
+          "width": 1500,
+          "height": 1000,
+          "bytes": 506248,
+          "sha256": "ddd536ac438e03fc358fab5cc547610c0466b3f70e722f69f92d58adb3a80661"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-full.avif",
+          "width": 1500,
+          "height": 1000,
+          "bytes": 262716,
+          "sha256": "6486335c6582877a405c65858d6325a3fa4ca09ca92c40295b56f7dede6a5867"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 111586,
+          "sha256": "1b2ada47ae2dd736be80144c52cc9be2a2dd11be7d1e0c58313df51d9b367db4"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 57616,
+          "sha256": "44d98e889d4caa7aafcf0c40246170dc28ae99da6fb2a8d0197eb731f41e9fcb"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 176798,
+          "sha256": "abe3c8e2954f2d70dc23561dbf7ff3468108c70656448beb6ac4b68412f38e4c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 93149,
+          "sha256": "99c070b73024605bee353a3bfbb30ff4c95601a972e2b41d0b69458868d0ac87"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 320280,
+          "sha256": "18dd42da966a4c997a063b5a2bd6fac99ac63136f24d20b71101c462cffcaa0d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 164194,
+          "sha256": "64f4dde8f9153c3b1dc4dd280f75a8ce8afe9503fac810fc95f5750447b52097"
+        }
+      ]
+    },
+    {
+      "slug": "cabin-fireplace",
+      "source": {
+        "title": "IMG_1009.jpg",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 3090698,
+        "sha256": "7a709c784165db594a0017c49bc1bc4922ea55f458a0693c5f3aac8a49560cae"
+      },
+      "crop": [
+        960,
+        380,
+        2860,
+        1805
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/cabin-fireplace.webp",
+          "width": 1900,
+          "height": 1425,
+          "bytes": 340042,
+          "sha256": "12f38d8e5ea7ba51da4c1f956efa1b1f7139fee0b3e9b67e5658405cc9077543"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-full.avif",
+          "width": 1900,
+          "height": 1425,
+          "bytes": 207369,
+          "sha256": "c8a9b521ff77de8c7f12b7fd26fb31e5648a8c1d281d24c96ac9e562e07ded0c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-720.webp",
+          "width": 720,
+          "height": 540,
+          "bytes": 83760,
+          "sha256": "4feb1f28456e33299a444988a292ee6368145544fd358ba9a5b525b0c33cf70e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-720.avif",
+          "width": 720,
+          "height": 540,
+          "bytes": 45693,
+          "sha256": "08dc2a266d022354a0040899d4b4d9d6a030e2ec51cb40fe401c694d2dcd6962"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-900.webp",
+          "width": 900,
+          "height": 675,
+          "bytes": 117036,
+          "sha256": "d9ea6054f3179ed21830c9bae4fa38a2a095edf92829909a55eca5b7309e371a"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-900.avif",
+          "width": 900,
+          "height": 675,
+          "bytes": 64888,
+          "sha256": "6365da40c25b44ecce484aecf9275a155d6e940a6cf21675acbd0ec5524d9854"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 180564,
+          "sha256": "519f2157adbaacd1e3583e2f531fb08660d537fe394dad920b66b8a8f7174617"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-1200.avif",
+          "width": 1200,
+          "height": 900,
+          "bytes": 101101,
+          "sha256": "3c381fdb9f352a4d8990eb6ba8a79a377c5e01b1328b14cc6b90d6dd59a62572"
+        }
+      ]
+    },
+    {
+      "slug": "golf-adult-lesson",
+      "source": {
+        "title": "IMG_9181.JPG",
+        "width": 6240,
+        "height": 4160,
+        "bytes": 7099808,
+        "sha256": "1322b2f1e535c96d49fa5501da2b7e8d77ab6fdec01bd3b0f178bb1f5ff34677"
+      },
+      "crop": [
+        0,
+        0,
+        6030,
+        4160
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/golf-adult-lesson.webp",
+          "width": 1920,
+          "height": 1325,
+          "bytes": 190674,
+          "sha256": "316e5b6e91778df44156643d59562957118882f39fbd4ba3d93ee5301143e167"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-full.avif",
+          "width": 1920,
+          "height": 1325,
+          "bytes": 122207,
+          "sha256": "61ef4c1e1c630ed8dd1a3633d32bad3790e09e789e884df7f7a16daae2f3926d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-720.webp",
+          "width": 720,
+          "height": 497,
+          "bytes": 47448,
+          "sha256": "34f77c113d9186c364308e23fa313015b0190f28c3bee47b4ca815b76e76f180"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-720.avif",
+          "width": 720,
+          "height": 497,
+          "bytes": 27867,
+          "sha256": "6ffd309aa3829a54449e48271195bdb7749a70fac99c7cff586a0d61ada12b9e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-900.webp",
+          "width": 900,
+          "height": 621,
+          "bytes": 63300,
+          "sha256": "c1caf4c68fe9ed5bfb2185189bea1eed8acc0c38163fe05df1a4acd0eebcd290"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-900.avif",
+          "width": 900,
+          "height": 621,
+          "bytes": 38521,
+          "sha256": "aee0a4e0a9e22f395baddfe77ca13ce682a0d661f7e8553d43cf4e39cf4b4029"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-1200.webp",
+          "width": 1200,
+          "height": 828,
+          "bytes": 97044,
+          "sha256": "9ebcf94df1b1895ce41675580d75a21e9283101281bf555963b4e8bb34d01359"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-1200.avif",
+          "width": 1200,
+          "height": 828,
+          "bytes": 59245,
+          "sha256": "19f9d7c7e6edf42da2f52532982d1b09c72dfe8ed1cae4647c0c5b05497b5567"
+        }
+      ]
+    },
+    {
+      "slug": "jeff-madden",
+      "source": {
+        "title": "20260915_160709 - v3-Jeff Maden.jpg",
+        "width": 1622,
+        "height": 2165,
+        "bytes": 436436,
+        "sha256": "29a017c6f509c939bf6c9f100666f55dd194c53a3061d52cbd90a79ca01856e1"
+      },
+      "crop": [
+        0,
+        290,
+        1622,
+        1371
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/jeff-madden.webp",
+          "width": 1622,
+          "height": 1081,
+          "bytes": 54246,
+          "sha256": "8c0e275f5c32b33a6913aa14e790d13bf2995f8b6c25ffc377b5de8d50f85440"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-full.avif",
+          "width": 1622,
+          "height": 1081,
+          "bytes": 43625,
+          "sha256": "82d3db2447fbb1e2fd1bb4a3cd7e15c171bccf53f9b41b710767089e224075f5"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 15478,
+          "sha256": "685f01c8e2436dcc59f0d2d6b2c4e73525793a6c2312a11a402a4b4c634ad365"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 11686,
+          "sha256": "2c462da729547720aec437f63ce499bae125dcc4ebac40fdc5b01a6732f9c28a"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 21946,
+          "sha256": "4eae61fa64c5819a352e7a58c7ca3070be94cd6542074fff0b4f7a4ec7429816"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 16569,
+          "sha256": "8bc24d9155a049728ce4ef7af72a5e15cfeed72aadf69a1fc6e0c04cfa908e6b"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 33852,
+          "sha256": "888d2d6e8d9f3989708f11af3e56f405ed4c6df440121b8b07db6efe17244650"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 26279,
+          "sha256": "410ec5da3cc2e4044ca198117bc04a2aee4e9b306ba6499fd753555e25d8f7d4"
+        }
+      ]
+    }
+  ]
+}

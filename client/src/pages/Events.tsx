@@ -7,9 +7,10 @@ import { SEO } from "@/lib/seo-data";
 import { PrivateEventsInquiryForm } from "@/components/InquiryForms";
 
 const HERO_IMG = "/images/wsc/campus-sunset.webp";
-const CABIN_IMG = "/images/wsc/campus-dome.webp";
-const RANGE_IMG = "/images/wsc/golf-range-aerial.webp";
-const COURT_IMG = "/images/wsc/tennis-courts.webp";
+const CABIN_IMG = "/images/wsc/cabin-exterior.webp";
+const CABIN_INTERIOR_IMG = "/images/wsc/cabin-fireplace.webp";
+const RANGE_IMG = "/images/wsc/golf-grounds-evening.webp";
+const COURT_IMG = "/images/wsc/tennis-indoor-courts.webp";
 
 const eventTypes = [
   {
@@ -38,16 +39,19 @@ const venues = [
   {
     name: "The Cabin",
     image: CABIN_IMG,
+    alt: "Log cabin with a front deck and lawn at Woodinville Sports Club",
     desc: "Indoor dining, entertainment space, a cozy bar, an outdoor fire pit, and seating for special celebrations.",
   },
   {
     name: "Golf Range & Mini-Golf",
     image: RANGE_IMG,
+    alt: "Driving range, picnic tables, putting green, and mini-golf at Woodinville Sports Club",
     desc: "A relaxed setting for birthdays, corporate events, golf outings, Toptracer range play, and 18-hole mini-golf.",
   },
   {
     name: "Tennis & Pickleball",
     image: COURT_IMG,
+    alt: "Row of indoor tennis courts at Woodinville Sports Club",
     desc: "Eight indoor courts plus pickleball options for energetic team-building, casual gatherings, and sports parties.",
   },
 ];
@@ -88,6 +92,12 @@ export default function Events() {
             <p className="text-ink-mid text-[16px] leading-[1.82]">
               Event packages can be customized with food and drink, decorations, inflatables, DJs, instructors, tennis or golf activities, outdoor movies, servers, and other add-ons based on the occasion.
             </p>
+            <ResponsiveImage
+              src={CABIN_INTERIOR_IMG}
+              alt="Stone fireplace, log walls, and warm lighting inside the Cabin"
+              loading="lazy"
+              className="mt-10 w-full aspect-[4/3] object-cover saturate-[0.85]"
+            />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[3px]">
@@ -114,7 +124,7 @@ export default function Events() {
               <article key={venue.name} className="bg-parchment">
                 <ResponsiveImage
                   src={venue.image}
-                  alt={`${venue.name} event venue at Woodinville Sports Club`}
+                  alt={venue.alt}
                   loading="lazy"
                   className="w-full aspect-[4/3] object-cover saturate-[0.62] brightness-[0.9]"
                 />
