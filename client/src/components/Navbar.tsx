@@ -11,13 +11,11 @@ import {
   useState,
   type MouseEvent,
 } from "react";
-import { ChevronDown, Menu, X, Phone, Zap } from "lucide-react";
+import { ChevronDown, Menu, X, Phone } from "lucide-react";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
 const COURT_RESERVE_URL =
   "https://app.courtreserve.com/Online/Portal/Index/6689";
-
-const generatorNoticeEnds = Date.parse("2026-12-21T23:00:00-08:00");
 
 const membershipLinks = [
   { href: "/membership#membership-options", label: "Membership Options" },
@@ -72,19 +70,6 @@ const navLinks = [
 export default function Navbar() {
   const [location, setLocation] = useLocation();
   const season = useSessionCalendar();
-  const [showGeneratorNotice, setShowGeneratorNotice] = useState(
-    () => Date.now() < generatorNoticeEnds
-  );
-
-  useEffect(() => {
-    if (!showGeneratorNotice) return;
-    const timer = window.setTimeout(
-      () => setShowGeneratorNotice(false),
-      generatorNoticeEnds - Date.now()
-    );
-    return () => window.clearTimeout(timer);
-  }, [showGeneratorNotice]);
-
   const visibleNavLinks = navLinks.map(link => ({
     ...link,
     children: link.children?.filter(
@@ -215,15 +200,6 @@ export default function Navbar() {
         aria-label="Main navigation"
       >
         <div ref={navRef}>
-          {showGeneratorNotice && (
-            <p className="flex items-center justify-center gap-2 bg-volt-bright px-3 py-2 text-center text-sm font-semibold text-dark-bg sm:text-base">
-              <Zap aria-hidden="true" size={18} className="shrink-0" />
-              <span>
-                Woodinville Sports Club is open.{" "}
-                <span className="block sm:inline">Our generators are running.</span>
-              </span>
-            </p>
-          )}
           <div className="flex items-center justify-between px-6 py-3.5 lg:px-14 lg:py-3 border-b border-white/[0.08]">
             <Link
               href="/"
