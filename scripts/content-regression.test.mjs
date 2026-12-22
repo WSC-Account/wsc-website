@@ -173,12 +173,14 @@ test("personal training matching lives on buried ads landing page", () => {
 
 test("golf classes precede the range and preserve guest and member booking destinations", () => {
   const golf = read("client/src/pages/Golf.tsx");
+  const simulators = read("client/src/pages/GolfSimulators.tsx");
   const guide = read("client/src/components/GolfProgramGuide.tsx");
   const sectionStart = golf.indexOf("<GolfProgramGuide />");
   assert.ok(sectionStart > golf.indexOf("<PageHero") && sectionStart < golf.indexOf('id="driving-range"'));
   assert.match(golf, /href: "#junior-golf"/);
-  assert.match(golf, /https:\/\/app\.courtreserve\.com\/Online\/PublicBookings\/6689\?tab=reserve&step=initial/);
-  assert.match(golf, /https:\/\/app\.courtreserve\.com\/Online\/Portal\/Index\/6689/);
+  assert.match(golf, /href="\/golf\/simulators"/);
+  assert.match(simulators, /https:\/\/app\.courtreserve\.com\/Online\/PublicBookings\/6689\?tab=reserve&step=initial/);
+  assert.match(simulators, /https:\/\/app\.courtreserve\.com\/Online\/Portal\/Index\/6689/);
   assert.match(guide, /id="junior-golf"/);
   assert.match(guide, /name: "Intro to Golf", ages: "Ages 4 to 6"/);
   assert.match(guide, /name: "Golf Club", ages: "Ages 7 to 9"/);

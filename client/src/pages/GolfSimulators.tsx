@@ -5,13 +5,11 @@ import StructuredData, {
   getBreadcrumbSchema,
   getServiceSchema,
 } from "@/components/StructuredData";
-import { membershipPasses } from "@/lib/membership-passes";
 import { SEO } from "@/lib/seo-data";
 
 const SITE = "https://www.woodinvillesportsclub.com";
 const BAYS_IMG = "/images/wsc/swing-lab-simulators.webp";
 const PRACTICE_IMG = "/images/wsc/swing-lab-junior-practice.webp";
-const LESSON_IMG = "/images/wsc/swing-lab-private-lesson.webp";
 const GUEST_BOOKING_URL =
   "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial";
 const MEMBER_PORTAL_URL =
@@ -27,66 +25,27 @@ const textLink = "text-ink underline underline-offset-4 hover:text-ink-mid";
 
 const bookingSteps = [
   {
-    title: "Open the booking page",
-    text: "Guests book on CourtReserve without a membership. Members sign in first, so their member rate applies.",
+    title: "Open CourtReserve",
+    text: "Book as a guest, or sign in if you’re a member.",
   },
   {
     title: "Choose players and time",
-    text: "Up to four people can share a bay, for one or two hours. CourtReserve then shows the times that are open.",
+    text: "Up to four people can share a bay, for one or two hours.",
   },
   {
-    title: "Confirm your bay",
-    text: "Pick a time and you’ll see the price before you reserve. Simulators are booked in advance, so reserve before you drive over.",
+    title: "Check the price and reserve",
+    text: "You’ll see the price before you confirm.",
   },
 ];
 
 const waysToPlay = [
   {
     title: "Play a course",
-    text: "GSPro has more than 2,000 courses to choose from, so you can play a different one each visit.",
+    text: "Choose from more than 2,000 courses, on your own or in a match with friends.",
   },
   {
-    title: "Practice one thing",
-    text: "Use the on-screen range to work through a club or a shot, with numbers after every swing.",
-  },
-  {
-    title: "Play a match",
-    text: "Set up stroke play, match play, scramble, best ball, alternate shot or Stableford with your group.",
-  },
-];
-
-const readings = [
-  { name: "Ball speed", text: "How fast the ball leaves the clubface." },
-  { name: "Carry", text: "How far the ball flies before it lands." },
-  { name: "Total spin", text: "How much the ball spins, which affects height and stopping." },
-  { name: "Spin axis", text: "The tilt of that spin, which curves the ball left or right." },
-  { name: "Club path", text: "The direction the club is moving through impact." },
-  { name: "Angle of attack", text: "Whether the club is moving up or down at impact." },
-];
-
-const passFor = (id: string) => {
-  const pass = membershipPasses.find(item => item.id === id);
-  if (!pass) throw new Error(`Unknown membership pass: ${id}`);
-  return pass;
-};
-const courtAndRange = passFor("court-and-range");
-const allAccess = passFor("all-access");
-
-const access = [
-  {
-    name: "Guest",
-    cost: "No pass needed",
-    text: "Book online as a guest.",
-  },
-  {
-    name: courtAndRange.name,
-    cost: `${courtAndRange.rates[0].price} a ${courtAndRange.rates[0].period} + tax`,
-    text: "Reserve simulators up to 7 days ahead.",
-  },
-  {
-    name: allAccess.name,
-    cost: `From ${allAccess.rates[0].price} a ${allAccess.rates[0].period} + tax`,
-    text: "Reserve up to 10 days ahead and save 5% on simulators.",
+    title: "Practice your swing",
+    text: "See carry, ball speed, spin and club path after every shot.",
   },
 ];
 
@@ -119,9 +78,8 @@ export default function GolfSimulators() {
               Swing Lab indoor golf simulators
             </h1>
             <p className="max-w-[46ch] text-[17px] leading-relaxed text-parchment/85">
-              Four indoor bays in Woodinville where you can play a full course,
-              work on your swing or set up a match with friends. Bays start at
-              $48 an hour, and you don’t need a membership.
+              Play a course or work on your swing, whatever the weather. Four
+              bays, starting at $48 an hour. No membership needed.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
               <a
@@ -162,8 +120,8 @@ export default function GolfSimulators() {
               How to book
             </h2>
             <p className="mt-5 max-w-[42ch] text-[16px] leading-[1.75] text-ink-mid">
-              Every simulator reservation goes through CourtReserve, the club’s
-              online booking system.
+              You pay for the bay, not per person. The price depends on the day
+              and time. All-Access members save 5%.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <a
@@ -203,48 +161,19 @@ export default function GolfSimulators() {
         </div>
       </section>
 
-      <section
-        id="prices"
-        aria-labelledby="prices-heading"
-        className={`${section} bg-dark-bg text-parchment`}
-      >
-        <div className="mx-auto grid max-w-[1440px] gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <h2 id="prices-heading" className={heading}>
-            Starting at $48 an hour
-          </h2>
-          <div className="max-w-[60ch] text-[16px] leading-[1.75] text-parchment/80">
-            <p>
-              You pay for the bay, not per person, so one golfer or four costs
-              the same. The price depends on the day and time, and CourtReserve
-              shows it before you reserve.
-            </p>
-            <p className="mt-4">
-              Start times run from 6 am to 10 pm on weekdays and 7 am to 9 pm
-              on weekends. Holiday times can differ.
-            </p>
-          </div>
-        </div>
-      </section>
-
       <section aria-labelledby="play-heading" className={`${section} bg-parchment-mid`}>
         <div className="mx-auto grid max-w-[1440px] items-center gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
           <ResponsiveImage
             src={PRACTICE_IMG}
             alt="A golfer lining up a shot in a Swing Lab bay with shot numbers on the screen"
             loading="lazy"
-            className="aspect-[4/5] w-full object-cover"
+            className="aspect-[4/3] w-full object-cover"
             style={{ objectPosition: "center 30%" }}
           />
           <div>
             <h2 id="play-heading" className={heading}>
               What you can do in a bay
             </h2>
-            <p className="mt-5 max-w-[60ch] text-[16px] leading-[1.75] text-ink-mid">
-              You hit a real ball with a real club into a screen. A Uneekor
-              launch monitor above you reads the shot, and GSPro software shows
-              where it goes. The room has tables, seating and TVs for the
-              people waiting their turn.
-            </p>
             <dl className="mt-8">
               {waysToPlay.map(item => (
                 <div key={item.title} className="border-t border-ink/15 py-5">
@@ -253,123 +182,17 @@ export default function GolfSimulators() {
                 </div>
               ))}
             </dl>
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="readings-heading" className={`${section} bg-dark-bg text-parchment`}>
-        <div className="mx-auto max-w-[1440px]">
-          <h2 id="readings-heading" className={heading}>
-            What the screen tells you
-          </h2>
-          <p className="mt-5 max-w-[60ch] text-[16px] leading-[1.75] text-parchment/80">
-            Each swing gives you up to 24 data points. You don’t need all of
-            them. These six explain most shots.
-          </p>
-          <dl className="mt-10 grid gap-x-12 sm:grid-cols-2 lg:grid-cols-3">
-            {readings.map(item => (
-              <div key={item.name} className="border-t border-parchment/20 py-5">
-                <dt className="mb-1 text-[19px]">{item.name}</dt>
-                <dd className="m-0 text-[16px] leading-[1.65] text-parchment/80">{item.text}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section aria-labelledby="lessons-heading" className={`${section} bg-parchment`}>
-        <div className="mx-auto grid max-w-[1440px] items-center gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
-          <div>
-            <h2 id="lessons-heading" className={heading}>
-              Take a lesson in the Swing Lab
-            </h2>
-            <p className="mt-5 max-w-[60ch] text-[16px] leading-[1.75] text-ink-mid">
-              WSC golf coaches teach private lessons here and on the driving
-              range. Indoors, you and your coach can look at the numbers from
-              each swing together and see what a change does. Send a request and
-              tell us what you want to work on.
-            </p>
-            <Link
-              href="/golf-lessons"
-              className={`${button} mt-7 border border-ink/40 text-ink hover:bg-parchment-mid`}
-            >
-              Request a golf lesson
-            </Link>
-          </div>
-          <ResponsiveImage
-            src={LESSON_IMG}
-            alt="A golf coach adjusting a golfer’s backswing in front of a simulator screen"
-            loading="lazy"
-            className="aspect-[4/5] w-full object-cover"
-            style={{ objectPosition: "center 40%" }}
-          />
-        </div>
-      </section>
-
-      <section aria-labelledby="access-heading" className={`${section} bg-parchment-mid`}>
-        <div className="mx-auto grid max-w-[1440px] gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div>
-            <h2 id="access-heading" className={heading}>
-              Guests and members
-            </h2>
-            <p className="mt-5 max-w-[42ch] text-[16px] leading-[1.75] text-ink-mid">
-              Anyone can book. If you have a pass, sign in to CourtReserve
-              before you reserve.
-            </p>
-            <Link href="/membership" className={`${textLink} mt-5 inline-flex min-h-11 items-center text-[15px]`}>
-              Compare membership passes
-            </Link>
-          </div>
-          <dl className="border-t border-ink/15">
-            {access.map(item => (
-              <div
-                key={item.name}
-                className="grid gap-x-8 gap-y-1 border-b border-ink/15 py-6 sm:grid-cols-[1fr_1.3fr]"
-              >
-                <dt>
-                  <span className="block text-[19px]">{item.name}</span>
-                  <span className="text-[15px] text-ink-mid">{item.cost}</span>
-                </dt>
-                <dd className="m-0 text-[16px] leading-[1.7] text-ink-mid">{item.text}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
-
-      <section aria-labelledby="visit-heading" className={`${section} bg-parchment`}>
-        <div className="mx-auto grid max-w-[1440px] gap-10 lg:grid-cols-2 lg:gap-20">
-          <div>
-            <h2 id="visit-heading" className={heading}>
-              Swing Lab or driving range?
-            </h2>
-            <p className="mt-5 max-w-[60ch] text-[16px] leading-[1.75] text-ink-mid">
-              Choose the Swing Lab to play courses indoors or study your swing
-              numbers. Choose the range to buy a bucket and watch the ball fly
-              outside. The range is open to the public, no membership required.
-            </p>
-            <Link href="/golf/driving-range" className={`${textLink} mt-3 inline-flex min-h-11 items-center text-[15px]`}>
-              See range hours and prices
-            </Link>
-          </div>
-          <div>
-            <h2 className={heading}>Questions before you book</h2>
-            <p className="mt-5 max-w-[60ch] text-[16px] leading-[1.75] text-ink-mid">
-              Call the golf desk at{" "}
+            <p className="border-t border-ink/15 pt-6 text-[16px] leading-[1.75] text-ink-mid">
+              Want a coach with you?{" "}
+              <Link href="/golf-lessons" className={textLink}>
+                Request a golf lesson
+              </Link>
+              . Questions? Call the golf desk at{" "}
               <a href="tel:4254857319" className={`${textLink} whitespace-nowrap`}>
                 (425) 485-7319
               </a>
-              . The Swing Lab is on the WSC campus at 15327 140th Pl NE,
-              Woodinville, WA 98072, with free parking.
+              .
             </p>
-            <a
-              href={GUEST_BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className={`${button} mt-7 bg-dark-bg text-parchment hover:bg-dark-mid`}
-            >
-              Book a simulator
-            </a>
           </div>
         </div>
       </section>

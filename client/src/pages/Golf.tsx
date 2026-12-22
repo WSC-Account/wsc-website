@@ -20,15 +20,12 @@ const GOLF_HERO_IMG = "/images/wsc/golf-range-sunset.webp";
 const GOLF_GROUNDS_IMG = "/images/wsc/campus-sunset.webp";
 const GOLF_RANGE_BASKETS_IMG = "/images/wsc/golf-range-baskets.webp";
 const SIM_BAY_IMG = "/images/wsc/swing-lab-simulators.webp";
-const SIM_JUNIOR_IMG = "/images/wsc/swing-lab-junior-practice.webp";
-const SIM_LESSON_IMG = "/images/wsc/swing-lab-private-lesson.webp";
 const GOLF_COACHES_GROUP_IMG = "/images/wsc/golf-coaches-group.webp";
 const GOLF_COACHES_FIELD_GROUP_IMG = "/images/wsc/golf-coaches-field-group.webp";
 const GOLF_COACH_JOHN_IMG = "/images/wsc/golf-coach-john-wang.webp";
 const GOLF_COACH_DANIEL_IMG = "/images/wsc/golf-coach-daniel-jarvie.webp";
 const GOLF_COACH_STELLA_IMG = "/images/wsc/golf-coach-stella-kim.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Portal/Index/6689";
-const PUBLIC_SIMULATOR_BOOKING_URL = "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial";
 
 const GOLF_TRAINING_GROUNDS = [
   {
@@ -82,8 +79,6 @@ const GOLF_COACHES = [
 export default function Golf() {
   // Scroll-reveal hooks
   const { ref: rangeRef, isVisible: rangeVisible } = useScrollReveal({ threshold: 0.08 });
-  const { ref: swingLabRef, isVisible: swingLabVisible } = useScrollReveal({ threshold: 0.08 });
-  const { containerRef: simGalleryRef, visibleItems: simGalleryVisible } = useStaggerReveal(3, { staggerDelay: 140, threshold: 0.1 });
   const { ref: pricingRef, isVisible: pricingVisible } = useScrollReveal({ threshold: 0.1 });
   const { ref: whyRef, isVisible: whyVisible } = useScrollReveal({ threshold: 0.1 });
   const { containerRef: coachesRef, visibleItems: coachesVisible } = useStaggerReveal(3, { staggerDelay: 160, threshold: 0.1 });
@@ -177,95 +172,28 @@ export default function Golf() {
       </section>
 
       {/* Swing Lab */}
-      <section id="swing-lab" className="bg-dark-mid px-6 lg:px-14 py-24 lg:py-28 scroll-mt-[var(--site-header-height,130px)]">
-        <div
-          ref={swingLabRef}
-          className={`max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start transition-all duration-700 ease-out ${swingLabVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
-        >
+      <section id="swing-lab" className="bg-dark-mid px-6 lg:px-14 py-20 lg:py-24 scroll-mt-[var(--site-header-height,130px)]">
+        <div className="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
           <div>
-            <p className="text-volt-bright text-[13px] tracking-[0.22em] uppercase mb-6">Now Open</p>
-            <h2 className="text-parchment text-[clamp(26px,3vw,42px)] font-light leading-[1.1] tracking-[-0.02em] mb-6">
-              Swing Lab<br />Golf Simulators.
+            <h2 className="text-parchment text-[clamp(26px,3vw,42px)] font-light leading-[1.1] tracking-[-0.02em] mb-5">
+              Swing Lab golf simulators
             </h2>
-            <p className="text-parchment/80 text-[15px] leading-[1.8] max-w-[420px] mb-6">
-              Four professional-grade Uneekor simulators with GSPRO software. 24 data points captured in real time, providing feedback on every aspect of your swing and ball flight. Over 2,000 high-quality, user-created courses.
+            <p className="text-parchment/80 text-[16px] leading-[1.75] max-w-[46ch] mb-7">
+              Play a course or work on your swing indoors. Four bays, starting at $48 an hour. No membership needed.
             </p>
-            <ul className="space-y-2 mb-8">
-              {[
-                "Used for indoor private lessons and Tier 1 Golf Academy classes",
-                "Compete in stroke, scramble, stableford, match play, best ball, or alt shot",
-                "Tables, seating and TVs",
-                "Coming soon: Tournaments through Simulator Golf Tour (SGT)",
-              ].map((item, i) => (
-                <li key={i} className="text-parchment/80 text-[13px] leading-[1.72] flex items-start gap-2">
-                  <span className="text-volt-bright text-[10px] mt-1">—</span> {item}
-                </li>
-              ))}
-            </ul>
-            <a
-              href={PUBLIC_SIMULATOR_BOOKING_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block text-[12px] tracking-[0.14em] uppercase no-underline text-parchment border border-volt-bright px-7 py-3 hover:bg-volt hover:border-volt transition-colors duration-200"
+            <Link
+              href="/golf/simulators"
+              className="inline-flex min-h-11 items-center text-[15px] font-medium no-underline bg-volt-bright text-dark-bg px-6 py-3 hover:bg-parchment transition-colors duration-150"
             >
-              Book a Simulator as a Guest
-            </a>
-            <Link href="/golf/simulators" className="mt-4 flex min-h-11 w-fit items-center text-[15px] text-parchment underline underline-offset-4">
-              More about the Swing Lab
+              See the simulators and book
             </Link>
           </div>
-          <div>
-            <div className="grid grid-cols-2 gap-6 mb-10">
-              {[
-                { val: "4", label: "Simulators" },
-                { val: "24", label: "Data Points" },
-                { val: "2,000+", label: "Courses" },
-                { val: "Uneekor", label: "Technology" },
-              ].map((m, i) => (
-                <div key={i} className="py-6 border-t border-parchment/[0.1]">
-                  <div className="text-volt-bright text-[32px] font-light tracking-[-0.02em] leading-none mb-2">
-                    {m.val}
-                  </div>
-                  <div className="text-parchment/70 text-[11px] tracking-[0.14em] uppercase leading-[1.5]">
-                    {m.label}
-                  </div>
-                </div>
-              ))}
-            </div>
-            <div className="bg-dark-bg p-6 border-l-2 border-volt-bright">
-              <p className="text-volt-bright text-[13px] tracking-[0.18em] uppercase mb-2">Simulator Access</p>
-              <p className="text-parchment/80 text-[14px] leading-[1.72]">
-                Choose your number of players and how long you want to play to see available simulator times. No membership is required. Members can{" "}
-                <a href={COURT_RESERVE_URL} target="_blank" rel="noopener noreferrer" className="text-parchment underline underline-offset-4">
-                  sign in to CourtReserve for member rates
-                </a>.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Simulator photo gallery */}
-        <div ref={simGalleryRef} className="max-w-[1440px] mx-auto mt-14 grid grid-cols-1 md:grid-cols-3 gap-3">
-          {[
-            { src: SIM_JUNIOR_IMG, alt: "Junior golfer practicing in a Swing Lab simulator bay", caption: "Indoor reps in Swing Lab support year-round junior training" },
-            { src: SIM_LESSON_IMG, alt: "Golf coach guiding a junior golfer in the Swing Lab", caption: "Simulator lessons combine coaching with launch data" },
-            { src: SIM_BAY_IMG, alt: "Multiple simulator bays in the Swing Lab lounge", caption: "Four professional-grade bays with lounge seating" },
-          ].map((img, i) => (
-            <div
-              key={i}
-              className={`group relative overflow-hidden transition-all duration-700 ease-out ${simGalleryVisible[i] ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
-            >
-              <ResponsiveImage
-                src={img.src}
-                alt={img.alt}
-                loading="lazy"
-                className="w-full aspect-[4/3] object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
-                <p className="text-white text-[12px] tracking-[0.04em] px-5 pb-5">{img.caption}</p>
-              </div>
-            </div>
-          ))}
+          <ResponsiveImage
+            src={SIM_BAY_IMG}
+            alt="Two Swing Lab simulator bays with a table and stools between them"
+            loading="lazy"
+            className="w-full aspect-[3/2] object-cover"
+          />
         </div>
       </section>
 
