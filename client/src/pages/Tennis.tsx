@@ -519,7 +519,7 @@ export default function Tennis() {
           <div>
             <h2 className="text-3xl lg:text-4xl font-light mb-4">First tennis lessons start here</h2>
             <p className="text-ink-mid leading-relaxed max-w-3xl mb-6">
-              Core classes are for juniors ages 3 and up, with no experience or evaluation needed.
+              Tier 1 Core classes are for juniors ages 3 and up, with no experience or evaluation needed.
               See the levels, class days and what to bring.
             </p>
             <Link href="/tennis/kids" className="inline-flex min-h-11 items-center bg-volt-bright px-6 py-3 text-sm text-dark-bg no-underline transition-colors hover:bg-parchment-dark">

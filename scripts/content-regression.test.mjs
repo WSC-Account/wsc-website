@@ -722,7 +722,8 @@ test("junior tennis pathway sends performance-minded juniors to Tier 1 Tennis", 
 test("kids' lessons page covers first classes without prices and hands off to Tier 1", () => {
   const kids = read("client/src/pages/KidsTennis.tsx");
 
-  assert.match(kids, /start at age 3/);
+  assert.match(kids, /lessons at Tier 1 in Woodinville/);
+  assert.match(kids, /Classes start at age 3/);
   assert.match(kids, /juniorCoreSchedule\.classes\.map/);
   assert.match(kids, /What to bring/);
   assert.match(kids, /TIER_1_TENNIS_URL/);

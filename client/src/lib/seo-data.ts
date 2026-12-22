@@ -21,9 +21,9 @@ export const SEO = {
     path: "/tennis/adult",
   },
   kidsTennis: {
-    title: "Kids' Tennis Lessons in Woodinville",
+    title: "Kids' Tennis Lessons at Tier 1 in Woodinville",
     description:
-      "Tennis lessons for kids ages 3 and up at Woodinville Sports Club. See class levels, days and what to bring. No experience or evaluation needed.",
+      "Tier 1 tennis lessons for kids ages 3 and up at Woodinville Sports Club. See class levels, days and what to bring. No experience or evaluation needed.",
     path: "/tennis/kids",
   },
   summerTennis: {

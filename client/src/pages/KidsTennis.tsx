@@ -39,7 +39,7 @@ export default function KidsTennis() {
             { name: "Kids' Tennis Lessons", url: SEO.kidsTennis.path },
           ]),
           getServiceSchema({
-            name: "Kids' Tennis Lessons",
+            name: "Tier 1 Core Kids' Tennis Lessons",
             description: SEO.kidsTennis.description,
             url: `https://www.woodinvillesportsclub.com${SEO.kidsTennis.path}`,
             serviceType: "Group tennis lessons for children",
@@ -53,12 +53,12 @@ export default function KidsTennis() {
         <div className="max-w-[1440px] mx-auto grid lg:grid-cols-2">
           <div className="px-6 py-10 lg:px-14 lg:py-20 flex flex-col justify-center">
             <h1 className="text-[clamp(38px,5vw,66px)] font-light leading-[1.08] tracking-[-0.025em] mb-6">
-              Kids’ tennis lessons in Woodinville
+              Kids’ tennis lessons at Tier 1 in Woodinville
             </h1>
             <p className="text-parchment/80 text-lg leading-relaxed max-w-lg">
-              Our Core classes start at age 3. Your child doesn’t need any
-              experience or an evaluation to join, and our 8 indoor courts keep
-              tennis going all year.
+              Tier 1 coaches teach the Core classes here at Woodinville Sports
+              Club. Classes start at age 3, with no experience or evaluation
+              needed, and 8 indoor courts mean your child can play all year.
             </p>
             <div className="flex flex-wrap gap-3 mt-8">
               <a
@@ -95,8 +95,8 @@ export default function KidsTennis() {
             <div>
               <h2 className={`${heading} mb-4`}>Find your child’s level</h2>
               <p className="text-ink-mid leading-relaxed max-w-xl">
-                New players start in Jump Start. After that, each level is named
-                for the ball your child plays with. If they have played before,{" "}
+                Tier 1 Core has five levels. New players start in Jump Start.
+                After that, each level is named for the ball your child plays with. If they have played before,{" "}
                 <a href={COACH_EMAIL} className={textLink}>
                   ask a coach which level fits
                 </a>
@@ -233,8 +233,8 @@ export default function KidsTennis() {
                 . The Class Registration Pass covers your household.
               </li>
               <li className="pl-2">
-                Open CourtReserve and look for the Core level that fits your
-                child.
+                Open CourtReserve and look for the Core class that fits your
+                child. Tier 1 classes are booked there.
               </li>
               <li className="pl-2">
                 Choose a day. You’ll see the class cost and open places before
@@ -263,8 +263,8 @@ export default function KidsTennis() {
             <h2 className={`${heading} mb-6`}>When they’re ready for more</h2>
             <p className="text-ink-mid leading-relaxed mb-4">
               Some players start to want tournaments, or more hours on court.
-              Their next step is the academy at Tier 1 Performance, which trains
-              here at the club.
+              Their next step is the Tier 1 Academy, which trains here on the
+              same campus.
             </p>
             <p className="text-ink-mid leading-relaxed mb-6">
               The academy has after-school and full-time training, and it starts
@@ -276,7 +276,7 @@ export default function KidsTennis() {
               rel="noopener noreferrer"
               className={`${textLink} inline-flex min-h-11 items-center gap-2`}
             >
-              See the Tier 1 academy
+              See the Tier 1 Academy
               <ArrowUpRight size={16} aria-hidden="true" />
             </a>
           </div>
