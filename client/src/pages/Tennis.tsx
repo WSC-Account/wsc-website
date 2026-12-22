@@ -16,8 +16,6 @@ import { useScrollReveal, useStaggerReveal } from "@/hooks/useScrollReveal";
 import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 import { adultClasses, ADULT_CLASS_DETAILS } from "@/lib/adult-tennis";
-import { juniorCoreSchedule } from "@/lib/junior-core";
-import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
 const TENNIS_COURTS_IMG = "/images/wsc/tennis-courts.webp";
 const TENNIS_PLAYER_IMG = "/images/wsc/tennis-player.webp";
@@ -34,7 +32,6 @@ const TENNIS_ALUMNI_SIGN_IMG = "/images/wsc/tennis-tier1-alumni-sign.webp";
 const TENNIS_PLAYER_FOREHAND_IMG = "/images/wsc/tennis-player-forehand.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Portal/Index/6689";
 const TIER1_TENNIS_URL = "https://www.tier1nw.com/tennis";
-const TIER1_CORE_URL = "https://www.tier1nw.com/tennis/intro-classes";
 const TIER1_COACHES_URL = "https://www.tier1nw.com/tennis#tennis-coaches";
 const SECTION_SPACING = "px-6 py-16 lg:px-14 lg:py-28";
 const SECTION_SPACING_TIGHT = "px-6 py-14 lg:px-14 lg:py-28";
@@ -135,8 +132,6 @@ const coachHighlights = [
 ];
 
 export default function Tennis() {
-  const { today } = useSessionCalendar();
-  const showPublishedTimes = today <= juniorCoreSchedule.end;
   const [activeGalleryIndex, setActiveGalleryIndex] = useState(0);
   const activeGalleryItem = trainingGallery[activeGalleryIndex];
   const showPreviousGalleryItem = () => {
@@ -178,7 +173,7 @@ export default function Tennis() {
         headline="Tennis classes and court rentals"
         subtitle="Start with junior classes from age 3, find adult lessons and matchplay, or book a court for your own group."
         actions={[
-          { label: "Junior classes", href: "#junior-tennis" },
+          { label: "Kids' lessons", href: "/tennis/kids" },
           { label: "Adult classes", href: "/tennis/adult" },
           { label: "Court rental rates", href: "#court-booking" },
         ]}
@@ -269,14 +264,12 @@ export default function Tennis() {
                 ))}
               </ul>
             </div>
-            <a
-              href={TIER1_CORE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/tennis/kids"
               className="text-ink text-[12px] tracking-[0.12em] uppercase no-underline border-b border-volt pb-[3px]"
             >
-              Read the Core level guide
-            </a>
+              See kids' lessons
+            </Link>
           </div>
 
           {/* Adult Tennis */}
@@ -520,71 +513,26 @@ export default function Tennis() {
         </div>
       </section>
 
-      {/* Junior Core classes */}
+      {/* Kids' lessons live on /tennis/kids; this section keeps the old #junior-tennis links working. */}
       <section id="junior-tennis" className={`bg-parchment ${SECTION_SPACING} scroll-mt-[var(--site-header-height,130px)]`}>
-        <div className="max-w-[1440px] mx-auto">
-          <div className="mb-8 grid gap-5 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,0.8fr)] lg:gap-12">
-            <div>
-              <p className="text-accent-on-light text-[13px] tracking-[0.22em] uppercase mb-4">Junior Tennis at WSC</p>
-              <h2 className="text-3xl lg:text-4xl font-light mb-4">{showPublishedTimes ? "Junior Core class times" : "Junior Core class levels"}</h2>
-              <p className="text-ink-mid leading-relaxed max-w-3xl mb-3">
-                Core is the starting point for juniors ages 3 and up. You can register without an evaluation.
-                You’ll need a <Link href="/membership" className="text-ink underline underline-offset-4">pass that includes class registration</Link>.
-              </p>
-              <a href="mailto:Tier1@woodinvillesportsclub.com?subject=Junior%20Core%20placement" className="inline-flex min-h-11 items-center text-ink underline underline-offset-4">
-                Ask a coach which level fits your child
-              </a>
-            </div>
-            <aside className="self-center border-l-2 border-volt pl-5">
-              <h3 className="text-lg font-medium mb-2">Explore the Academy pathway</h3>
-              <p className="text-ink-mid leading-relaxed">For juniors ready for tournament training. See programs and player evaluations at Tier 1.</p>
-              <a href={TIER1_TENNIS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-ink underline underline-offset-4">
-                Explore Tier 1 Academy <ArrowUpRight size={16} aria-hidden="true" />
-              </a>
-            </aside>
+        <div className="max-w-[1440px] mx-auto grid gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,0.8fr)] lg:gap-12">
+          <div>
+            <h2 className="text-3xl lg:text-4xl font-light mb-4">First tennis lessons start here</h2>
+            <p className="text-ink-mid leading-relaxed max-w-3xl mb-6">
+              Core classes are for juniors ages 3 and up, with no experience or evaluation needed.
+              See the levels, class days and what to bring.
+            </p>
+            <Link href="/tennis/kids" className="inline-flex min-h-11 items-center bg-volt-bright px-6 py-3 text-sm text-dark-bg no-underline transition-colors hover:bg-parchment-dark">
+              See kids' tennis lessons
+            </Link>
           </div>
-          {showPublishedTimes ? (
-            <>
-              <p className="font-medium text-ink mb-2">{juniorCoreSchedule.label}</p>
-              <p className="text-sm text-ink-mid mb-6 max-w-3xl">
-                Times checked against CourtReserve on {juniorCoreSchedule.verifiedOn}. All times Pacific. Thursday classes skip Thanksgiving (Nov 26).
-                Select a time for live availability, pricing and registration.
-              </p>
-            </>
-          ) : (
-            <a href={COURT_RESERVE_URL} target="_blank" rel="noopener noreferrer" className="mb-6 inline-flex min-h-11 items-center gap-2 text-ink underline underline-offset-4">
-              Check current Core class times in CourtReserve <ArrowUpRight size={16} aria-hidden="true" />
+          <aside className="self-center border-l-2 border-volt pl-5">
+            <h3 className="text-lg font-medium mb-2">Explore the Academy pathway</h3>
+            <p className="text-ink-mid leading-relaxed">For juniors ready for tournament training. See programs and player evaluations at Tier 1.</p>
+            <a href={TIER1_TENNIS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-ink underline underline-offset-4">
+              Explore Tier 1 Academy <ArrowUpRight size={16} aria-hidden="true" />
             </a>
-          )}
-          <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {juniorCoreSchedule.classes.map(({ name, fit, times }) => (
-              <article key={name} className="border border-wsc-border bg-parchment-mid/40">
-                <div className="px-5 py-4">
-                  <h3 className="text-xl font-light">{name}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-mid">{fit}</p>
-                </div>
-                {showPublishedTimes && (
-                  <ul className="divide-y divide-wsc-border border-t border-wsc-border px-5">
-                    {times.map(({ day, time, event }) => (
-                      <li key={event} className="flex items-baseline justify-between gap-3 py-3 text-sm">
-                        <span className="text-ink-mid">{day}</span>
-                        <a
-                          href={`https://app.courtreserve.com/Online/Events/Details/6689/${event}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex items-baseline gap-1.5 text-ink underline underline-offset-4 hover:text-accent-on-light"
-                          aria-label={`${name}, ${day}, ${time} in CourtReserve`}
-                        >
-                          <span className="tabular-nums">{time}</span>
-                          <ArrowUpRight size={13} className="shrink-0" aria-hidden="true" />
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </article>
-            ))}
-          </div>
+          </aside>
         </div>
       </section>
 

@@ -8,6 +8,7 @@ import DeferredAppServices from "./components/DeferredAppServices";
 import MarketingAttribution from "./components/MarketingAttribution";
 
 const AdultTennis = lazy(() => import("./pages/AdultTennis"));
+const KidsTennis = lazy(() => import("./pages/KidsTennis"));
 const Tennis = lazy(() => import("./pages/Tennis"));
 const SummerTennis = lazy(() => import("./pages/SummerTennis"));
 const Golf = lazy(() => import("./pages/Golf"));
@@ -115,6 +116,7 @@ function Router() {
         <Route path="/" component={Home} />
         <Route path="/tennis" component={Tennis} />
         <Route path="/tennis/adult" component={AdultTennis} />
+        <Route path="/tennis/kids" component={KidsTennis} />
         <Route path="/tennis/summer-tennis" component={SummerTennis} />
         <Route path="/golf/driving-range" component={DrivingRange} />
         <Route path="/golf/tournaments" component={GolfTournaments} />

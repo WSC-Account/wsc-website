@@ -330,7 +330,7 @@ export default function Home() {
                 development.
               </p>
               <Link
-                href="/tennis#junior-tennis"
+                href="/tennis/kids"
                 className="home-text-link mt-4"
               >
                 Explore Junior Tennis{" "}

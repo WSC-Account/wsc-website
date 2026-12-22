@@ -42,6 +42,7 @@ export default function Footer() {
             {[
               { href: "/tennis", label: "Tennis" },
               { href: "/tennis/adult", label: "Adult Tennis" },
+              { href: "/tennis/kids", label: "Kids' Tennis Lessons" },
               { href: "/golf", label: "Golf" },
               { href: "/golf/tournaments", label: "Golf Tournaments" },
               { href: "/gym", label: "Fitness Center" },

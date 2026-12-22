@@ -159,7 +159,10 @@ test("merged navigation retains hash destinations and mobile keyboard controls",
   } else {
     await nav.getByRole("link", { name: "Tennis", exact: true }).hover();
   }
-  await nav.getByRole("link", { name: "Junior Tennis", exact: true }).click();
+  await nav.getByRole("link", { name: "Kids' Tennis Lessons", exact: true }).click();
+  await expect(page).toHaveURL(/\/tennis\/kids$/);
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Kids’ tennis lessons");
+  await page.goto("/tennis#junior-tennis");
   await expect(page).toHaveURL(/\/tennis#junior-tennis$/);
   await expect(page.locator("#junior-tennis")).toBeInViewport();
   await expect

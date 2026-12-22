@@ -31,7 +31,7 @@ const navLinks = [
     label: "Tennis",
     children: [
       { href: "/tennis/adult", label: "Adult Tennis" },
-      { href: "/tennis#junior-tennis", label: "Junior Tennis" },
+      { href: "/tennis/kids", label: "Kids' Tennis Lessons" },
       { href: "https://www.tier1nw.com/tennis", label: "Tier 1 Tennis" },
     ],
   },
