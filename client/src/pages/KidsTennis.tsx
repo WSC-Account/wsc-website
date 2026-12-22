@@ -134,7 +134,7 @@ export default function KidsTennis() {
                       rel="noopener noreferrer"
                       className={textLink}
                     >
-                      check CourtReserve for current times
+                      sign in to CourtReserve for current times
                     </a>
                     .
                   </p>
@@ -233,7 +233,7 @@ export default function KidsTennis() {
                 . The Class Registration Pass covers your household.
               </li>
               <li className="pl-2">
-                Open CourtReserve and look for the Core class that fits your
+                Sign in to CourtReserve and look for the Core class that fits your
                 child. Tier 1 classes are booked there.
               </li>
               <li className="pl-2">
