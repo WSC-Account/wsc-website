@@ -305,12 +305,11 @@ export default function NewHere() {
       >
         <div className="mx-auto grid max-w-[1328px] items-center gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
           <ResponsiveImage
-            src="/images/wsc/tennis-coach-conversation.webp"
-            alt="A Tier 1 coach talking with a player on an indoor court at Woodinville Sports Club"
+            src="/images/wsc/tennis-junior-point-play.webp"
+            alt="A junior tennis player hitting a forehand on an indoor court at Woodinville Sports Club"
             loading="lazy"
             sizes="(min-width: 1024px) 36vw, 100vw"
             className="aspect-[3/2] w-full object-cover"
-            style={{ objectPosition: "center 30%" }}
           />
           <div>
             <h2 className={heading}>Tier 1 is our academy</h2>
