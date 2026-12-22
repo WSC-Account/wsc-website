@@ -227,4 +227,12 @@ test("the cookie bar stays slim and leaves the end of the footer reachable", asy
   await footerButton.scrollIntoViewIfNeeded();
   await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
   await footerButton.click({ trial: true });
+
+  await dialog.getByRole("button", { name: "Manage" }).click();
+  await expect(async () => {
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    const footer = (await page.locator("footer").boundingBox())!;
+    const panel = (await dialog.boundingBox())!;
+    expect(footer.y + footer.height).toBeLessThanOrEqual(panel.y + 1);
+  }).toPass({ timeout: 5_000 });
 });

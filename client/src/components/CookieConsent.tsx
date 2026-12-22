@@ -94,13 +94,14 @@ export default function CookieConsent() {
 
   return (
     <div
+      ref={barRef}
       role="dialog"
       aria-label="Cookie consent"
       aria-modal="false"
       className="fixed inset-x-0 bottom-0 z-[60] max-h-[100dvh] overflow-y-auto border-t border-white/[0.08] bg-dark-bg/[0.97] pb-[env(safe-area-inset-bottom)] shadow-2xl backdrop-blur-md animate-in slide-in-from-bottom duration-500"
     >
       <div className="mx-auto max-w-[1440px] px-3 sm:px-6 lg:px-14">
-        <div ref={barRef} className="flex flex-wrap items-center justify-between gap-x-3 py-1.5">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 py-1.5">
           <p className="text-parchment text-[12px] leading-[1.4] sm:text-[13px]">
             We use cookies<span className="hidden sm:inline"> to improve the site and understand traffic</span>.{" "}
             <Link
