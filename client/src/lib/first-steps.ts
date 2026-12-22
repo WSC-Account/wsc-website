@@ -107,17 +107,19 @@ export function firstStep(
         ? {
             title: "Start with Tier 1 Core Jump Start",
             intro:
-              "Kids’ tennis at Woodinville is taught by Tier 1. Core Jump Start is their class for children who have never been on a court, with movement games and first swings. Core takes juniors from age 3, and you can register without an evaluation.",
+              "Tier 1 teaches kids’ tennis at Woodinville. Core Jump Start is for children who have never been on a court. Core starts at age 3, and you don’t need an evaluation.",
             image: {
               src: "/images/wsc/tennis-core-group.webp",
               alt: "Young tennis players on court with their WSC coach",
               position: "center 38%",
             },
             facts: [
-              { label: "When", lines: [classSessionText(today)] },
               {
-                label: "Price",
-                lines: ["CourtReserve shows the price for each class."],
+                label: "When and price",
+                lines: [
+                  classSessionText(today),
+                  "CourtReserve shows the price for each class.",
+                ],
               },
               passFact,
               {
@@ -230,10 +232,6 @@ export function firstStep(
               position: "center",
             },
             facts: [
-              {
-                label: "Price",
-                lines: ["CourtReserve shows the price for each class."],
-              },
               passFact,
               {
                 label: "Bring",

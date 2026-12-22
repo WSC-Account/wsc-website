@@ -13,7 +13,6 @@ import {
   TIER_1_TENNIS_URL,
 } from "@/lib/booking-links";
 import {
-  classPassPrice,
   firstStep,
   players,
   sports,
@@ -28,22 +27,29 @@ const heading =
   "text-[clamp(28px,3vw,40px)] font-light leading-[1.15] tracking-[-0.03em]";
 const inlineLink = "text-ink underline underline-offset-4";
 
-const tier1Programs = [
-  {
-    title: "First tennis lessons",
-    body: "Core classes are for juniors from age 3. You can register without an evaluation.",
-  },
-  {
-    title: "Golf classes",
-    body: "Juniors start at age 4. There are also beginner, women’s, men’s and senior classes for adults.",
-  },
-  {
-    title: "Academy training",
-    body: "For juniors ready to compete. Tennis players train after school or full time for tournaments and college tennis, and High Performance golf starts at age 10. Players need a coach’s approval to join.",
-  },
-];
-
 const visitFacts = [
+  {
+    title: "Joining a class",
+    body: (
+      <>
+        Create a{" "}
+        <a
+          href={COURT_RESERVE_PORTAL_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={inlineLink}
+        >
+          CourtReserve
+        </a>{" "}
+        account, add the Class Registration Pass, then register. Class fees are
+        separate. To book courts or use the gym,{" "}
+        <Link href="/membership" className={inlineLink}>
+          compare the passes
+        </Link>
+        .
+      </>
+    ),
+  },
   {
     title: "Getting here",
     body: (
@@ -62,15 +68,7 @@ const visitFacts = [
   },
   {
     title: "Checking in",
-    body: "Come in 10 to 15 minutes early and check in at the front desk or in the CourtReserve app before you go to your court.",
-  },
-  {
-    title: "Going to the driving range",
-    body: "You don’t need a pass. Buy a bucket at the range.",
-  },
-  {
-    title: "Hours",
-    body: "Tennis and gym: 6 am to 11 pm on weekdays, 7 am to 10 pm on weekends. Golf: 9 am to 10 pm every day. Holiday hours may vary.",
+    body: "Come 10 to 15 minutes early and check in at the front desk or in the CourtReserve app.",
   },
 ];
 
@@ -305,7 +303,7 @@ export default function NewHere() {
         id="tier-1"
         className="scroll-mt-[var(--site-header-height,130px)] border-t border-wsc-border px-6 py-12 lg:px-14 lg:py-20"
       >
-        <div className="mx-auto grid max-w-[1328px] items-start gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
+        <div className="mx-auto grid max-w-[1328px] items-center gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
           <ResponsiveImage
             src="/images/wsc/tennis-coach-conversation.webp"
             alt="A Tier 1 coach talking with a player on an indoor court at Woodinville Sports Club"
@@ -317,24 +315,10 @@ export default function NewHere() {
           <div>
             <h2 className={heading}>Tier 1 is our academy</h2>
             <p className="mt-4 max-w-[60ch] text-[16px] leading-[1.65] text-ink-mid">
-              Woodinville Sports Club is the place: the courts, the range, the
-              gym and your pass. Tier 1 Performance is the academy that
-              coaches here. It teaches kids’ tennis and our golf classes, from
-              a first lesson to tournament training.
+              Tier 1 Performance coaches kids’ tennis and golf classes here at
+              Woodinville Sports Club, from a first lesson to tournament
+              training.
             </p>
-            <dl className="mt-7 border-b border-ink/20">
-              {tier1Programs.map(program => (
-                <div
-                  key={program.title}
-                  className="grid gap-1 border-t border-ink/20 py-4 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-6"
-                >
-                  <dt className="text-[16px] font-medium">{program.title}</dt>
-                  <dd className="text-[16px] leading-[1.6] text-ink-mid">
-                    {program.body}
-                  </dd>
-                </div>
-              ))}
-            </dl>
             <div className="mt-5 flex flex-wrap gap-x-6 gap-y-1">
               <StepLink
                 link={{ label: "Explore Tier 1 Tennis", href: TIER_1_TENNIS_URL }}
@@ -352,7 +336,7 @@ export default function NewHere() {
       <section className="bg-parchment-mid px-6 py-12 lg:px-14 lg:py-20">
         <div className="mx-auto grid max-w-[1328px] gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
           <h2 className={heading}>Your first visit</h2>
-          <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
+          <dl className="space-y-7">
             {visitFacts.map(fact => (
               <div key={fact.title}>
                 <dt className="text-[18px] font-medium tracking-[-0.01em]">
@@ -364,55 +348,6 @@ export default function NewHere() {
               </div>
             ))}
           </dl>
-        </div>
-      </section>
-
-      <section className="px-6 py-12 lg:px-14 lg:py-20">
-        <div className="mx-auto grid max-w-[1328px] gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
-          <h2 className={heading}>How to join a class</h2>
-          <div>
-            <ol className="list-decimal space-y-4 pl-5 text-[16px] leading-[1.65] text-ink-mid marker:text-ink">
-              <li className="pl-2">
-                Create an account in{" "}
-                <a
-                  href={COURT_RESERVE_PORTAL_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={inlineLink}
-                >
-                  CourtReserve
-                </a>
-                , our booking site.
-              </li>
-              <li className="pl-2">
-                Add a Class Registration Pass. It costs {classPassPrice} and
-                covers your household. If you also want to book courts or use
-                the gym,{" "}
-                <Link href="/membership" className={inlineLink}>
-                  compare the passes
-                </Link>{" "}
-                first.
-              </li>
-              <li className="pl-2">
-                Choose your class and register. Class fees are separate from
-                the pass.
-              </li>
-            </ol>
-            <p className="mt-8 border-t border-wsc-border pt-6 text-[16px] leading-[1.65] text-ink-mid">
-              Prefer to talk to someone? Call the front desk at{" "}
-              <a href="tel:+14254871090" className={inlineLink}>
-                (425) 487-1090
-              </a>{" "}
-              or email{" "}
-              <a
-                href="mailto:info@woodinvillesportsclub.com"
-                className={`${inlineLink} [overflow-wrap:anywhere]`}
-              >
-                info@woodinvillesportsclub.com
-              </a>
-              .
-            </p>
-          </div>
         </div>
       </section>
     </div>

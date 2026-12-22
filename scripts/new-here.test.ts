@@ -17,7 +17,7 @@ test("every newcomer choice has a first step, facts and a real image", () => {
   for (const player of players)
     for (const sport of sports) {
       const step = firstStep(player.id, sport.id, "2026-12-22");
-      assert.ok(step.title && step.intro && step.facts.length >= 3);
+      assert.ok(step.title && step.intro && step.facts.length >= 2);
       assert.ok(step.facts.some(fact => fact.label === "Bring"));
       assert.ok(
         existsSync(new URL(`../client/public${step.image.src}`, import.meta.url))
