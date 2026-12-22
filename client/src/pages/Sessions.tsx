@@ -12,8 +12,8 @@ import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 const HERO_SLIDES = [
   { src: "/images/wsc/tennis-core-group.webp", position: "center 30%" },
   { src: "/images/wsc/junior-golf-academy-group.webp", position: "center 35%" },
-  { src: "/images/wsc/tennis-junior-point-play.webp", position: "center 45%" },
-  { src: "/images/wsc/apl-speed-training.webp", position: "center 30%" },
+  { src: "/images/wsc/tennis-junior-point-play.webp", position: "center 20%" },
+  { src: "/images/wsc/apl-speed-training.webp", position: "center 5%" },
   { src: "/images/wsc/pickleball-paddle-tap.webp", position: "center 40%" },
 ];
 
