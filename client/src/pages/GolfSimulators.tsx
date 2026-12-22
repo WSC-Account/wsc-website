@@ -40,20 +40,6 @@ const bookingSteps = [
   },
 ];
 
-// Guest rates and times as shown in CourtReserve on December 21, 2026.
-const rates = [
-  {
-    price: "$48",
-    name: "Off-peak",
-    times: ["Weekdays before 4 pm and at 10 pm", "Weekends before 10 am"],
-  },
-  {
-    price: "$60",
-    name: "Peak",
-    times: ["Weekdays from 4 pm to 10 pm", "Weekends from 10 am"],
-  },
-];
-
 const waysToPlay = [
   {
     title: "Play a course",
@@ -222,41 +208,21 @@ export default function GolfSimulators() {
         aria-labelledby="prices-heading"
         className={`${section} bg-dark-bg text-parchment`}
       >
-        <div className="mx-auto grid max-w-[1440px] gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
-          <div>
-            <h2 id="prices-heading" className={heading}>
-              Simulator prices
-            </h2>
-            <p className="mt-5 max-w-[42ch] text-[16px] leading-[1.75] text-parchment/80">
-              You pay for the bay, not per person. One golfer or four, the
-              hourly price is the same.
+        <div className="mx-auto grid max-w-[1440px] gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <h2 id="prices-heading" className={heading}>
+            Starting at $48 an hour
+          </h2>
+          <div className="max-w-[60ch] text-[16px] leading-[1.75] text-parchment/80">
+            <p>
+              You pay for the bay, not per person, so one golfer or four costs
+              the same. The price depends on the day and time, and CourtReserve
+              shows it before you reserve.
             </p>
-            <p className="mt-4 max-w-[42ch] text-[16px] leading-[1.75] text-parchment/80">
+            <p className="mt-4">
               Start times run from 6 am to 10 pm on weekdays and 7 am to 9 pm
               on weekends. Holiday times can differ.
             </p>
           </div>
-          <dl className="border-t border-parchment/20">
-            {rates.map(rate => (
-              <div
-                key={rate.name}
-                className="grid gap-x-8 gap-y-3 border-b border-parchment/20 py-7 sm:grid-cols-[1fr_1.3fr] sm:items-center"
-              >
-                <dt>
-                  <span className="block text-[19px]">{rate.name}</span>
-                  <span className="text-[44px] font-light leading-tight tracking-[-0.02em]">
-                    {rate.price}
-                  </span>{" "}
-                  <span className="text-[16px] text-parchment/80">an hour</span>
-                </dt>
-                <dd className="m-0 text-[16px] leading-[1.7] text-parchment/80">
-                  {rate.times.map(time => (
-                    <span key={time} className="block">{time}</span>
-                  ))}
-                </dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </section>
 
