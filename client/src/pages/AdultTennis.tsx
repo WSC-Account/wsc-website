@@ -310,6 +310,22 @@ export default function AdultTennis() {
           <h2 className="text-3xl lg:text-4xl font-light mb-10">
             From practice to your next match.
           </h2>
+          <div className="mb-10 grid grid-cols-2 gap-1">
+            <ResponsiveImage
+              src="/images/wsc/tennis-adult-backhand.webp"
+              alt="Adult tennis player setting up for a backhand on an indoor court"
+              loading="lazy"
+              className="aspect-square md:aspect-[3/2] w-full object-cover"
+              style={{ objectPosition: "center 62%" }}
+            />
+            <ResponsiveImage
+              src="/images/wsc/tennis-player-forehand.webp"
+              alt="Tennis player following through on a forehand on an indoor court"
+              loading="lazy"
+              className="aspect-square md:aspect-[3/2] w-full object-cover"
+              style={{ objectPosition: "center 40%" }}
+            />
+          </div>
           <div className="grid md:grid-cols-3 gap-8">
             <article>
               <h3 className="text-xl font-light mb-4">
