@@ -47,6 +47,14 @@
       "priority": "0.8"
     }
   },
+  "golfSimulators": {
+    "image": "/images/wsc/swing-lab-simulators.webp",
+    "staticShell": true,
+    "sitemap": {
+      "changefreq": "monthly",
+      "priority": "0.8"
+    }
+  },
   "golfTournaments": {
     "image": "/images/wsc/junior-golf-academy-group.webp",
     "staticShell": true,

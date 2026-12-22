@@ -481,7 +481,7 @@ export default function Home() {
                   2,000 courses to play.
                 </p>
                 <Link
-                  href="/golf#swing-lab"
+                  href="/golf/simulators"
                   className="inline-flex items-center gap-1.5 text-ink text-[14px] font-medium no-underline border-b border-volt pb-[3px] group-hover:text-ink-mid transition-colors duration-200"
                 >
                   Explore Swing Lab

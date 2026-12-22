@@ -210,6 +210,9 @@ export default function Golf() {
             >
               Book a Simulator as a Guest
             </a>
+            <Link href="/golf/simulators" className="mt-4 flex min-h-11 w-fit items-center text-[15px] text-parchment underline underline-offset-4">
+              More about the Swing Lab
+            </Link>
           </div>
           <div>
             <div className="grid grid-cols-2 gap-6 mb-10">

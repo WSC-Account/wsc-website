@@ -12,7 +12,7 @@ const canonicalRedirects: Record<string, string> = {
   "/driving-range": "/golf/driving-range",
   "/golf-driving-range": "/golf/driving-range",
   "/golf-tournaments": "/golf/tournaments",
-  "/swinglab": "/golf#swing-lab",
+  "/swinglab": "/golf/simulators",
   "/food-trucks": "/events",
   "/passes": "/membership",
   "/privacy": "/policies#privacy",

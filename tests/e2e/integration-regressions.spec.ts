@@ -223,8 +223,15 @@ test("Golf submenu opens Tier 1 in a new tab and keeps WSC navigation usable", a
   await popup.close();
   await openGolfMenu();
   await nav.getByRole("link", { name: "Golf Simulators", exact: true }).click();
-  await expect(page).toHaveURL(/\/golf#swing-lab$/);
-  await expect(page.locator("#swing-lab")).toBeInViewport();
+  await expect(page).toHaveURL(/\/golf\/simulators$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Swing Lab indoor golf simulators");
+  await expect(page.getByRole("link", { name: "Book as a guest" })).toHaveAttribute(
+    "href", "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial"
+  );
+  await expect(page.getByRole("link", { name: "Sign in as a member" })).toHaveAttribute(
+    "href", "https://app.courtreserve.com/Online/Portal/Index/6689"
+  );
+  await page.goto("/golf#swing-lab");
   const swingLab = page.locator("#swing-lab");
   await expect(swingLab.getByRole("link", { name: "Book a Simulator as a Guest" })).toHaveAttribute(
     "href", "https://app.courtreserve.com/Online/PublicBookings/6689?tab=reserve&step=initial"
@@ -233,8 +240,7 @@ test("Golf submenu opens Tier 1 in a new tab and keeps WSC navigation usable", a
     "href", "https://app.courtreserve.com/Online/Portal/Index/6689"
   );
   await page.goto("/swinglab");
-  await expect(page).toHaveURL(/\/golf#swing-lab$/);
-  await expect(swingLab).toBeInViewport();
+  await expect(page).toHaveURL(/\/golf\/simulators$/);
 });
 
 test("a stale lazy route recovers by reloading the current URL", async ({

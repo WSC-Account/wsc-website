@@ -68,6 +68,7 @@ The main website routes are registered in `client/src/App.tsx`.
 - `/`
 - `/tennis`
 - `/golf`
+- `/golf/simulators`
 - `/gym`
 - `/fitness`
 - `/pickleball`

@@ -12,6 +12,7 @@ const Tennis = lazy(() => import("./pages/Tennis"));
 const SummerTennis = lazy(() => import("./pages/SummerTennis"));
 const Golf = lazy(() => import("./pages/Golf"));
 const DrivingRange = lazy(() => import("./pages/DrivingRange"));
+const GolfSimulators = lazy(() => import("./pages/GolfSimulators"));
 const GolfTournaments = lazy(() => import("./pages/GolfTournaments"));
 const Gym = lazy(() => import("./pages/Gym"));
 const Fitness = lazy(() => import("./pages/Fitness"));
@@ -117,6 +118,7 @@ function Router() {
         <Route path="/tennis/adult" component={AdultTennis} />
         <Route path="/tennis/summer-tennis" component={SummerTennis} />
         <Route path="/golf/driving-range" component={DrivingRange} />
+        <Route path="/golf/simulators" component={GolfSimulators} />
         <Route path="/golf/tournaments" component={GolfTournaments} />
         <Route path="/golf" component={Golf} />
         <Route path="/gym" component={Gym} />
