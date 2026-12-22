@@ -1,5 +1,5 @@
 {
-  "processing": "EXIF orientation applied, converted to sRGB, optional crop, Pillow LANCZOS resize to 1920px longest side, WebP q82 method 6, AVIF q55 speed 6, metadata stripped. No retouching.",
+  "processing": "EXIF orientation applied, converted to sRGB, optional crop, Pillow LANCZOS resize to 1920px longest side (1500px for cabin-exterior), WebP q82 method 6, AVIF q55 speed 6, metadata stripped. No retouching.",
   "assets": [
     {
       "slug": "tennis-indoor-courts",
@@ -491,6 +491,302 @@
           "height": 675,
           "bytes": 72504,
           "sha256": "141fc12546c4491249b8222cadce5b8ff5f281e6f63aee46d8c5822c690d6a68"
+        }
+      ]
+    },
+    {
+      "slug": "cabin-exterior",
+      "source": {
+        "title": "IMG_2373.jpg",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 6538878,
+        "sha256": "eeb03f2c2b7ac05917d11d592f5af80691a97e05f6813e36c91d2a3e0416d09f"
+      },
+      "crop": [
+        0,
+        200,
+        4032,
+        2888
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/cabin-exterior.webp",
+          "width": 1500,
+          "height": 1000,
+          "bytes": 506248,
+          "sha256": "ddd536ac438e03fc358fab5cc547610c0466b3f70e722f69f92d58adb3a80661"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-full.avif",
+          "width": 1500,
+          "height": 1000,
+          "bytes": 262716,
+          "sha256": "6486335c6582877a405c65858d6325a3fa4ca09ca92c40295b56f7dede6a5867"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 111586,
+          "sha256": "1b2ada47ae2dd736be80144c52cc9be2a2dd11be7d1e0c58313df51d9b367db4"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 57616,
+          "sha256": "44d98e889d4caa7aafcf0c40246170dc28ae99da6fb2a8d0197eb731f41e9fcb"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 176798,
+          "sha256": "abe3c8e2954f2d70dc23561dbf7ff3468108c70656448beb6ac4b68412f38e4c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 93149,
+          "sha256": "99c070b73024605bee353a3bfbb30ff4c95601a972e2b41d0b69458868d0ac87"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 320280,
+          "sha256": "18dd42da966a4c997a063b5a2bd6fac99ac63136f24d20b71101c462cffcaa0d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-exterior-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 164194,
+          "sha256": "64f4dde8f9153c3b1dc4dd280f75a8ce8afe9503fac810fc95f5750447b52097"
+        }
+      ]
+    },
+    {
+      "slug": "cabin-fireplace",
+      "source": {
+        "title": "IMG_1009.jpg",
+        "width": 4032,
+        "height": 3024,
+        "bytes": 3090698,
+        "sha256": "7a709c784165db594a0017c49bc1bc4922ea55f458a0693c5f3aac8a49560cae"
+      },
+      "crop": [
+        960,
+        380,
+        2860,
+        1805
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/cabin-fireplace.webp",
+          "width": 1900,
+          "height": 1425,
+          "bytes": 340042,
+          "sha256": "12f38d8e5ea7ba51da4c1f956efa1b1f7139fee0b3e9b67e5658405cc9077543"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-full.avif",
+          "width": 1900,
+          "height": 1425,
+          "bytes": 207369,
+          "sha256": "c8a9b521ff77de8c7f12b7fd26fb31e5648a8c1d281d24c96ac9e562e07ded0c"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-720.webp",
+          "width": 720,
+          "height": 540,
+          "bytes": 83760,
+          "sha256": "4feb1f28456e33299a444988a292ee6368145544fd358ba9a5b525b0c33cf70e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-720.avif",
+          "width": 720,
+          "height": 540,
+          "bytes": 45693,
+          "sha256": "08dc2a266d022354a0040899d4b4d9d6a030e2ec51cb40fe401c694d2dcd6962"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-900.webp",
+          "width": 900,
+          "height": 675,
+          "bytes": 117036,
+          "sha256": "d9ea6054f3179ed21830c9bae4fa38a2a095edf92829909a55eca5b7309e371a"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-900.avif",
+          "width": 900,
+          "height": 675,
+          "bytes": 64888,
+          "sha256": "6365da40c25b44ecce484aecf9275a155d6e940a6cf21675acbd0ec5524d9854"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "bytes": 180564,
+          "sha256": "519f2157adbaacd1e3583e2f531fb08660d537fe394dad920b66b8a8f7174617"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/cabin-fireplace-1200.avif",
+          "width": 1200,
+          "height": 900,
+          "bytes": 101101,
+          "sha256": "3c381fdb9f352a4d8990eb6ba8a79a377c5e01b1328b14cc6b90d6dd59a62572"
+        }
+      ]
+    },
+    {
+      "slug": "golf-adult-lesson",
+      "source": {
+        "title": "IMG_9181.JPG",
+        "width": 6240,
+        "height": 4160,
+        "bytes": 7099808,
+        "sha256": "1322b2f1e535c96d49fa5501da2b7e8d77ab6fdec01bd3b0f178bb1f5ff34677"
+      },
+      "crop": [
+        0,
+        0,
+        6030,
+        4160
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/golf-adult-lesson.webp",
+          "width": 1920,
+          "height": 1325,
+          "bytes": 190674,
+          "sha256": "316e5b6e91778df44156643d59562957118882f39fbd4ba3d93ee5301143e167"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-full.avif",
+          "width": 1920,
+          "height": 1325,
+          "bytes": 122207,
+          "sha256": "61ef4c1e1c630ed8dd1a3633d32bad3790e09e789e884df7f7a16daae2f3926d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-720.webp",
+          "width": 720,
+          "height": 497,
+          "bytes": 47448,
+          "sha256": "34f77c113d9186c364308e23fa313015b0190f28c3bee47b4ca815b76e76f180"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-720.avif",
+          "width": 720,
+          "height": 497,
+          "bytes": 27867,
+          "sha256": "6ffd309aa3829a54449e48271195bdb7749a70fac99c7cff586a0d61ada12b9e"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-900.webp",
+          "width": 900,
+          "height": 621,
+          "bytes": 63300,
+          "sha256": "c1caf4c68fe9ed5bfb2185189bea1eed8acc0c38163fe05df1a4acd0eebcd290"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-900.avif",
+          "width": 900,
+          "height": 621,
+          "bytes": 38521,
+          "sha256": "aee0a4e0a9e22f395baddfe77ca13ce682a0d661f7e8553d43cf4e39cf4b4029"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-1200.webp",
+          "width": 1200,
+          "height": 828,
+          "bytes": 97044,
+          "sha256": "9ebcf94df1b1895ce41675580d75a21e9283101281bf555963b4e8bb34d01359"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/golf-adult-lesson-1200.avif",
+          "width": 1200,
+          "height": 828,
+          "bytes": 59245,
+          "sha256": "19f9d7c7e6edf42da2f52532982d1b09c72dfe8ed1cae4647c0c5b05497b5567"
+        }
+      ]
+    },
+    {
+      "slug": "jeff-madden",
+      "source": {
+        "title": "20260915_160709 - v3-Jeff Maden.jpg",
+        "width": 1622,
+        "height": 2165,
+        "bytes": 436436,
+        "sha256": "29a017c6f509c939bf6c9f100666f55dd194c53a3061d52cbd90a79ca01856e1"
+      },
+      "crop": [
+        0,
+        290,
+        1622,
+        1371
+      ],
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/jeff-madden.webp",
+          "width": 1622,
+          "height": 1081,
+          "bytes": 54246,
+          "sha256": "8c0e275f5c32b33a6913aa14e790d13bf2995f8b6c25ffc377b5de8d50f85440"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-full.avif",
+          "width": 1622,
+          "height": 1081,
+          "bytes": 43625,
+          "sha256": "82d3db2447fbb1e2fd1bb4a3cd7e15c171bccf53f9b41b710767089e224075f5"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 15478,
+          "sha256": "685f01c8e2436dcc59f0d2d6b2c4e73525793a6c2312a11a402a4b4c634ad365"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 11686,
+          "sha256": "2c462da729547720aec437f63ce499bae125dcc4ebac40fdc5b01a6732f9c28a"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 21946,
+          "sha256": "4eae61fa64c5819a352e7a58c7ca3070be94cd6542074fff0b4f7a4ec7429816"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 16569,
+          "sha256": "8bc24d9155a049728ce4ef7af72a5e15cfeed72aadf69a1fc6e0c04cfa908e6b"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 33852,
+          "sha256": "888d2d6e8d9f3989708f11af3e56f405ed4c6df440121b8b07db6efe17244650"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/jeff-madden-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 26279,
+          "sha256": "410ec5da3cc2e4044ca198117bc04a2aee4e9b306ba6499fd753555e25d8f7d4"
         }
       ]
     }

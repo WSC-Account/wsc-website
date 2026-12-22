@@ -5,7 +5,7 @@ import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 import { CareersApplicationForm } from "@/components/InquiryForms";
 
-const HERO_IMG = "/images/wsc/tennis-coach-conversation.webp";
+const HERO_IMG = "/images/wsc/golf-coaches-group.webp";
 
 const departments = [
   {
@@ -54,7 +54,7 @@ export default function Careers() {
         headline="Help build the athletic home of the PNW."
         subtitle="Woodinville Sports Club is looking for people who care about sport, service, youth development, fitness, and creating a respectful place for members to grow."
         image={HERO_IMG}
-        imagePosition="18% center"
+        imagePosition="center 40%"
         overlayClassName="bg-gradient-to-t from-dark-bg/85 via-dark-bg/50 to-dark-bg/10"
       />
 

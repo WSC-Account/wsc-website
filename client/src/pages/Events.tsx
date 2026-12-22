@@ -7,7 +7,8 @@ import { SEO } from "@/lib/seo-data";
 import { PrivateEventsInquiryForm } from "@/components/InquiryForms";
 
 const HERO_IMG = "/images/wsc/campus-sunset.webp";
-const CABIN_IMG = "/images/wsc/contact-campus.webp";
+const CABIN_IMG = "/images/wsc/cabin-exterior.webp";
+const CABIN_INTERIOR_IMG = "/images/wsc/cabin-fireplace.webp";
 const RANGE_IMG = "/images/wsc/golf-grounds-evening.webp";
 const COURT_IMG = "/images/wsc/tennis-indoor-courts.webp";
 
@@ -38,7 +39,7 @@ const venues = [
   {
     name: "The Cabin",
     image: CABIN_IMG,
-    alt: "Lawn, tall trees, and the Dome on the Woodinville Sports Club campus",
+    alt: "Log cabin with a front deck and lawn at Woodinville Sports Club",
     desc: "Indoor dining, entertainment space, a cozy bar, an outdoor fire pit, and seating for special celebrations.",
   },
   {
@@ -91,6 +92,12 @@ export default function Events() {
             <p className="text-ink-mid text-[16px] leading-[1.82]">
               Event packages can be customized with food and drink, decorations, inflatables, DJs, instructors, tennis or golf activities, outdoor movies, servers, and other add-ons based on the occasion.
             </p>
+            <ResponsiveImage
+              src={CABIN_INTERIOR_IMG}
+              alt="Stone fireplace, log walls, and warm lighting inside the Cabin"
+              loading="lazy"
+              className="mt-10 w-full aspect-[4/3] object-cover saturate-[0.85]"
+            />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[3px]">

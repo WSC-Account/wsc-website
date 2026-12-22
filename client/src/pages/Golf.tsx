@@ -23,7 +23,7 @@ const SIM_BAY_IMG = "/images/wsc/swing-lab-simulators.webp";
 const SIM_JUNIOR_IMG = "/images/wsc/swing-lab-junior-practice.webp";
 const SIM_LESSON_IMG = "/images/wsc/swing-lab-private-lesson.webp";
 const GOLF_COACHES_GROUP_IMG = "/images/wsc/golf-coaches-group.webp";
-const GOLF_JUNIOR_GROUP_IMG = "/images/wsc/junior-golf-academy-group.webp";
+const GOLF_LESSON_IMG = "/images/wsc/golf-adult-lesson.webp";
 const GOLF_COACH_JOHN_IMG = "/images/wsc/golf-coach-john-wang.webp";
 const GOLF_COACH_DANIEL_IMG = "/images/wsc/golf-coach-daniel-jarvie.webp";
 const GOLF_COACH_STELLA_IMG = "/images/wsc/golf-coach-stella-kim.webp";
@@ -409,8 +409,8 @@ export default function Golf() {
           <div className="mt-[3px] grid grid-cols-1 lg:grid-cols-[1fr_0.72fr] gap-[3px] bg-parchment">
             <div className="relative min-h-[360px] lg:min-h-[460px] overflow-hidden bg-dark-bg">
               <ResponsiveImage
-                src={GOLF_JUNIOR_GROUP_IMG}
-                alt="Golf coach with a group of junior golfers at the Woodinville Sports Club range"
+                src={GOLF_LESSON_IMG}
+                alt="Golf coach showing two adults a grip at an outdoor lesson beside the Dome"
                 loading="lazy"
                 className="absolute inset-0 w-full h-full object-cover saturate-[0.82] brightness-[0.9]"
                 style={{ objectPosition: "center 60%" }}

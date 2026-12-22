@@ -14,6 +14,7 @@ import { SEO } from "@/lib/seo-data";
 const PERF_IMG = "/images/wsc/apl-adult-group.webp";
 const TRAINING_IMG = "/images/wsc/apl-strength-stability.webp";
 const COACH_JORDY_IMG = "/images/wsc/jordy-champagne.png";
+const COACH_JEFF_IMG = "/images/wsc/jeff-madden.webp";
 const COURT_RESERVE_URL = "https://app.courtreserve.com/Online/Events/List/6689/C7BR91B9SH6689";
 const TIER1_APL_URL = "https://www.tier1nw.com/apl";
 const CLASS_PASS_DISCLOSURE = "Your membership must include class registration. The Class Registration Pass costs $50 per year plus tax. Class fees are separate.";
@@ -97,6 +98,8 @@ const coachHighlights = [
     name: "Jeff Madden",
     role: "Adult APL Coach",
     desc: "Jeff coaches adult APL classes tied to the current schedule, helping adults build strength, conditioning, durability, and confidence through structured training.",
+    image: COACH_JEFF_IMG,
+    imageAlt: "Jeff Madden, Athletic Performance Lab coach",
   },
 ];
 
@@ -299,20 +302,14 @@ export default function Fitness() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-[3px]">
             {coachHighlights.map((coach) => (
               <article key={coach.name} className="bg-dark-bg">
-                {coach.image ? (
-                  <img
-                    src={coach.image}
-                    alt={coach.imageAlt}
-                    width={612}
-                    height={408}
-                    loading="lazy"
-                    className="w-full aspect-[3/2] object-cover grayscale-[0.1] brightness-[0.82] saturate-[0.9]"
-                  />
-                ) : (
-                  <div className="flex aspect-[3/2] items-center justify-center bg-dark-mid border-b border-parchment/10">
-                    <span className="text-volt-bright text-[clamp(42px,6vw,72px)] font-light tracking-[0.04em]">JM</span>
-                  </div>
-                )}
+                <img
+                  src={coach.image}
+                  alt={coach.imageAlt}
+                  width={612}
+                  height={408}
+                  loading="lazy"
+                  className="w-full aspect-[3/2] object-cover grayscale-[0.1] brightness-[0.82] saturate-[0.9]"
+                />
                 <div className="p-8 lg:p-10">
                   <p className="text-volt-bright text-[12px] tracking-[0.2em] uppercase mb-3">{coach.role}</p>
                   <h3 className="text-parchment text-[22px] font-light leading-[1.25] mb-4">{coach.name}</h3>
