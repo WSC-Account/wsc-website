@@ -11,10 +11,10 @@ import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
 const HERO_SLIDES = [
   { src: "/images/wsc/tennis-core-group.webp", position: "center 30%" },
+  { src: "/images/wsc/junior-golf-academy-group.webp", position: "center 35%" },
+  { src: "/images/wsc/tennis-junior-point-play.webp", position: "center 45%" },
+  { src: "/images/wsc/apl-speed-training.webp", position: "center 30%" },
   { src: "/images/wsc/pickleball-paddle-tap.webp", position: "center 40%" },
-  { src: "/images/wsc/golf-adult-lesson.webp", position: "center 55%" },
-  { src: "/images/wsc/apl-adult-group.webp", position: "center 45%" },
-  { src: "/images/wsc/tennis-adult-clinic.webp", position: "center 70%" },
 ];
 
 function SessionList({ entries, today, expandFirst = false }: { entries: Session[]; today: string; expandFirst?: boolean }) {
