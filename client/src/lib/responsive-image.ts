@@ -40,6 +40,7 @@ const WSC_IMAGE_DIMENSIONS = {
   "/images/wsc/gym-sauna.webp": { width: 1440, height: 1920 },
   "/images/wsc/gym-training-tools.webp": { width: 1280, height: 1920 },
   "/images/wsc/junior-golf-academy-group.webp": { width: 1800, height: 1200 },
+  "/images/wsc/junior-golf-camp-range.webp": { width: 1920, height: 1280 },
   "/images/wsc/pickleball-action.webp": { width: 1800, height: 1200 },
   "/images/wsc/pickleball-dome.webp": { width: 1800, height: 1149 },
   "/images/wsc/pickleball-doubles-net.webp": { width: 1920, height: 1280 },

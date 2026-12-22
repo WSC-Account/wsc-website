@@ -1,5 +1,5 @@
 {
-  "processing": "EXIF orientation applied, converted to sRGB, optional crop, Pillow LANCZOS resize to 1920px longest side (1500px for cabin-exterior), WebP q82 method 6, AVIF q55 speed 6, metadata stripped. No retouching.",
+  "processing": "EXIF orientation applied, converted to sRGB, optional crop, Pillow LANCZOS resize to 1920px longest side, WebP q82 method 6, AVIF q55 speed 6, metadata stripped. No retouching.",
   "assets": [
     {
       "slug": "tennis-indoor-courts",
@@ -787,6 +787,75 @@
           "height": 800,
           "bytes": 26279,
           "sha256": "410ec5da3cc2e4044ca198117bc04a2aee4e9b306ba6499fd753555e25d8f7d4"
+        }
+      ]
+    },
+    {
+      "slug": "junior-golf-camp-range",
+      "source": {
+        "title": "IMG_0348.JPG",
+        "width": 6240,
+        "height": 4160,
+        "bytes": 8099514,
+        "sha256": "c5cbbc11f402bb7effa824110ff401d306b30a4f971f36140fd41eaed3b2fc1a"
+      },
+      "crop": null,
+      "outputs": [
+        {
+          "path": "client/public/images/wsc/junior-golf-camp-range.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 264172,
+          "sha256": "3fbe95fbbc920f1408b1ae5711d143f80b922748e4e608ea55abe281c2715540"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-full.avif",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 158665,
+          "sha256": "cabedc15f99f633a17f1393f6e7f024c3dfdef9c98f4ec839c87c9c4791a2577"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-720.webp",
+          "width": 720,
+          "height": 480,
+          "bytes": 55720,
+          "sha256": "b7f7b683e46d4bfc8cebc5b0d580d510dd5aa012721f9951ce7a2795f235ce62"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-720.avif",
+          "width": 720,
+          "height": 480,
+          "bytes": 32579,
+          "sha256": "a733aafe8d09fa9d9b3c1b0244481443ebbd80a033cc01dfb5110b497db87c9d"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-900.webp",
+          "width": 900,
+          "height": 600,
+          "bytes": 79514,
+          "sha256": "4d281d3d234ed3609edbc435f514ff9d83141749c5b0bc52c17166dbf3c67b41"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-900.avif",
+          "width": 900,
+          "height": 600,
+          "bytes": 47303,
+          "sha256": "792855b1a41817957d2ce2c7c27bc51698ab733b390022e28c1e09ba69158dfe"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "bytes": 125860,
+          "sha256": "3d4a5d5d70d704f074b85723f4d7e9410ee88facf7d87421abcbe1d72761debe"
+        },
+        {
+          "path": "client/public/images/wsc/responsive/junior-golf-camp-range-1200.avif",
+          "width": 1200,
+          "height": 800,
+          "bytes": 75415,
+          "sha256": "88b8aecb1a433c195b30e7d554ee2aa1706ea899509ab4666808ff4613041af6"
         }
       ]
     }
