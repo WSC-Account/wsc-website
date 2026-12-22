@@ -9,6 +9,14 @@ import { calendarDay, formatClubDay, scheduleRecordedOn, sessions, sessionStatus
 import { COURT_RESERVE_PORTAL_URL } from "@/lib/booking-links";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
+const HERO_SLIDES = [
+  { src: "/images/wsc/tennis-core-group.webp", position: "center 30%" },
+  { src: "/images/wsc/pickleball-paddle-tap.webp", position: "center 40%" },
+  { src: "/images/wsc/golf-adult-lesson.webp", position: "center 55%" },
+  { src: "/images/wsc/apl-adult-group.webp", position: "center 45%" },
+  { src: "/images/wsc/tennis-adult-clinic.webp", position: "center 70%" },
+];
+
 function SessionList({ entries, today, expandFirst = false }: { entries: Session[]; today: string; expandFirst?: boolean }) {
   return (
     <Accordion type="single" collapsible defaultValue={expandFirst ? entries[0]?.start : undefined} className="border border-ink/15 bg-parchment-mid">
@@ -76,6 +84,7 @@ export default function Sessions() {
         eyebrow="Published club calendar"
         headline="Session dates and registration"
         subtitle="Find when classes start, when registration opens and which holidays affect your session. CourtReserve lists individual class times and available spots."
+        slides={HERO_SLIDES}
       />
 
       <section className="bg-parchment px-6 py-12 lg:px-14 lg:py-16">
