@@ -9,6 +9,12 @@ export const SEO = {
       "Woodinville Sports Club is a 67-acre campus for tennis, golf, pickleball, gym, APL training, camps, events, and family programs in Woodinville, WA.",
     path: "/",
   },
+  newHere: {
+    title: "New Here? Your First Visit",
+    description:
+      "New to Woodinville Sports Club? Choose a sport for a child or adult and see where to start, what it costs, what to bring and where to check in.",
+    path: "/new-here",
+  },
   tennis: {
     title: "Tennis Programs & Courts",
     description:
