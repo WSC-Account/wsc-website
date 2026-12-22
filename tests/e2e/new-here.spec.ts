@@ -10,6 +10,12 @@ test("a newcomer goes from the home page to a first step", async ({ page }) => {
     page.getByRole("heading", { name: "Start with Intro to Tennis" })
   ).toBeVisible();
   await expect(page).toHaveURL(/who=adult&sport=tennis/);
+  await expect(
+    page.getByRole("heading", { name: "Tier 1 is our academy" })
+  ).toBeVisible();
+  await expect(
+    page.getByRole("main").getByRole("link", { name: "Explore Tier 1 Tennis" })
+  ).toHaveAttribute("href", "https://www.tier1nw.com/tennis");
   await page.reload();
   await expect(
     page.getByRole("heading", { name: "Start with Intro to Tennis" })

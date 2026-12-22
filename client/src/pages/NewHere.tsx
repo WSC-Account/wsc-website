@@ -7,7 +7,11 @@ import StructuredData, {
   getBreadcrumbSchema,
 } from "@/components/StructuredData";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
-import { COURT_RESERVE_PORTAL_URL } from "@/lib/booking-links";
+import {
+  COURT_RESERVE_PORTAL_URL,
+  TIER_1_GOLF_URL,
+  TIER_1_TENNIS_URL,
+} from "@/lib/booking-links";
 import {
   classPassPrice,
   firstStep,
@@ -23,6 +27,21 @@ const DIRECTIONS_URL = `https://maps.google.com/?q=${encodeURIComponent("15327 1
 const heading =
   "text-[clamp(28px,3vw,40px)] font-light leading-[1.15] tracking-[-0.03em]";
 const inlineLink = "text-ink underline underline-offset-4";
+
+const tier1Programs = [
+  {
+    title: "First tennis lessons",
+    body: "Core classes are for juniors from age 3. You can register without an evaluation.",
+  },
+  {
+    title: "Golf classes",
+    body: "Juniors start at age 4. There are also beginner, women’s, men’s and senior classes for adults.",
+  },
+  {
+    title: "Academy training",
+    body: "For juniors ready to compete. Tennis players train after school or full time for tournaments and college tennis, and High Performance golf starts at age 10. Players need a coach’s approval to join.",
+  },
+];
 
 const visitFacts = [
   {
@@ -278,6 +297,54 @@ export default function NewHere() {
                     : "Choose one of each to see your first step."}
               </p>
             )}
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="tier-1"
+        className="scroll-mt-[var(--site-header-height,130px)] border-t border-wsc-border px-6 py-12 lg:px-14 lg:py-20"
+      >
+        <div className="mx-auto grid max-w-[1328px] items-start gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,8fr)] lg:gap-16">
+          <ResponsiveImage
+            src="/images/wsc/tennis-coach-conversation.webp"
+            alt="A Tier 1 coach talking with a player on an indoor court at Woodinville Sports Club"
+            loading="lazy"
+            sizes="(min-width: 1024px) 36vw, 100vw"
+            className="aspect-[3/2] w-full object-cover"
+            style={{ objectPosition: "center 30%" }}
+          />
+          <div>
+            <h2 className={heading}>Tier 1 is our academy</h2>
+            <p className="mt-4 max-w-[60ch] text-[16px] leading-[1.65] text-ink-mid">
+              Woodinville Sports Club is the place: the courts, the range, the
+              gym and your pass. Tier 1 Performance is the academy that
+              coaches here. It teaches kids’ tennis and our golf classes, from
+              a first lesson to tournament training.
+            </p>
+            <dl className="mt-7 border-b border-ink/20">
+              {tier1Programs.map(program => (
+                <div
+                  key={program.title}
+                  className="grid gap-1 border-t border-ink/20 py-4 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-6"
+                >
+                  <dt className="text-[16px] font-medium">{program.title}</dt>
+                  <dd className="text-[16px] leading-[1.6] text-ink-mid">
+                    {program.body}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-1">
+              <StepLink
+                link={{ label: "Explore Tier 1 Tennis", href: TIER_1_TENNIS_URL }}
+                className="home-text-link"
+              />
+              <StepLink
+                link={{ label: "Explore Tier 1 Golf", href: TIER_1_GOLF_URL }}
+                className="home-text-link"
+              />
+            </div>
           </div>
         </div>
       </section>

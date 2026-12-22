@@ -169,7 +169,7 @@ export function firstStep(
         ? {
             title: "Start with a class for their age",
             intro:
-              "Putting games and first swings for the youngest golfers, then grip, stance and swing basics from age 7.",
+              "Tier 1 Golf Academy teaches junior golf here: putting games and first swings for the youngest, then grip, stance and swing basics from age 7.",
             image: {
               src: "/images/wsc/junior-golf-academy-group.webp",
               alt: "Junior golfers together at Woodinville Sports Club",
@@ -195,7 +195,7 @@ export function firstStep(
           }
         : {
             title: "Start with Coed Intro golf",
-            intro: "A 90-minute evening class for adults who are new to golf.",
+            intro: "A 90-minute evening class with Tier 1 Golf Academy for adults who are new to golf.",
             image: {
               src: "/images/wsc/golf-range-sunset.webp",
               alt: "The driving range at Woodinville Sports Club at sunset",
