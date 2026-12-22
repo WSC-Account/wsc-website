@@ -41,7 +41,7 @@ export const SEO = {
   golfSimulators: {
     title: "Indoor Golf Simulators in Woodinville",
     description:
-      "Book a Swing Lab golf simulator at WSC in Woodinville. Four indoor Uneekor bays, 2,000+ GSPro courses and shot data on every swing. No membership needed.",
+      "Book a Swing Lab golf simulator at WSC in Woodinville. Four indoor bays and 2,000+ courses, from $48 an hour for up to four players. No membership needed.",
     path: "/golf/simulators",
   },
   golfTournaments: {
