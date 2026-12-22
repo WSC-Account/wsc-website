@@ -114,8 +114,14 @@ export default function HomeHero({
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <Link
-              href="/tennis/adult"
+              href="/new-here"
               className="home-button bg-volt-bright text-dark-bg hover:bg-parchment"
+            >
+              New here? Start here
+            </Link>
+            <Link
+              href="/tennis/adult"
+              className="home-button border border-parchment/70 text-parchment hover:bg-parchment hover:text-ink"
             >
               Adult Tennis
             </Link>
