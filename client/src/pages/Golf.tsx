@@ -195,7 +195,6 @@ export default function Golf() {
                 "Used for indoor private lessons and Tier 1 Golf Academy classes",
                 "Compete in stroke, scramble, stableford, match play, best ball, or alt shot",
                 "Tables, seating and TVs",
-                "Coming soon: Tournaments through Simulator Golf Tour (SGT)",
               ].map((item, i) => (
                 <li key={i} className="text-parchment/80 text-[13px] leading-[1.72] flex items-start gap-2">
                   <span className="text-volt-bright text-[10px] mt-1">—</span> {item}
