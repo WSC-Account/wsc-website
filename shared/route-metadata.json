@@ -60,6 +60,14 @@
       "priority": "0.8"
     }
   },
+  "golfSimulators": {
+    "image": "/images/wsc/swing-lab-simulators.webp",
+    "staticShell": true,
+    "sitemap": {
+      "changefreq": "monthly",
+      "priority": "0.8"
+    }
+  },
   "gym": {
     "image": "/images/wsc/fitness-center-hero.webp",
     "staticShell": true,

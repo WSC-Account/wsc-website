@@ -44,6 +44,12 @@ export const SEO = {
       "Visit WSC's public Woodinville driving range with 75 total bays, covered Toptracer bays, grass bays for natural practice, short-game practice, pricing, and directions.",
     path: "/golf/driving-range",
   },
+  golfSimulators: {
+    title: "Indoor Golf Simulators in Woodinville",
+    description:
+      "Book a Swing Lab golf simulator at WSC in Woodinville. Four indoor bays and 2,000+ courses, from $48 an hour for up to four players. No membership needed.",
+    path: "/golf/simulators",
+  },
   gym: {
     title: "Fitness Memberships & Gym Access",
     description:

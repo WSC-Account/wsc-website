@@ -370,7 +370,7 @@
     },
     {
       "source": "/swinglab",
-      "destination": "/golf#swing-lab",
+      "destination": "/golf/simulators",
       "permanent": true
     },
     {

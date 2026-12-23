@@ -38,7 +38,7 @@ const navLinks = [
     label: "Golf",
     children: [
       { href: "/golf/driving-range", label: "Driving Range" },
-      { href: "/golf#swing-lab", label: "Golf Simulators" },
+      { href: "/golf/simulators", label: "Golf Simulators" },
       { href: "/golf-coaching", label: "Golf Lessons" },
       { href: "https://www.tier1nw.com/golf", label: "Tier 1 Golf" },
     ],
