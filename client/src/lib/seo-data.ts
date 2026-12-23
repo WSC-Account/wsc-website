@@ -44,12 +44,6 @@ export const SEO = {
       "Visit WSC's public Woodinville driving range with 75 total bays, covered Toptracer bays, grass bays for natural practice, short-game practice, pricing, and directions.",
     path: "/golf/driving-range",
   },
-  golfTournaments: {
-    title: "Golf Tournaments & Junior Pathways",
-    description:
-      "Plan WSC and Tier 1 Golf tournament pathways with competitive youth events, local junior qualifiers, and recreational golf tournament ideas.",
-    path: "/golf/tournaments",
-  },
   gym: {
     title: "Fitness Memberships & Gym Access",
     description:

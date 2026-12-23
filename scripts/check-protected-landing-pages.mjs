@@ -14,14 +14,6 @@ const protectedLandingPages = [
     aliases: ["/driving-range", "/golf-driving-range"],
   },
   {
-    name: "Golf Tournaments",
-    route: "/golf/tournaments",
-    pageFile: "client/src/pages/GolfTournaments.tsx",
-    component: "GolfTournaments",
-    seoKey: "golfTournaments",
-    aliases: ["/golf-tournaments"],
-  },
-  {
     name: "Golf Lessons",
     route: "/golf-coaching",
     pageFile: "client/src/pages/GolfLessonFormPage.tsx",
