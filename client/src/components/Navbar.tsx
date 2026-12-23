@@ -60,7 +60,6 @@ const navLinks = [
       { href: "/sessions", label: "Program Calendar" },
       { href: "/summer", label: "Summer Training & Camps" },
       { href: "/tennis/summer-tennis", label: "Tennis Tournaments" },
-      { href: "/golf/tournaments", label: "Golf Tournaments" },
       { href: "/events", label: "Private Events" },
     ],
   },

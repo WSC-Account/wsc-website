@@ -11,7 +11,8 @@ const __dirname = path.dirname(__filename);
 const canonicalRedirects: Record<string, string> = {
   "/driving-range": "/golf/driving-range",
   "/golf-driving-range": "/golf/driving-range",
-  "/golf-tournaments": "/golf/tournaments",
+  "/golf-tournaments": "/golf",
+  "/golf/tournaments": "/golf",
   "/swinglab": "/golf#swing-lab",
   "/food-trucks": "/events",
   "/passes": "/membership",

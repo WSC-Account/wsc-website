@@ -60,14 +60,6 @@
       "priority": "0.8"
     }
   },
-  "golfTournaments": {
-    "image": "/images/wsc/junior-golf-academy-group.webp",
-    "staticShell": true,
-    "sitemap": {
-      "changefreq": "weekly",
-      "priority": "0.6"
-    }
-  },
   "gym": {
     "image": "/images/wsc/fitness-center-hero.webp",
     "staticShell": true,
