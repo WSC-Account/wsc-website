@@ -70,7 +70,7 @@ const trainingGallery = [
     label: "Coaching standard",
     title: "High-repetition reps with an expert eye.",
     detail: "Coaches stay close to the work: feed, observe, correct, and keep the tempo high.",
-    objectPosition: "center 42%",
+    objectPosition: "center 12%",
   },
   {
     src: TENNIS_PLAYER_FOREHAND_IMG,
