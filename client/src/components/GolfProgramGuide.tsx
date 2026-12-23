@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import { useSessionCalendar } from "@/hooks/useSessionCalendar";
 
-type GolfClass = {
+export type GolfClass = {
   name: string;
   ages?: string;
   detail?: string;
@@ -12,7 +12,7 @@ type GolfClass = {
 };
 
 // Published WSC Winter 1 rates for five classes on the same weekday.
-const juniorClasses: GolfClass[] = [
+export const juniorClasses: GolfClass[] = [
   {
     name: "Intro to Golf", ages: "Ages 4 to 6",
     detail: "First swings and putting games. Equipment provided.",
@@ -39,7 +39,7 @@ const juniorClasses: GolfClass[] = [
   },
 ];
 
-const adultClasses: GolfClass[] = [
+export const adultClasses: GolfClass[] = [
   { name: "Coed Intro", times: ["Tue & Thu, 7:30 to 9 pm"], series: 300, single: 68 },
   { name: "Advanced Clinic", times: ["Tue & Thu, 4:30 to 6 pm"], series: 300, single: 68 },
   { name: "Women’s Clinic", times: ["Mon, 4:30 to 6 pm", "Sat, 10:30 am to noon"], series: 300, single: 68 },
@@ -48,8 +48,9 @@ const adultClasses: GolfClass[] = [
   { name: "Senior Golf Clinic", ages: "Ages 55+", times: ["Tue & Thu, 9:30 to 11 am"], series: 225, single: 53 },
 ];
 
-const winterRegistration = "https://app.courtreserve.com/Online/Events/List/6689/H3OJ6JFGLA6689";
-const golfDirectory = "https://app.courtreserve.com/Online/PublicBookings/6689?tab=explore&category=17904%2C86806%2C99661%2C99662";
+export const golfSessionEnd = "2027-02-06";
+export const winterRegistration = "https://app.courtreserve.com/Online/Events/List/6689/H3OJ6JFGLA6689";
+export const golfDirectory = "https://app.courtreserve.com/Online/PublicBookings/6689?tab=explore&category=17904%2C86806%2C99661%2C99662";
 
 function ClassList({ classes, label }: { classes: GolfClass[]; label: string }) {
   return (
@@ -77,7 +78,7 @@ function ClassList({ classes, label }: { classes: GolfClass[]; label: string }) 
 
 export default function GolfProgramGuide() {
   const { today } = useSessionCalendar();
-  const winterFinished = today > "2027-02-06";
+  const winterFinished = today > golfSessionEnd;
 
   return (
     <section id="junior-golf" aria-labelledby="golf-program-heading" className="scroll-mt-[var(--site-header-height,130px)] border-y border-[#a1844c] bg-parchment px-6 py-12 text-ink lg:px-14 lg:py-16">

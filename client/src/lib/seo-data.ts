@@ -9,6 +9,12 @@ export const SEO = {
       "Woodinville Sports Club is a 67-acre campus for tennis, golf, pickleball, gym, APL training, camps, events, and family programs in Woodinville, WA.",
     path: "/",
   },
+  newHere: {
+    title: "New Here? Your First Visit",
+    description:
+      "New to Woodinville Sports Club? Choose a sport for a child or adult and see where to start, what it costs, what to bring and where to check in.",
+    path: "/new-here",
+  },
   tennis: {
     title: "Tennis Programs & Courts",
     description:
@@ -43,12 +49,6 @@ export const SEO = {
     description:
       "Book a Swing Lab golf simulator at WSC in Woodinville. Four indoor bays and 2,000+ courses, from $48 an hour for up to four players. No membership needed.",
     path: "/golf/simulators",
-  },
-  golfTournaments: {
-    title: "Golf Tournaments & Junior Pathways",
-    description:
-      "Plan WSC and Tier 1 Golf tournament pathways with competitive youth events, local junior qualifiers, and recreational golf tournament ideas.",
-    path: "/golf/tournaments",
   },
   gym: {
     title: "Fitness Memberships & Gym Access",

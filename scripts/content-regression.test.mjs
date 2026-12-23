@@ -31,7 +31,6 @@ test("main navigation groups seasonal programs, calendars, tournaments, and even
     ["/sessions", "Program Calendar"],
     ["/summer", "Summer Training & Camps"],
     ["/tennis/summer-tennis", "Tennis Tournaments"],
-    ["/golf/tournaments", "Golf Tournaments"],
     ["/events", "Private Events"],
   ]) {
     assert.match(

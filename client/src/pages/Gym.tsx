@@ -13,6 +13,7 @@ import { SEO } from "@/lib/seo-data";
 const GYM_HERO = "/images/wsc/fitness-center-hero.webp";
 const GYM_MAIN = "/images/wsc/gym-main-interior.webp";
 const GYM_WEIGHTS = "/images/wsc/gym-free-weights.webp";
+const GYM_SAUNA = "/images/wsc/gym-sauna.webp";
 const GYM_FUNCTIONAL = "/images/wsc/gym-functional-zone.webp";
 
 export default function Gym() {
@@ -247,10 +248,21 @@ export default function Gym() {
 
       <section className="bg-parchment-mid px-6 lg:px-14 py-24 lg:py-28">
         <div className="max-w-[1440px] mx-auto">
-          <p className="text-volt text-[13px] tracking-[0.22em] uppercase mb-5">Amenities</p>
-          <h2 className="text-[clamp(26px,2.8vw,38px)] font-light leading-[1.15] mb-14">
-            Clean, useful amenities<br />for daily members.
-          </h2>
+          <div className="mb-10 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+            <div>
+              <p className="text-volt text-[13px] tracking-[0.22em] uppercase mb-5">Amenities</p>
+              <h2 className="text-[clamp(26px,2.8vw,38px)] font-light leading-[1.15]">
+                Clean, useful amenities<br />for daily members.
+              </h2>
+            </div>
+            <ResponsiveImage
+              src={GYM_SAUNA}
+              alt="Wood-lined dry sauna with two bench levels at Woodinville Sports Club"
+              loading="lazy"
+              className="w-full aspect-[16/9] object-cover"
+              style={{ objectPosition: "center 45%" }}
+            />
+          </div>
           <div ref={amenitiesRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[3px]">
             {[
               { title: "Sauna", desc: "Unwind after your workout in the dry sauna. Available to members with gym access during regular facility hours." },

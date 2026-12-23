@@ -13,7 +13,6 @@ const SummerTennis = lazy(() => import("./pages/SummerTennis"));
 const Golf = lazy(() => import("./pages/Golf"));
 const DrivingRange = lazy(() => import("./pages/DrivingRange"));
 const GolfSimulators = lazy(() => import("./pages/GolfSimulators"));
-const GolfTournaments = lazy(() => import("./pages/GolfTournaments"));
 const Gym = lazy(() => import("./pages/Gym"));
 const Fitness = lazy(() => import("./pages/Fitness"));
 const FreeFitnessAssessment = lazy(() => import("./pages/FreeFitnessAssessment"));
@@ -32,6 +31,7 @@ const Blog = lazy(() => import("./pages/Blog"));
 const BlogCategory = lazy(() => import("./pages/BlogCategory"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const About = lazy(() => import("./pages/About"));
+const NewHere = lazy(() => import("./pages/NewHere"));
 const Contact = lazy(() => import("./pages/Contact"));
 const Accessibility = lazy(() => import("./pages/Accessibility"));
 const Policies = lazy(() => import("./pages/Policies"));
@@ -119,7 +119,7 @@ function Router() {
         <Route path="/tennis/summer-tennis" component={SummerTennis} />
         <Route path="/golf/driving-range" component={DrivingRange} />
         <Route path="/golf/simulators" component={GolfSimulators} />
-        <Route path="/golf/tournaments" component={GolfTournaments} />
+        <Route path="/golf/tournaments">{() => <Redirect to="/golf" />}</Route>
         <Route path="/golf" component={Golf} />
         <Route path="/gym" component={Gym} />
         <Route path="/fitness" component={Fitness} />
@@ -146,6 +146,7 @@ function Router() {
         <Route path="/blog/categories/:category" component={BlogCategory} />
         <Route path="/post/:slug" component={BlogPost} />
         <Route path="/about" component={About} />
+        <Route path="/new-here" component={NewHere} />
         <Route path="/contact" component={Contact} />
         <Route path="/accessibility" component={Accessibility} />
         <Route path="/privacy">{() => <Redirect to="/policies#privacy" />}</Route>

@@ -101,15 +101,15 @@ const testimonials = [
 
 const galleryImages = [
   {
-    src: "/images/wsc/tennis-coach-ball-feed.webp",
-    alt: "Tennis coaching at Woodinville Sports Club",
-    caption: "On court with the WSC coaching team",
+    src: "/images/wsc/tennis-junior-point-play.webp",
+    alt: "Junior tennis player hitting a forehand during point play at WSC",
+    caption: "Junior point play",
     span: "wide" as const,
   },
   {
-    src: TENNIS_IMG,
-    alt: "Adult tennis clinic at WSC",
-    caption: "Adult tennis clinic",
+    src: "/images/wsc/tennis-adult-backhand.webp",
+    alt: "Adult tennis player setting up for a backhand on an indoor court at WSC",
+    caption: "Adult tennis",
     span: "normal" as const,
   },
   {
@@ -494,8 +494,8 @@ export default function Home() {
             <div className="bg-parchment overflow-hidden group">
               <div className="overflow-hidden">
                 <ResponsiveImage
-                  src={GOLF_IMG}
-                  alt="Tier 1 Golf Academy at WSC"
+                  src="/images/wsc/junior-golf-academy-group.webp"
+                  alt="Golf coach with a group of junior golfers at the WSC range"
                   loading="lazy"
                   className="w-full aspect-[16/10] object-cover transition-transform duration-500 group-hover:scale-105"
                 />

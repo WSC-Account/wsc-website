@@ -112,26 +112,28 @@ export default function HomeHero({
           <p className="mt-5 max-w-[360px] text-[17px] leading-[1.6] text-parchment">
             {HOME_HERO_SUBTITLE}
           </p>
-          <div className="mt-6 flex flex-wrap items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
             <Link
-              href="/tennis/adult"
+              href="/new-here"
               className="home-button bg-volt-bright text-dark-bg hover:bg-parchment"
             >
-              Adult Tennis
+              New here? Start here
             </Link>
-            <Link
-              href="/tennis#junior-tennis"
-              className="home-button border border-parchment/70 text-parchment hover:bg-parchment hover:text-ink"
-            >
-              Junior Tennis
-            </Link>
+            <div className="flex gap-x-6">
+              <Link
+                href="/tennis/adult"
+                className="inline-flex min-h-11 items-center text-[15px] font-medium text-parchment underline underline-offset-4 hover:text-white"
+              >
+                Adult Tennis
+              </Link>
+              <Link
+                href="/tennis#junior-tennis"
+                className="inline-flex min-h-11 items-center text-[15px] font-medium text-parchment underline underline-offset-4 hover:text-white"
+              >
+                Junior Tennis
+              </Link>
+            </div>
           </div>
-          <Link
-            href="/#club-sports"
-            className="mt-2 inline-flex min-h-11 items-center text-[15px] font-medium text-parchment underline underline-offset-4 hover:text-white"
-          >
-            Golf, pickleball and fitness
-          </Link>
         </div>
       </div>
     </section>

@@ -9,7 +9,7 @@ import StructuredData, { getBreadcrumbSchema, getServiceSchema } from "@/compone
 import SEOHead from "@/components/SEOHead";
 import { SEO } from "@/lib/seo-data";
 
-const PROSHOP_HERO = "/images/wsc/racket-stringing.webp";
+const PROSHOP_HERO = "/images/wsc/pro-shop-rackets.webp";
 const STRINGING_IMG = "/images/wsc/racket-stringing.webp";
 
 const STRING_OPTIONS = [
@@ -53,6 +53,7 @@ export default function ProShop() {
         headline="Stringing & Pro Shop"
         subtitle="Expert racquet stringing, premium equipment, and everything you need for tennis, pickleball, and golf — all under one roof."
         image={PROSHOP_HERO}
+        overlayClassName="bg-gradient-to-t from-dark-bg/90 via-dark-bg/60 to-dark-bg/10"
       />
 
       {/* Stringing Services — Hero Section */}

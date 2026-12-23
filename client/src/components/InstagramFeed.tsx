@@ -19,7 +19,7 @@ const POSTS: InstaPost[] = [
     url: "https://www.instagram.com/reel/DMdnKqVhvlp/",
     caption: "This club has it all. Welcome to Woodinville Sports Club — 67 acres of tennis, golf, fitness, and pickleball.",
     type: "reel",
-    thumbnail: "/images/wsc/campus-dome.webp",
+    thumbnail: "/images/wsc/contact-campus.webp",
     date: "Mar 2026",
   },
   {
@@ -35,7 +35,7 @@ const POSTS: InstaPost[] = [
     url: "https://www.instagram.com/p/DUwoAj-jmb3/",
     caption: "Our first Tier 1 Women's Golf Clinic is in the books! Great turnout and even better swings.",
     type: "image",
-    thumbnail: "/images/wsc/golf-practice-area.webp",
+    thumbnail: "/images/wsc/golf-range-sunset.webp",
     date: "Feb 2026",
   },
   {
@@ -43,7 +43,7 @@ const POSTS: InstaPost[] = [
     url: "https://www.instagram.com/p/DU4OMwDkl_E/",
     caption: "Welcome Stella Kim to the WSC golf family! Stella is a certified LPGA Teaching Professional with nearly a decade of experience.",
     type: "image",
-    thumbnail: "/images/wsc/golf-range-aerial.webp",
+    thumbnail: "/images/wsc/golf-coach-stella-kim.webp",
     date: "Feb 2026",
   },
   {
