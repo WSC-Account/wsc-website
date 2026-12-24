@@ -4,6 +4,7 @@
   "installCommand": "pnpm install --frozen-lockfile",
   "outputDirectory": "dist/public",
   "framework": "vite",
+  "ignoreCommand": "test \"$VERCEL_PROJECT_ID\" = \"prj_PQ7YsTEOoaCkVjqxu7tkbBwHcU8B\"",
   "functions": {
     "api/*.ts": {
       "maxDuration": 150,
