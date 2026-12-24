@@ -40,13 +40,13 @@ test("section navigation adds one history entry and Back returns home", async ({
   const before = await page.evaluate(() => history.length);
   if (isMobile) {
     await nav.getByRole("button", { name: "Open navigation menu" }).click();
-    await nav.getByRole("button", { name: "Show Tennis submenu" }).click();
+    await nav.getByRole("button", { name: "Show Golf submenu" }).click();
   } else {
-    await nav.getByRole("link", { name: "Tennis", exact: true }).hover();
+    await nav.getByRole("link", { name: "Golf", exact: true }).hover();
   }
-  await nav.getByRole("link", { name: "Junior Tennis", exact: true }).click();
-  await expect(page).toHaveURL(/\/tennis#junior-tennis$/);
-  await expect(page.locator("#junior-tennis")).toBeInViewport();
+  await nav.getByRole("link", { name: "Golf Simulators", exact: true }).click();
+  await expect(page).toHaveURL(/\/golf#swing-lab$/);
+  await expect(page.locator("#swing-lab")).toBeInViewport();
   expect(await page.evaluate(() => history.length)).toBe(before + 1);
   await page.goBack();
   await expect(page).toHaveURL(/\/$/);

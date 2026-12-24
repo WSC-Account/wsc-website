@@ -26,6 +26,12 @@ export const SEO = {
     description: "Find adult tennis at WSC: beginner lessons, doubles clinics, live-ball classes, UTR matchplay, and team tennis. Explore classes and get help finding your level.",
     path: "/tennis/adult",
   },
+  kidsTennis: {
+    title: "Kids' Tennis Lessons at Tier 1 in Woodinville",
+    description:
+      "Tier 1 tennis lessons for kids ages 3 and up at Woodinville Sports Club. See class levels, days and what to bring. No experience or evaluation needed.",
+    path: "/tennis/kids",
+  },
   summerTennis: {
     title: "Summer Tennis Tournaments",
     description:

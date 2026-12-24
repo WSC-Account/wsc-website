@@ -711,11 +711,21 @@ test("personal training does not publish Dom's direct email", () => {
 test("junior tennis pathway sends performance-minded juniors to Tier 1 Tennis", () => {
   const tennis = read("client/src/pages/Tennis.tsx");
 
-  assert.match(tennis, /Junior Core class times/);
+  assert.match(tennis, /href="\/tennis\/kids"/);
   assert.match(tennis, /Explore Tier 1 Tennis/);
-  assert.match(tennis, /Explore the Academy pathway/);
-  assert.match(tennis, /Explore Tier 1 Academy/);
+  assert.match(tennis, /id="junior-tennis"/);
   assert.match(tennis, /https:\/\/www\.tier1nw\.com\/tennis/);
+});
+
+test("kids' lessons page covers first classes without prices and hands off to Tier 1", () => {
+  const kids = read("client/src/pages/KidsTennis.tsx");
+
+  assert.match(kids, /lessons at Tier 1 in Woodinville/);
+  assert.match(kids, /Classes start at age 3/);
+  assert.match(kids, /juniorCoreSchedule\.classes\.map/);
+  assert.match(kids, /What to bring/);
+  assert.match(kids, /TIER_1_TENNIS_URL/);
+  assert.doesNotMatch(kids, /\$\d/);
 });
 
 test("tennis page uses junior confidence and matchplay photos", () => {

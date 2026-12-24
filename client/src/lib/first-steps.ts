@@ -131,7 +131,7 @@ export function firstStep(
               },
             ],
             action: portal,
-            more: { label: "See junior tennis", href: "/tennis#junior-tennis" },
+            more: { label: "See kids' tennis lessons", href: "/tennis/kids" },
             alternative:
               "Has your child played before, or are they older? Email Tier1@woodinvillesportsclub.com and a Tier 1 coach will suggest a level.",
           }

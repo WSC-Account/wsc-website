@@ -36,6 +36,14 @@
       "priority": "0.8"
     }
   },
+  "kidsTennis": {
+    "image": "/images/wsc/tennis-junior-forehand.webp",
+    "staticShell": true,
+    "sitemap": {
+      "changefreq": "monthly",
+      "priority": "0.8"
+    }
+  },
   "summerTennis": {
     "image": "/images/wsc/tennis-courts.webp",
     "staticShell": true,
