@@ -191,6 +191,7 @@ Vercel uses:
 - build command: `pnpm build`
 - install command: `pnpm install --frozen-lockfile`
 - output directory: `dist/public`
+- `ignoreCommand` skips builds in the second Vercel project that is connected to this repository (`wsc-website`, `*.vercel.app` addresses only). The live project always builds, and so does any project it doesn't recognize
 - API duration: 150 seconds, covering bounded storage/provider operations within the 180-second request lease
 - `.vercelignore` excludes local runtime data and audit artifacts from source uploads; `functions.excludeFiles` also excludes them from API bundles
 
