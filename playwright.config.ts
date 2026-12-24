@@ -23,7 +23,9 @@ export default defineConfig({
     baseURL,
     trace: "on-first-retry",
     screenshot: "only-on-failure",
-    video: "retain-on-failure",
+    // Recording every test costs CPU even when the video is thrown away. CI retries a
+    // failed test once, so record that retry, like the trace above.
+    video: process.env.CI ? "on-first-retry" : "retain-on-failure",
   },
   projects: [
     {
