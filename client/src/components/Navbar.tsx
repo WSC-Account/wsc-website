@@ -199,6 +199,20 @@ export default function Navbar() {
         aria-label="Main navigation"
       >
         <div ref={navRef}>
+          {season.today <= "2026-12-31" && (
+            <div className="flex items-center justify-center gap-3 bg-volt-bright px-2 py-2 text-sm leading-5 text-dark-bg sm:gap-5 [&_strong]:font-bold">
+              <strong className="max-w-16 text-center sm:max-w-none">Holiday hours</strong>
+              <div className="flex flex-col border-l border-current/40 pl-3 sm:flex-row sm:gap-5 sm:pl-5">
+                <span>
+                  <strong>{season.today <= "2026-12-24" ? "Dec 24 & 31" : "Dec 31"}</strong>
+                  {" "}open until 2:30 PM
+                </span>
+                {season.today <= "2026-12-25" && (
+                  <span><strong>Dec 25</strong> closed</span>
+                )}
+              </div>
+            </div>
+          )}
           <div className="flex items-center justify-between px-6 py-3.5 lg:px-14 lg:py-3 border-b border-white/[0.08]">
             <Link
               href="/"
