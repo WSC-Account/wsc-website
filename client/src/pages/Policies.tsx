@@ -1075,7 +1075,7 @@ function TermsContent() {
             <SubHeading>Golf Facilities</SubHeading>
             <BulletList
               items={[
-                "Driving range (more than 23 covered bays with Toptracer) open to members and public",
+                "Driving range (more than 23 covered bays, 19 with Toptracer) open to members and public",
                 "Swing Lab simulators must be reserved in advance; cancellation within 4 hours may incur a fee",
                 "Proper golf attire and footwear required",
               ]}
@@ -1259,7 +1259,7 @@ function TermsContent() {
       >
         <div className="max-w-[800px] mx-auto">
           <SectionEyebrow>Programs</SectionEyebrow>
-          <SectionHeading>Programs & Tier 1 Sports.</SectionHeading>
+          <SectionHeading>Programs & Tier 1 Performance.</SectionHeading>
           <Prose>
             <SubHeading>Program Registration</SubHeading>
             <p>
@@ -1268,9 +1268,9 @@ function TermsContent() {
               event of a cancellation by WSC, registered participants will
               receive a full refund or credit.
             </p>
-            <SubHeading>Tier 1 Sports</SubHeading>
+            <SubHeading>Tier 1 Performance</SubHeading>
             <p>
-              WSC is home to Tier 1 Sports, one of the nation's leading
+              WSC is home to Tier 1 Performance, one of the nation's leading
               developmental programs. Tier 1 programs may have additional terms
               and fee structures. Enrollment is subject to evaluation by Tier 1
               coaching staff.
@@ -1305,7 +1305,7 @@ function TermsContent() {
             <SubHeading>Third-Party Links</SubHeading>
             <p>
               Our Site may contain links to third-party websites including
-              CourtReserve and Tier 1 Sports. WSC does not endorse or assume
+              CourtReserve and Tier 1 Performance. WSC does not endorse or assume
               responsibility for third-party content.
             </p>
             <SubHeading>Disclaimer of Warranties</SubHeading>

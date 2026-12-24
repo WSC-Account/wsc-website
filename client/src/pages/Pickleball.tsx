@@ -35,7 +35,7 @@ function TournamentDateCard({ event, past = false }: { event: typeof TOURNAMENT_
   return (
     <article className="bg-dark-bg p-8 border-t-2 border-transparent hover:border-volt-bright transition-colors">
       <p className="text-volt-bright text-[12px] tracking-[0.2em] uppercase mb-3">
-        {past ? "Past date" : event.approximate ? "Exact dates to be confirmed" : "Published dates"}
+        {past ? "Past date" : event.approximate ? "Contact the organizer for dates" : "Published dates"}
       </p>
       <h3 className="text-parchment text-[18px] font-light tracking-[-0.01em] mb-2">{event.name}</h3>
       <p className="text-parchment/70 text-[13px]">{event.date}</p>
@@ -542,7 +542,7 @@ export default function Pickleball() {
               },
               {
                 title: "Guest Policy",
-                desc: "Non-members are welcome at walk-in rates. A member must be present for guests using the Court Booking Access Pass guest fee.",
+                desc: "Non-members are welcome at walk-in rates. A member must be present for guests using the Court & Range Access Pass guest fee.",
               },
               {
                 title: "Etiquette",

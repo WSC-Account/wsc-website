@@ -43,7 +43,7 @@ test("Terms section links and browser history retain the Terms content", async (
 test("direct Terms section links mount and scroll to the requested section", async ({ page }) => {
   for (const [hash, heading] of [
     ["terms-booking", "Booking & cancellation policies."],
-    ["terms-programs", "Programs & Tier 1 Sports."],
+    ["terms-programs", "Programs & Tier 1 Performance."],
   ]) {
     await page.goto(`/policies#${hash}`);
     await expect(page.getByRole("button", { name: "Terms of Service", exact: true })).toHaveAttribute("aria-pressed", "true");

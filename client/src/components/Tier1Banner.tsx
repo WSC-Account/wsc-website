@@ -1,6 +1,6 @@
 /**
  * Tier1Banner — Prominent full-width section highlighting
- * Tier 1 Sports as a world-class developmental program.
+ * Tier 1 Performance as a world-class developmental program.
  * Used on the homepage and optionally on sport pages.
  */
 import { Link } from "wouter";
@@ -19,7 +19,7 @@ export default function Tier1Banner({ variant = "full" }: Tier1BannerProps) {
         <div className="max-w-[1440px] mx-auto relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div>
             <p className="text-volt-bright text-[12px] tracking-[0.22em] uppercase mb-3">
-              Tier 1 Sports
+              Tier 1 Performance
             </p>
             <h3 className="text-white text-[clamp(20px,2.2vw,28px)] font-light tracking-[-0.02em] leading-[1.2]">
               One of the nation's leading developmental programs.
@@ -55,7 +55,7 @@ export default function Tier1Banner({ variant = "full" }: Tier1BannerProps) {
             <div className="flex items-center gap-3 mb-6">
               <div className="w-[3px] h-8 bg-volt-bright" />
               <p className="text-volt-bright text-[13px] tracking-[0.22em] uppercase">
-                Tier 1 Sports
+                Tier 1 Performance
               </p>
             </div>
             <h2 className="text-white text-[clamp(30px,3.5vw,52px)] font-light tracking-[-0.025em] leading-[1.08] mb-6">
@@ -64,7 +64,7 @@ export default function Tier1Banner({ variant = "full" }: Tier1BannerProps) {
               Programming.
             </h2>
             <p className="text-white/70 text-[16px] leading-[1.8] max-w-[480px] mb-8">
-              WSC is home to Tier 1 Sports — one of the nation's leading developmental programs in tennis, golf, and athletic performance. Our coaches develop athletes from first swing to collegiate and professional ranks.
+              WSC is home to Tier 1 Performance — one of the nation's leading developmental programs in tennis, golf, and athletic performance. Our coaches develop athletes from first swing to collegiate and professional ranks.
             </p>
             <div className="flex flex-wrap gap-4">
               <a

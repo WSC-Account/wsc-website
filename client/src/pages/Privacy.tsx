@@ -253,7 +253,7 @@ export default function Privacy({ embedded = false }: PrivacyProps = {}) {
                   </p>
                 </div>
                 <div className="border-t border-ink/10 pt-4">
-                  <span className="text-ink text-[14px] font-medium">Tier 1 Sports</span>
+                  <span className="text-ink text-[14px] font-medium">Tier 1 Performance</span>
                   <p className="text-ink-mid text-[13px] leading-[1.72] mt-1">
                     Our elite developmental programming partner. If you enroll in Tier 1 programs, relevant registration and participant information may be shared with Tier 1 coaching staff.
                   </p>

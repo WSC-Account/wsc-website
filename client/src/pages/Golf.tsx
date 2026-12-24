@@ -1,7 +1,7 @@
 /*
  * 4B Design — Golf Page
  * Real content from WSC website crawl
- * Tier 1 Sports branding
+ * Tier 1 Performance branding
  * Scroll reveal animations for consistent UX
  */
 import { Link } from "wouter";
@@ -41,7 +41,7 @@ const GOLF_TRAINING_GROUNDS = [
   },
   {
     name: "Driving Range",
-    desc: "More than 23 covered bays with Toptracer, plus grass tees when seasonal conditions allow.",
+    desc: "More than 23 covered bays, 19 of them with Toptracer, plus 30+ grass tees open seasonally.",
   },
   {
     name: "Turf Putting Green",
@@ -141,7 +141,7 @@ export default function Golf() {
               WSC is the golf training grounds of the Pacific Northwest: a large, open practice environment where golfers can work through the full game instead of just hitting a quick bucket. Come for the range, stay for putting, chipping, turf green reps, and focused short-game work.
             </p>
             <p className="text-ink-mid text-[14px] leading-[1.72] mb-6">
-              The driving range is open to the public, and the grounds include more than 23 covered driving bays with free Toptracer, seasonal grass tees, putting grounds, a chipping area, turf putting green, and a 2.5-acre short-game training area.
+              The driving range is open to the public, and the grounds include more than 23 covered driving bays (19 with free Toptracer), 30+ seasonal grass tees, putting grounds, a chipping area, turf putting green, and a 2.5-acre short-game training area.
             </p>
             <div className="grid grid-cols-3 gap-6">
               {[
@@ -485,7 +485,7 @@ export default function Golf() {
           </div>
           <div>
             <p className="text-ink-mid text-[16px] leading-[1.82] mb-6">
-              Our $120/year Court & Range Access Pass unlocks exclusive golf benefits alongside court booking privileges. Save on range sessions and enjoy perks across the campus.
+              Our $120/year Court & Range Access Pass unlocks exclusive golf benefits alongside court booking privileges. Save on range sessions and enjoy perks across the campus. The pass is valid at Woodinville Sports Club only.
             </p>
             <div className="space-y-4 mb-8">
               {[

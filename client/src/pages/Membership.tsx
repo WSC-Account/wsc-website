@@ -34,6 +34,10 @@ const FAQ_ITEMS = [
         a: "For $120/year + tax, you get court booking privileges, 7-day advance golf simulator reservations, $4 off range buckets, mini-golf discounts, beverage discounts, and access to golf happy hour sessions. Class and court fees still apply.",
       },
       {
+        q: "Does the $120 pass work at Beaverton Sports Club?",
+        a: "No. The Court & Range Access Pass covers one club only. Woodinville Sports Club and Beaverton Sports Club each need their own pass.",
+      },
+      {
         q: "Are there any hidden fees?",
         a: "All listed prices are subject to applicable sales tax. Court booking and class registration fees apply separately based on the activity. All memberships auto-renew until cancelled under the applicable cancellation policy.",
       },

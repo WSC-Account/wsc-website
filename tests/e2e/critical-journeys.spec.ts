@@ -158,7 +158,7 @@ test.describe("critical visitor journeys", () => {
     await expect(callLinks.first()).toHaveAttribute("href", "tel:4254871090");
     await expect(callLinks.last()).toHaveAttribute("href", "tel:4254871090");
     await expect(
-      page.getByRole("link", { name: "Grass Bays" })
+      page.getByRole("link", { name: "Grass Tees" })
     ).toHaveAttribute("href", "#grass-tees");
     await expect(
       page.getByRole("link", { name: "Get Directions" }).first()

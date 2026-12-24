@@ -32,6 +32,7 @@ export const membershipPasses = [
       "Book courts, register for classes and reserve golf simulators up to 7 days ahead.",
       "Save $4 on range buckets, get mini golf and beverage discounts, and access golf happy hour.",
       "Gym access is excluded.",
+      "Valid at Woodinville Sports Club only. Beaverton Sports Club needs its own pass.",
     ],
   },
   {

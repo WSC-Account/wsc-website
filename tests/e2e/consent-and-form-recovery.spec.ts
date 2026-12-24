@@ -214,3 +214,25 @@ test("newsletter manual fallback confirms a request without claiming enrollment"
     "We received your signup request"
   );
 });
+
+test("the cookie bar stays slim and leaves the end of the footer reachable", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await page.goto("/");
+  const dialog = page.getByRole("dialog", { name: "Cookie consent" });
+  await expect(dialog).toBeVisible({ timeout: 15_000 });
+  expect((await dialog.boundingBox())!.height).toBeLessThanOrEqual(64);
+  const footerButton = page.getByRole("button", { name: "Cookie preferences" });
+  await footerButton.scrollIntoViewIfNeeded();
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await footerButton.click({ trial: true });
+
+  await dialog.getByRole("button", { name: "Manage" }).click();
+  await expect(async () => {
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    const footer = (await page.locator("footer").boundingBox())!;
+    const panel = (await dialog.boundingBox())!;
+    expect(footer.y + footer.height).toBeLessThanOrEqual(panel.y + 1);
+  }).toPass({ timeout: 5_000 });
+});

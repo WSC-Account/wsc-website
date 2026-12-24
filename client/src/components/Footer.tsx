@@ -31,6 +31,24 @@ export default function Footer() {
           >
             @woodinvillesportsclub
           </a>
+          <ul className="list-none mt-6 space-y-2.5" aria-label="Related clubs and academy">
+            {[
+              { href: "https://www.tier1nw.com", label: "Tier 1 Performance" },
+              { href: "https://www.beavertonsportsclub.com", label: "Beaverton Sports Club" },
+            ].map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-parchment/75 text-[13px] no-underline hover:text-parchment transition-colors duration-200"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p className="text-parchment/70 text-[12px] mt-4">A Caliber facility</p>
         </div>
 
         {/* Campus */}

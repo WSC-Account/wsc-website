@@ -41,7 +41,7 @@ export function getLocalBusinessSchema() {
     legalName: "Woodinville Sports Club",
     alternateName: "WSC",
     description:
-      "A 67-acre hybrid performance campus in Woodinville, WA offering world-class tennis, golf, pickleball, and athletic performance training. Home to Tier 1 Sports — one of the nation's leading developmental programs.",
+      "A 67-acre hybrid performance campus in Woodinville, WA offering world-class tennis, golf, pickleball, and athletic performance training. Home to Tier 1 Performance — one of the nation's leading developmental programs.",
     url: "https://www.woodinvillesportsclub.com",
     telephone: "+1-425-487-1090",
     email: "info@woodinvillesportsclub.com",
@@ -88,7 +88,7 @@ export function getLocalBusinessSchema() {
           name: "Golf Programs",
           itemListElement: [
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Tier 1 Golf Academy", description: "Junior and adult golf instruction with WGTF Master Certified coaching" } },
-            { "@type": "Offer", itemOffered: { "@type": "Service", name: "Driving Range", description: "More than 23 covered bays with free Toptracer technology, open to the public" } },
+            { "@type": "Offer", itemOffered: { "@type": "Service", name: "Driving Range", description: "More than 23 covered bays, 19 with free Toptracer, open to the public" } },
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Swing Lab Golf Simulators", description: "4 Uneekor simulators capturing 24 data points with 2,000+ courses" } },
           ],
         },
@@ -111,7 +111,7 @@ export function getLocalBusinessSchema() {
     },
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "Tennis Courts", value: "8 indoor courts and 1 outdoor court" },
-      { "@type": "LocationFeatureSpecification", name: "Covered Driving Bays", value: "More than 23 bays with free Toptracer" },
+      { "@type": "LocationFeatureSpecification", name: "Covered Driving Bays", value: "More than 23 covered bays, 19 with free Toptracer" },
       { "@type": "LocationFeatureSpecification", name: "Golf Simulators", value: "4 Uneekor Swing Lab simulators" },
       { "@type": "LocationFeatureSpecification", name: "Pickleball Dome", value: "Open play 7 days a week" },
       { "@type": "LocationFeatureSpecification", name: "Athletic Performance Lab", value: "Dedicated S&C training center" },

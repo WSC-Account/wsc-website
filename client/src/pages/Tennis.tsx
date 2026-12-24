@@ -1,7 +1,7 @@
 /*
  * 4B Design — Tennis Page
  * Real content from WSC website crawl
- * Tier 1 Sports branding
+ * Tier 1 Performance branding
  * Scroll reveal animations for consistent UX
  */
 import { useState } from "react";
@@ -677,7 +677,7 @@ export default function Tennis() {
           </div>
           <div>
             <p className="text-ink-mid text-[16px] leading-[1.82] mb-6">
-              The Court &amp; Range Access Pass costs $120 plus tax per year. Pass holders can reserve courts up to 7 days ahead. Court time and guest fees are charged separately.
+              The Court &amp; Range Access Pass costs $120 plus tax per year. Pass holders can reserve courts up to 7 days ahead. Court time and guest fees are charged separately. The pass is valid at Woodinville Sports Club only; Beaverton Sports Club has its own pass.
             </p>
             <div className="space-y-4 mb-8">
               <div className="flex justify-between py-3 border-b border-wsc-border">
