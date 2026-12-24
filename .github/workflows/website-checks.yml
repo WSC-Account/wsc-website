@@ -45,7 +45,9 @@ jobs:
         run: pnpm verify
 
       - name: Install Chromium
-        run: pnpm exec playwright install --with-deps chromium
+        # The tests run headless, so they only use the headless shell. The runner image
+        # already has the system libraries it needs, so --with-deps is left out.
+        run: pnpm exec playwright install --only-shell chromium
 
       - name: Run desktop and mobile browser tests against the production server
         run: pnpm test:e2e
