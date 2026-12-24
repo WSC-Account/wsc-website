@@ -69,9 +69,9 @@ export const SEO = {
     path: "/pickleball",
   },
   summer: {
-    title: "Summer Training & Camps",
+    title: "Summer Camps in Woodinville",
     description:
-      "Explore summer training at WSC and check the session calendar for current tennis and golf programs and upcoming dates.",
+      "Tennis, golf and multi-sport summer camps on a 67-acre campus in Woodinville, WA. Leave your email to hear when Summer 2027 camp details are ready.",
     path: "/summer",
   },
   membership: {

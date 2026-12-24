@@ -47,6 +47,7 @@ export default function Footer() {
               { href: "/fitness", label: "Athletic Performance Lab" },
               { href: "/pickleball", label: "Pickleball" },
               ...(season.showSummer2026 ? [{ href: "/summer", label: "Summer Training" }] : []),
+              ...(season.showSummer2027Interest ? [{ href: "/summer", label: "Summer 2027 Camps" }] : []),
               { href: "/pro-shop", label: "Pro Shop" },
               { href: "/events", label: "Private Events" },
             ].map((link) => (

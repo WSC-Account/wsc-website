@@ -4,6 +4,7 @@ export const WEBSITE_FORM_TYPES = [
   "free_fitness_assessment",
   "golf_lesson",
   "newsletter_signup",
+  "camp_interest",
   "member_cancellation",
   "personal_training",
   "private_event",

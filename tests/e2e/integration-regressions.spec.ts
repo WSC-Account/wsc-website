@@ -106,10 +106,13 @@ test("Fall 1 registration rolls forward on an open page and retires summer links
     "https://app.courtreserve.com/Online/Portal/Index/6689"
   );
   await expect(
-    page.locator(
-      'nav a[href="/summer"], nav a[href="/tennis/summer-tennis"], footer a[href="/summer"]'
-    )
+    page.locator('nav a[href="/tennis/summer-tennis"]')
   ).toHaveCount(0);
+  // The camp link now leads to the Summer 2027 interest page.
+  await expect(page.locator('nav a[href="/summer"]')).toHaveCount(1);
+  await expect(page.locator('footer a[href="/summer"]')).toHaveText(
+    "Summer 2027 Camps"
+  );
   await expect(
     page.getByRole("link", { name: "Register for Fall 1", exact: true })
   ).toHaveCount(0);
@@ -136,6 +139,34 @@ test("Fall 1 registration rolls forward on an open page and retires summer links
       /Summer 2026.*Ended/
     );
   }
+});
+
+test("a parent can ask for Summer 2027 camp news with only an email", async ({
+  page,
+}) => {
+  const now = new Date("2026-12-22T19:00:00Z");
+  await page.clock.setFixedTime(now);
+  let payload: Record<string, unknown> = {};
+  await page.route("**/api/contact", async route => {
+    payload = route.request().postDataJSON();
+    await route.fulfill({ json: { ok: true, status: "partial" } });
+  });
+  await page.goto("/summer");
+  await expect(
+    page.getByRole("heading", { level: 1, name: "Summer 2027 camps at WSC" })
+  ).toBeVisible();
+  await page.getByLabel("Email *").fill("parent@example.com");
+  await page.clock.setFixedTime(new Date(now.getTime() + 4_000));
+  await page.getByRole("button", { name: "Email Me Camp Details" }).click();
+  await expect(page.locator("form [role=status]")).toContainText(
+    "We'll email you when Summer 2027 camp details are ready"
+  );
+  expect(payload).toMatchObject({
+    formType: "camp_interest",
+    source: "/summer",
+    email: "parent@example.com",
+    metadata: { season: "Summer 2027" },
+  });
 });
 
 test("merged navigation retains hash destinations and mobile keyboard controls", async ({

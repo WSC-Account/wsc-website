@@ -152,6 +152,14 @@ function buildPayloads() {
     },
     {
       ...base,
+      formType: "camp_interest",
+      source: "/summer",
+      metadata: {
+        season: "Summer 2027",
+      },
+    },
+    {
+      ...base,
       formType: "golf_lesson",
       source: "/golf",
       metadata: {

@@ -265,6 +265,8 @@ function buildNotificationSubject(
     return `WSC Free Fitness Assessment - ${person}`;
   if (formType === "newsletter_signup")
     return `WSC Newsletter Signup - ${person}`;
+  if (formType === "camp_interest")
+    return `WSC Summer Camp Interest - ${person}`;
   if (formType === "member_cancellation")
     return `WSC Membership Cancellation Request - ${person}`;
   if (formType === "personal_training")

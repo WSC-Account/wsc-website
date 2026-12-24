@@ -493,6 +493,7 @@ test("form submission API accepts all live website form types", () => {
     "private_event",
     "career_application",
     "newsletter_signup",
+    "camp_interest",
   ]) {
     assert.match(formContracts, new RegExp(`"${formType}"`));
     assert.match(formServer, new RegExp(`"${formType}"`));

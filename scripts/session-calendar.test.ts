@@ -8,6 +8,7 @@ import {
   sessionStatus,
   summer2026Available,
   summer2026Headline,
+  summer2027InterestOpen,
 } from "../client/src/lib/session-calendar";
 
 test("today promotes Fall 2 registration while identifying Fall 1 as current", () => {
@@ -69,6 +70,13 @@ test("summer promotion changes in its last week then expires permanently", () =>
   assert.equal(summer2026Available("2026-08-31"), false);
   assert.equal(summer2026Available("2027-07-01"), false);
   assert.equal(summer2026Headline("2027-07-01"), "Summer 2026 Has Ended");
+});
+
+test("Summer 2027 interest opens after Summer 2026 and closes when camps begin", () => {
+  assert.equal(summer2027InterestOpen("2026-08-30"), false);
+  assert.equal(summer2027InterestOpen("2026-08-31"), true);
+  assert.equal(summer2027InterestOpen("2027-06-27"), true);
+  assert.equal(summer2027InterestOpen("2027-06-28"), false);
 });
 
 test("expired or empty calendars fall back without stale registrations", () => {

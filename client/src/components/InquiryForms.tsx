@@ -931,6 +931,32 @@ export function NewsletterSignupForm({ tone = "light", source = "/newsletter-sig
   );
 }
 
+export function CampInterestForm({ tone = "light", source = "/summer" }: { tone?: FormTone; source?: string }) {
+  const { form, update, submit, isSubmitting, status, honeypotProps } = useInquirySubmit({ email: "" }, {
+    formType: "camp_interest",
+    formName: "Summer 2027 Camp Interest",
+    source,
+    successMessage: "Thank you. We'll email you when Summer 2027 camp details are ready.",
+    fallbackError: "We could not save your email right now. Please try again or email info@woodinvillesportsclub.com.",
+    buildPayload: (state) => ({
+      email: state.email,
+      message: "Please email me when Summer 2027 camp details are ready.",
+      metadata: {
+        season: "Summer 2027",
+        consent: "Asked for WSC summer camp emails.",
+      },
+    }),
+  });
+
+  return (
+    <form onSubmit={submit} data-form-name="Summer 2027 Camp Interest" className="space-y-5">
+      <TextField id="camp-interest-email" label="Email" type="email" value={form.email} onChange={(value) => update("email", value)} tone={tone} required autoComplete="email" />
+      <input {...honeypotProps} />
+      <SubmitArea tone={tone} isSubmitting={isSubmitting} status={status} buttonLabel="Email Me Camp Details" />
+    </form>
+  );
+}
+
 function NameFields<T extends BaseState>({
   form,
   update,
